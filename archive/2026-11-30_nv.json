@@ -1,0 +1,1722 @@
+{
+ "subject": "nvidia",
+ "date": "2026-11-30",
+ "window": [
+  "2026-11-29",
+  "2026-11-30"
+ ],
+ "generated": "2026-11-30T11:47:26+09:00",
+ "models": {
+  "stage1": "haiku",
+  "stage2": "sonnet"
+ },
+ "top3": [
+  "미국 상무부가 **해외 데이터센터**의 NVIDIA 칩 접근을 차단하는 신규 규정을 도입해 중국 AI 개발이 지연된다.",
+  "젠슨 황 NVIDIA CEO가 12월 1일부터 미 의회에 **3회 연속 출석**해 중국 밀수 의혹 관련 증언에 나선다.",
+  "Samsung이 CES 2027에서 **NVIDIA 기술**을 탑재한 휴머노이드 로봇을 공개할 예정이다."
+ ],
+ "cards": [
+  {
+   "source": "CNBC Tech",
+   "category": "media",
+   "kind": "feed",
+   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+   "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+   "date": "2026-11-30 08:03",
+   "score": 10,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 9,
+    "article_type": "Regulation-Policy",
+    "is_focus": true,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "미국, 중국 기업의 해외 NVIDIA 칩 접근 차단 규제 발표",
+    "korean_summary": "미국 상무부 산업안보국이 중국 기업의 해외 데이터센터에서의 NVIDIA 칩 접근을 금지하는 새로운 규제를 발표했다"
+   },
+   "summary_data": {
+    "korean_title": "미국의 추가 반도체 규제로 美中 AI 격차 재확대 전망",
+    "korean_summary": "미국 상무부 BIS가 중국 기업의 해외 데이터센터 내 NVIDIA 칩 접근을 차단하는 새 규정을 도입해, 그동안 우회 경로였던 동남아 임대 서버를 통한 AI 모델 훈련이 막히면서 중국 AI 랩들의 개발 일정이 지연되고 있다.",
+    "action": {
+     "actor": "U.S. Department of Commerce (BIS)",
+     "action": "해외 데이터센터 내 NVIDIA 칩에 대한 중국 기업의 접근을 차단하는 규정 도입 및 NVIDIA의 동남아 서버 출하 중단 지시",
+     "stage": "Announced",
+     "timeline": "이번 달(this month)",
+     "scope": "동남아시아 4개국 소재 데이터센터, Neoclouds 대상 NVIDIA 칩 판매"
+    },
+    "key_facts": [
+     "**BIS가 이번 달 중국 기업의 해외(특히 동남아) NVIDIA 칩 임대 접근을 막는 규정을 도입함**",
+     "FT 보도에 따르면 NVIDIA가 공급업체에 동남아 4개국으로의 서버 출하 중단을 지시함",
+     "Neoclouds는 임대 용량이 중국 기업에 제공될 경우 NVIDIA 칩 구매가 불가능하다는 통보를 받음",
+     "**Z.AI는 3조 파라미터 규모의 차세대 플래그십 모델 개발 일정이 지연되었고, Moonshot도 개발 주기 장기화를 예상함**",
+     "NVIDIA의 최선단 칩은 이미 중국 직접 수출이 금지된 상태이며, Huawei의 Ascend 라인이 대체재로 부상 중"
+    ],
+    "why_matters": "**이번 규정은 중국 AI 랩들이 활용해온 주요 우회 경로(해외 임대 NVIDIA 칩)를 직접 차단해 프런티어급 모델 훈련에 실질적 타격을 줄 수 있다.** 이는 2027년까지 미중 AI 모델 격차를 벌릴 수 있는 분기점으로, Huawei 등 중국 자체 칩 생태계의 성장 속도가 격차 해소의 핵심 변수로 지목된다.",
+    "subject_angle": "**NVIDIA는 미국 수출통제의 직접 집행 주체로 지정되며 동남아·Neocloud 공급망까지 통제 범위가 확장되었다**, 이는 NVIDIA의 글로벌 매출 기반(특히 중국 우회 수요)을 제약하는 동시에 Huawei와의 경쟁에서 중국 시장을 사실상 양보하는 전략적 포지션 변화를 시사한다.",
+    "focus_angle": "기사에서 언급된 것처럼 차세대 멀티모달·에이전틱·physical AI 모델 훈련에는 수만 개의 최첨단 GPU와 고급 HBM 메모리가 필요한데, **이러한 컴퓨팅 제약은 중국의 자율주행 및 휴머노이드 로봇용 physical AI 모델 개발 속도를 늦출 수 있어**, 글로벌 자동차·로봇 OEM들의 AI 경쟁력 격차에도 간접적 영향을 줄 수 있다. 미확인 사항이나, Huawei Ascend 등 자국 칩 생태계가 충분히 성숙할 경우 중국 로보틱스·자율주행 기업들의 대체 경로가 될 가능성이 있다.",
+    "companies": [
+     {
+      "name": "NVIDIA",
+      "context": "규제 집행 대상 칩 공급사, 동남아 서버 출하 중단 지시 주체"
+     },
+     {
+      "name": "Huawei",
+      "context": "Ascend 칩 라인으로 NVIDIA 대체재 제공 중인 중국 반도체 기업"
+     },
+     {
+      "name": "Z.AI",
+      "context": "3조 파라미터 모델 개발 지연을 겪는 중국 AI 랩"
+     },
+     {
+      "name": "Moonshot",
+      "context": "개발 주기 장기화를 예상하는 중국 AI 랩"
+     },
+     {
+      "name": "Alibaba",
+      "context": "자체 추론용 칩 보유, Huawei 칩 주문 검토 중인 빅테크"
+     },
+     {
+      "name": "DeepSeek",
+      "context": "Huawei 칩 주문 검토 중인 중국 AI 기업"
+     },
+     {
+      "name": "OpenAI",
+      "context": "중국 AI 기업의 distillation 시도 차단 노력 주체"
+     },
+     {
+      "name": "Anthropic",
+      "context": "중국 AI 기업의 distillation 시도 차단 노력 주체"
+     }
+    ],
+    "products": [
+     {
+      "name": "NVIDIA GPUs (해외 데이터센터 임대분)",
+      "role": "이번 규제의 직접 차단 대상"
+     },
+     {
+      "name": "Huawei Ascend",
+      "role": "중국의 NVIDIA 대체 AI 훈련·추론 칩"
+     }
+    ],
+    "watch_next": [
+     "BIS 신규 규정의 구체적 시행 세부사항 및 동남아 4개국 명단 공개 여부",
+     "Z.AI·Moonshot 등 중국 AI 랩의 차세대 모델 출시 지연 정도",
+     "Huawei Ascend 및 Alibaba 자체 칩의 양산·공급 확대 속도"
+    ]
+   },
+   "related": [],
+   "uid": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+   "body": "Additional U.S. chip curbs are likely to widen the gap between Chinese and American artificial intelligence models, just when companies in the world's second-largest economy were seen as catching up. The Department of Commerce's Bureau of Industry and Security, or BIS, introduced a rule this month that is intended to block Chinese firms from accessing Nvidia chips located in data centers outside of China. Washington is attempting to close a loophole that gave Chinese firms access to advanced AI chips even though those semiconductors could not be shipped to China. \"These rules matter more than earlier rounds because they target the main workaround Chinese labs have relied on, which is renting Nvidia capacity in data centers outside China, particularly in Southeast Asia,\" Nick Patience, AI lead at Futurum Group, told CNBC. Neoclouds are being told they won't be able to purchase Nvidia chips if any of the computing capacity will be rented by Chinese companies, CNBC reported last week. The Financial Times reported that Nvidia has told suppliers to stop shipping servers to four south-east Asian countries. There are already signs the curbs are impacting development timelines for China's artificial intelligence labs. Reuters, citing people familiar with the matter, reported last week that Chinese firm Z.AI has fallen behind schedule on its next flagship AI model while Moonshot expects development cycles to lengthen. Training more capable models requires access to data centers and advanced chips. Nvidia's most advanced chips are already barred from being sent to China. Chinese companies have therefore had to rely on a mix of overseas data centers, older Nvidia chips and semiconductors being produced by the country's tech champion Huawei. Meanwhile, OpenAI and Anthropic have looked to crack down on distillation attempts by Chinese AI firms. The term broadly refers to the training of an AI model using the output or answers from another more advanced model. Together, the new restrictions and anti-distillation efforts could hamper the development of frontier models from China. \"The hardest hit will be frontier-scale training runs, such as Z.ai's planned 3-trillion-parameter model, while the smaller, efficient open-weight models where Chinese labs have been strongest will be hit far less, at least in the near term, since the labs likely have enough capacity at home to train them,\" Patience said. \"That said, if the US labs' anti-distillation measures work, those smaller models lose the larger models they learn from and their quality gains could slow over 2027.\" China's AI gains face new pressure Washington's move comes at a pivotal time when Chinese models, especially the open-weight ones, were seen as closing the gap on U.S. rivals. \"I expect the gap between the best US and Chinese frontier models to widen through 2027 until Huawei and other domestic chips arrive in sufficient volume,\" Patience said. \"Chinese open-weight models will stay competitive on cost a"
+  },
+  {
+   "source": "The Verge · nvidia",
+   "category": "media",
+   "kind": "feed",
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "date": "2026-11-30 06:43",
+   "score": 9,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": true,
+    "signal_tags": [
+     "regulation",
+     "export-control"
+    ],
+    "korean_title": "젠슨 황 CEO, 미국 의회에서 칩 우회 수출 의혹 증언",
+    "korean_summary": "NVIDIA CEO 젠슨 황이 중국 스파이 관련 의혹과 칩 우회 수출 의혹에 대해 미국 의회 3개 위원회 비공개 합동 면담에 출석한다"
+   },
+   "summary_data": {
+    "korean_title": "젠슨 황, 이번 주 미 의회 청문회 출석 예정",
+    "korean_summary": "NVIDIA CEO 젠슨 황이 중국 스파이 의혹 인물과의 관계 및 중국 밀수 의심 칩 판매 문제로 이번 주 미 상·하원 청문회에 출석할 예정이다.",
+    "action": {
+     "actor": "Jensen Huang (NVIDIA CEO)",
+     "action": "미 상·하원 청문회 출석 및 비공개 세션 질의 응답",
+     "stage": "Announced",
+     "timeline": "이번 주 (화요일 하원 비공개 세션, 수요일 General Counsel 비공개 세션, 목요일 상원)",
+     "scope": "미 하원 정보·외교위원회 등 3개 위원회 및 상원"
+    },
+    "key_facts": [
+     "**Jensen Huang이 이번 주 미 상·하원 양측에서 증언할 예정**",
+     "NVIDIA General Counsel Tim Teter는 수요일 비공개 하원 위원회 세션에서 질의를 받음",
+     "화요일에는 정보위원회·외교위원회 포함 3개 하원 위원회가 Huang을 비공개 세션에 참석시킴",
+     "**Huang은 중국 스파이로 의심되는 Alice Huang과의 관계, 그리고 중국으로 밀수되었을 가능성이 있는 중개업체 대상 칩 판매에 대해 집중 질의를 받을 것으로 예상됨**",
+     "목요일에는 상원 청문회도 예정"
+    ],
+    "why_matters": "**이번 청문회는 NVIDIA의 대중(對中) 칩 수출 통제 준수 여부와 지정학적 리스크 관리 능력에 대한 미 정부의 직접적 검증**이 될 수 있다. 결과에 따라 NVIDIA의 중국 매출 전략과 미 정부와의 관계, 나아가 반도체 수출 규제 정책 전반에 영향을 줄 수 있다.",
+    "subject_angle": "**NVIDIA의 핵심 경영진이 직접 지정학적·보안 리스크에 대한 의회 조사 대상이 되는 것은 회사의 평판과 대중국 사업 전략에 직접적 타격**이 될 수 있으며, AI 칩 수출 정책에 대한 추가 규제 압박으로 이어질 가능성이 있다.",
+    "focus_angle": "본 사안은 NVIDIA의 데이터센터/AI GPU 수출 통제 이슈로, 자동차·로봇 산업에 직접적 연관성은 **미확인**이나, NVIDIA 칩에 대한 수출 규제 강화 시 자율주행·휴머노이드 로봇 개발에 활용되는 NVIDIA 컴퓨팅 플랫폼(DRIVE, Jetson 등)의 중국 시장 공급 및 글로벌 공급망 전략에 간접적 영향을 줄 가능성이 있다.",
+    "companies": [
+     {
+      "name": "NVIDIA",
+      "context": "CEO와 법률 고문이 의회 청문회 증언 대상"
+     },
+     {
+      "name": "Alice Huang",
+      "context": "중국 스파이로 의심되는 인물, Jensen Huang과의 관계가 조사 대상"
+     }
+    ],
+    "products": [],
+    "watch_next": [
+     "목요일 상원 청문회에서 추가로 공개되는 발언·질의 내용",
+     "청문회 결과에 따른 대중국 칩 수출 정책 변화 여부",
+     "NVIDIA의 공식 대응 성명 또는 후속 조치"
+    ]
+   },
+   "related": [],
+   "uid": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "body": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China . On Thursday, Huang will then have to face the Sen … Read the full story at The Verge."
+  },
+  {
+   "source": "한국경제 IT",
+   "category": "kr",
+   "kind": "feed",
+   "title": "젠슨 황, AI칩 中 우회 수출 의혹 직접 증언…GTC 대신 의회로",
+   "link": "https://www.hankyung.com/article/2026112969607",
+   "date": "2026-11-29 14:20",
+   "score": 9,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": true,
+    "signal_tags": [
+     "regulation",
+     "export-control"
+    ],
+    "korean_title": "황의 의회 증언으로 GTC 기조연설 취소, 경영진 분산 발표",
+    "korean_summary": "황의 의회 증언으로 GTC 워싱턴DC 기조연설이 취소되고 4명 부사장이 AI 인프라, 보안, 피지컬 AI, 오픈 AI 모델을 각각 발표한다"
+   },
+   "summary_data": {
+    "korean_title": "젠슨 황, GTC 기조연설 대신 美 의회서 中 수출통제 우회 의혹 증언",
+    "korean_summary": "젠슨 황 NVIDIA CEO가 경영에 복귀했지만 GTC 워싱턴DC 기조연설 대신 하원·상원 의회에 출석해 AI 반도체의 中 우회 수출 의혹에 대해 증언한다.",
+    "action": {
+     "actor": "Jensen Huang (NVIDIA CEO)",
+     "action": "GTC 기조연설을 부사장 4인에게 넘기고 하원 비공개 면담(12월 1일) 및 상원 공개 청문회(12월 3일)에 출석해 수출통제 우회 의혹 증언",
+     "stage": "Announced",
+     "timeline": "2026년 12월 1일(하원 비공개), 12월 2일(법률고문 Tim Teter 출석), 12월 3일(상원 공개 청문회)",
+     "scope": "NVIDIA AI 반도체의 中 제3국 우회 수출 의혹, 싱가포르 기업 MegaSpeed 관련 거래"
+    },
+    "key_facts": [
+     "엔비디아 이사회는 **11월 22일 황을 CEO·이사로 복귀시키기로 결정**했고 23일 발표했다",
+     "GTC 워싱턴DC 기조연설 자리에 Ian Buck, Justin Boitano, Kari Briski, Lev Lavredian 등 **부사장 4인이 투입**됐다",
+     "하원 외교위·정보위·미중전략경쟁특위가 12월 1일 황, 12월 2일 법률고문 Tim Teter의 비공개 합동 면담을 요청했다",
+     "**12월 3일 상원 은행위원회 공개 청문회** 주제는 '미국의 AI 우위 보호: 미국 수출통제 감독'이다",
+     "하원 위원회는 싱가포르 기업 MegaSpeed 관련 거래와 NVIDIA 제품의 中 군사 목적 전용 가능성을 조사 대상으로 명시했다"
+    ],
+    "why_matters": "AI 반도체 1위 기업 CEO가 기술 컨퍼런스 대신 의회 증언에 나서는 것은 **수출통제 위반 의혹이 단순 기업 이슈를 넘어 국가안보·정치 쟁점으로 확대**됐음을 의미한다. 증언에서 새로운 사실이 드러날 경우 반도체 업계 전반의 中 수출 관행에 대한 규제 강화로 이어질 수 있다.",
+    "subject_angle": "**GTC 기술 메시지가 정치적 리스크에 가려지는 상황**은 NVIDIA의 中 매출 의존도와 수출통제 리스크가 투자자·고객 신뢰에 미치는 영향을 부각시키며, 신설된 국가안보·수출통제위원회는 향후 사업 운영에 대한 내부 거버넌스 강화 신호로 읽힌다.",
+    "focus_angle": "GTC에서는 부사장급이 '피지컬 AI' 세션을 통해 자율주행·로보틱스 전략을 계속 소개하지만, **수출통제 조사로 인한 정치적 불확실성이 장기화될 경우 DRIVE·Jetson 등 NVIDIA 컴퓨팅 플랫폼에 의존하는 자동차 OEM 및 휴머노이드 로봇 업체들의 공급 리스크 평가에 영향**을 줄 수 있다.",
+    "companies": [
+     {
+      "name": "NVIDIA",
+      "context": "AI 반도체 수출통제 우회 의혹의 중심 기업, CEO 복귀 및 의회 증언 당사자"
+     },
+     {
+      "name": "MegaSpeed",
+      "context": "싱가포르 기업, 조사 대상 거래 관련 당사자로 명시"
+     },
+     {
+      "name": "US House of Representatives (Foreign Affairs, Intelligence, China committees)",
+      "context": "비공개 합동 면담 요청 및 조사 주체"
+     },
+     {
+      "name": "US Senate Banking Committee",
+      "context": "12월 3일 공개 청문회 주관"
+     }
+    ],
+    "products": [
+     {
+      "name": "GTC Washington DC",
+      "role": "기존 황 CEO 기조연설 예정 행사, 현재 부사장 발표로 대체"
+     }
+    ],
+    "watch_next": [
+     "12월 1일 하원 비공개 면담 속기록 내용 공개 여부",
+     "12월 3일 상원 공개 청문회에서 황의 발언 및 新 수출통제 규제 제안 여부",
+     "GTC에서 발표될 Physical AI·AI 인프라 관련 구체적 제품·파트너십 내용"
+    ]
+   },
+   "related": [],
+   "uid": "https://www.hankyung.com/article/2026112969607",
+   "body": "AI 추천 뉴스 젠슨 황, AI칩 中 우회 수출 의혹 직접 증언…GTC 대신 의회로 젠슨 황 엔비디아 최고경영자(CEO)가 경영 일선에 복귀했지만 다음 주 미국 워싱턴DC에서 열리는 개발자회의 'GTC'에서는 기조연설 대신 의회 증언에 나설 전망이다. 29일 엔비디아 GTC 공식 홈페이지에 따르면 다음 달 1일 주요 발표자로 이언 벅, 저스틴 보이타노, 카리 브리스키, 레브 레바레디언 등 부사장 4명이 안내됐다. 당초 황이 기조연설을 할 예정이던 자리에 경영진이 나눠 AI 인프라와 보안, 피지컬 AI, 개방형 AI 모델, AI 에이전트 등의 기술과 사업 전략을 소개하는 방식이다. 황은 당초 이날 오후 2시부터 2시간 동안 산업 구조를 재편하고 미국의 경제성장을 견인할 AI 기술 혁신을 소개할 예정이었다. 기존 기조연설 안내 페이지에는 황의 이름이 남아 있지만 현재 행사 메인 페이지와 일정에는 부사장들의 발표가 전면에 배치됐다. 그렇지만 일각에서는 엔비디아가 젠슨 황의 행사 불참을 공식 발표한 게 아니라는 점에서 다른 일정에 모습을 드러낼 가능성은 남아 있다고 관측하고 있다. GTC는 엔비디아가 개발자와 연구자, 기업 고객 등을 대상으로 AI 반도체와 소프트웨어 생태계를 소개하는 행사다. 이번 워싱턴DC 행사는 30일 워크숍을 시작으로 다음 달 1~3일 본회의와 전시가 이어진다. 정부 관계자와 정책 입안자도 참석해 기술 개발뿐 아니라 AI 인프라와 보안, 산업 경쟁력 등을 논의한다. 황은 기조연설이 예정됐던 다음 달 1일 하원 외교위원회와 정보위원회, 미중전략경쟁특별위원회의 비공개 합동 면담에 출석한다. 이튿날인 2일에는 팀 테터 엔비디아 법률고문이 같은 위원회에 출석한다. 두 사람의 진술은 비공개로 진행되지만 속기록으로 남는다. 하원 3개 위원회 위원장들은 공동성명에서 중국 측 인사들이 미국의 첨단 반도체에 접근하는 과정에서 황과 엔비디아가 어떤 역할을 했는지, 중국 정보기관과 연계됐을 가능성이 제기된 인물이 사건에 어떻게 관여했는지 확인하겠다고 밝혔다. 황의 복귀 이후에도 \"엔비디아 이사회의 짧은 내부 조사와 황의 복귀가 규명해야 할 국가안보 위협과 의문을 없애지는 않는다\"며 예정된 조사를 이어가겠다는 입장을 내놨다. 의회가 들여다보는 핵심 사안은 미국의 수출통제 대상인 첨단 AI 반도체가 제3국 거래 등을 거쳐 중국으로 넘어갔는지다. 하원 위원회들은 테터에게 보낸 출석 요청서에서 싱가포르 기업 메가스피드와 관련한 거래, 엔비디아 제품의 중국 군사 목적 전용 가능성, 미국의 수출통제 정책과 조사에 대한 엔비디아의 대응 등을 조사 대상으로 명시했다. GTC 마지막 날인 다음 달 3일 오전 10시에는 황이 상원 은행위원회 공개 청문회에 출석한다. 청문회 주제는 '미국의 AI 우위 보호: 미국 수출통제 감독'이다. 사퇴와 복귀 사태 이후 황이 공개적으로 의회 질의에 답하는 자리가 될 전망이다. 황의 CEO 복귀 과정에 트럼프 행정부가 관여한 경위도 쟁점이다. 엔비디아가 미국 증권거래위원회(SEC)에 제출한 공시에 따르면 이사회는 지난 22일 황을 CEO와 이사로 복귀시키기로 결정했고, 이를 23일 발표했다. 이사회는 미국 정부 고위급 인사들의 의견을 들었으며 이를 토대로 황의 복귀가 국가안보 위험을 초래하지 않는다고 판단했다고 설명했다. 엔비디아는 복귀 결정과 별개로 황이 외국 정보기관의 공작 대상이 됐다는 의혹에 대한 독립 조사는 계속한다고 밝혔다. 사외이사들로 구성된 국가안보·수출통제위원회도 신설해 무역 규정 준수와 안보 위험을 감독하기로 했다. 특히 민주당을 필두로 한 의원들의 문제 제기는 이어지고 있다. 하원 민주당 의원들은 지난 24일 트럼프 대통령에게 보낸 서한에서 엔비디아 내부 조사와 의회 조사가 진행 중인 상황에서 황을 복귀시킨 결정을 비판하고, 행정부가 복귀 과정에 어떤 역할을 했는지 설명하라고 요구했다. 트럼프 대통령은 최근 뉴욕포스트 인터뷰에서 황에 대한 사면은 언제나 선택지가 될 수 있다면서도 실제 사면이 필요하지는 않을 것으로 본다는 입장을 밝혔다. 월가에서는 의회 증언이 GTC의 기술 발표보다 더 큰 관심을 끌 가능성에 주목하고 있다. 스톤엑스의 코디 에이커리 애널리스트는 \"황의 의회 출석으로 엔비디아의 기술적 성과가 주목받지 못할 수 있다\"고 지적했다. 잭스투자리서치의 존 블랭크 수석 주식 전략가는 \"첨단 반도체가 중국으로 흘러간 경위에 관한 새로운 사실이 드러나면 파장이 반도체 업계 전반으로 확산할 수 있다\"고 내다봤다. 김소연 한경닷컴 기자 sue123@hankyung.com"
+  },
+  {
+   "source": "IT조선",
+   "category": "kr",
+   "kind": "feed",
+   "title": "아마존, AI칩 외부 판매…2027년 출하 목표로 엔비디아와 경쟁",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002103",
+   "date": "2026-11-30 18:18",
+   "score": 8,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Business-Finance",
+    "is_focus": true,
+    "signal_tags": [],
+    "korean_title": "아마존, 2027년 Trainium 칩 외부 판매로 NVIDIA와 경쟁",
+    "korean_summary": "아마존이 자체 개발 AI 칩 Trainium을 2027년부터 외부 기업에 판매하며 NVIDIA가 지배한 AI 반도체 시장에 진입한다"
+   },
+   "summary_data": {
+    "korean_title": "아마존, 자체 AI칩 트레이니움 외부 판매로 엔비디아 정면 공략",
+    "korean_summary": "아마존이 자체 개발 AI 반도체 트레이니움을 외부 기업에 직접 판매하며 2027년 말 첫 출하를 목표로 엔비디아가 장악한 AI 반도체 시장에 도전한다.",
+    "action": {
+     "actor": "Amazon",
+     "action": "자체 AI 반도체 Trainium을 외부 기업에 직접 판매",
+     "stage": "Announced",
+     "timeline": "2027년 말 첫 출하 목표",
+     "scope": "외부 기업 대상, 지역 미확인"
+    },
+    "key_facts": [
+     "아마존이 자체 개발 AI 반도체 **'Trainium'**을 외부 기업에 직접 판매하기로 함",
+     "**2027년 말 첫 출하를 목표**로 한다",
+     "Andy Jassy CEO가 지난달 실적 발표에서 외부 판매 계획을 공개",
+     "창업자 Jeff Bezos는 반도체가 Prime 멤버십, 온라인 마켓플레이스, AWS에 이어 아마존의 네 번째 핵심 사업이 될 수 있다고 언급",
+     "Jassy CEO는 AWS 내부 사용 물량까지 판매액으로 환산하면 아마존의 (수치 미확인) 규모가 커진다고 언급"
+    ],
+    "why_matters": "**클라우드 최대 사업자인 Amazon이 자체 AI칩을 외부에도 판매**하겠다는 것은 엔비디아 GPU 중심의 AI 반도체 공급망에 대한 하이퍼스케일러의 탈종속 시도를 외부 시장 확장으로까지 넓히는 신호다. 이는 Google TPU, Microsoft Maia 등 자체칩 진영과 함께 엔비디아의 독점적 지위에 대한 경쟁 압력을 가중시킬 수 있다.",
+    "subject_angle": "NVIDIA 입장에서는 **최대 클라우드 고객 중 하나인 Amazon이 경쟁 공급자로 전환**하는 움직임으로, 데이터센터 AI 가속기 시장에서의 점유율 방어와 CUDA 생태계 종속성 유지가 더욱 중요한 과제로 부각된다.",
+    "focus_angle": "본문은 데이터센터 AI 반도체 경쟁에 한정된 내용으로 자동차·로봇(OEM·자율주행·휴머노이드) 관련 사실은 확인되지 않으나, **AI 칩 공급 구조의 다변화가 장기적으로 자율주행·로봇 학습용 대규모 컴퓨팅 비용과 공급 선택권에 영향**을 줄 가능성은 있다.",
+    "companies": [
+     {
+      "name": "Amazon",
+      "context": "자체 AI칩 Trainium 개발 및 외부 판매 추진 주체"
+     },
+     {
+      "name": "AWS",
+      "context": "Trainium 내부 사용 고객, 아마존 클라우드 사업부"
+     },
+     {
+      "name": "NVIDIA",
+      "context": "현재 AI 반도체 시장 장악 기업, Amazon의 경쟁 대상"
+     }
+    ],
+    "products": [
+     {
+      "name": "Trainium",
+      "role": "아마존이 외부 판매를 추진하는 자체 AI 반도체"
+     }
+    ],
+    "watch_next": [
+     "Trainium 외부 판매 가격·고객사 공개 여부",
+     "2027년 말 첫 출하 일정의 구체화 및 지연 여부",
+     "NVIDIA의 데이터센터 매출·점유율 변화 추이"
+    ]
+   },
+   "related": [],
+   "uid": "https://it.chosun.com/news/articleView.html?idxno=3000000002103",
+   "body": "아마존이 자체 개발한 인공지능(AI) 반도체 ‘트레이니움’을 외부 기업에 직접 판매한다. 아마존은 2027년 말 첫 출하를 목표로 엔비디아가 장악한 AI 반도체 시장을 공략한다는 전략이다.30일(현지시각) 블룸버그통신에 따르면 앤디 재시 아마존 최고경영자(CEO)는 지난달 실적 발표에서 자체 AI칩의 외부 판매 계획을 밝혔다. 창업자 제프 베조스는 반도체가 프라임 멤버십, 온라인 마켓플레이스, AWS에 이어 아마존의 네 번째 핵심 사업이 될 수 있다고 봤다. 재시 CEO는 앞서 AWS가 사용하는 물량까지 판매액으로 환산하면 아마존의"
+  },
+  {
+   "source": "Google News · Android Headlines",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Samsung’s First Humanoid Robot Will Debut at CES 2027 With NVIDIA’s Brain and Galaxy Foldable Hands",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVYxbTI1alVVUWVzOURVY3AwTVBaMVJxSE9hVHNqbkZoNDlDV09mdGZsSVNJay1nSWV2WnlWUHZpS1BnbzdlWHNLOTMyb3htSEIzUl9jZmU3bEMwN0FwQnFQSGxSX2xNV1o3ajhJQnBpZHdKYXhDV0NUMndTTE5XempuTXRfMlVGLTE2OUNiSXIwd2RiRkJSdnZ2Rjdzb0pJS1FF?oc=5",
+   "date": "2026-11-30 01:16",
+   "score": 8,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "partnership",
+     "robotics"
+    ],
+    "korean_title": "Samsung 휴머노이드 로봇 CES 2027 NVIDIA 기술 탑재",
+    "korean_summary": "Samsung이 CES 2027에서 NVIDIA 기술을 탑재한 휴머노이드 로봇 공개 예정"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVYxbTI1alVVUWVzOURVY3AwTVBaMVJxSE9hVHNqbkZoNDlDV09mdGZsSVNJay1nSWV2WnlWUHZpS1BnbzdlWHNLOTMyb3htSEIzUl9jZmU3bEMwN0FwQnFQSGxSX2xNV1o3ajhJQnBpZHdKYXhDV0NUMndTTE5XempuTXRfMlVGLTE2OUNiSXIwd2RiRkJSdnZ2Rjdzb0pJS1FF",
+   "body": ""
+  },
+  {
+   "source": "Google News · shattered.io",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Huang’s Nvidia Faces 3 Congress Sessions From Dec. 1",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcW5FNkk0U0Z1YW5iUHl5Umk2dm9URG1fVVdHS29ySngtczVsT3NfSFpwYXJUUEp5SlpxZmROSjJKU3dSQjZnRUFsT0FkXzNEQXFhS1BjaGFSQ0g2SkEzWkNxQjQ3bnRhSHd0YmFCVERLSE9FZC1qdkNScU93aTlxRE1vT0g2am9VVm9SLUQ0MlU?oc=5",
+   "date": "2026-11-30 10:15",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "황젠순 NVIDIA CEO, 12월 1일부터 의회 증언 3회",
+    "korean_summary": "황젠순 NVIDIA CEO가 12월 1일부터 의회에 연속 3회 출석 증언 예정."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcW5FNkk0U0Z1YW5iUHl5Umk2dm9URG1fVVdHS29ySngtczVsT3NfSFpwYXJUUEp5SlpxZmROSjJKU3dSQjZnRUFsT0FkXzNEQXFhS1BjaGFSQ0g2SkEzWkNxQjQ3bnRhSHd0YmFCVERLSE9FZC1qdkNScU93aTlxRE1vT0g2am9VVm9SLUQ0MlU",
+   "body": ""
+  },
+  {
+   "source": "Google News · Briefs Finance",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia CEO Jensen Huang Faces Congress Over Chips",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWDVpVzB2SklKdm1FVEctWTQ3ZmVZajF0WFNxbjlIWC0xZ2JYNU41M21LbTZ4aDJCcVVEZmJYRTFIanR6Q0lUWUxGWEV0R2FyelZyTmNjOHNHN18wc0E0TG5jU2tBbVQzY2hLUDk5bDZiQjlHSFV2YmRBaHliVjRyQmRDWWpVTEpXYTlPbTVDMmJhUQ?oc=5",
+   "date": "2026-11-30 07:28",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "NVIDIA CEO 황젠순, 칩 이슈로 의회 증언",
+    "korean_summary": "황젠순 NVIDIA CEO가 칩 관련 이슈로 의회에서 증언."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWDVpVzB2SklKdm1FVEctWTQ3ZmVZajF0WFNxbjlIWC0xZ2JYNU41M21LbTZ4aDJCcVVEZmJYRTFIanR6Q0lUWUxGWEV0R2FyelZyTmNjOHNHN18wc0E0TG5jU2tBbVQzY2hLUDk5bDZiQjlHSFV2YmRBaHliVjRyQmRDWWpVTEpXYTlPbTVDMmJhUQ",
+   "body": ""
+  },
+  {
+   "source": "Google News · Bloomberg.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "US Floats Tighter Chip Curbs Ahead of Testimony From Nvidia’s Huang",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlhqaUJnZndNRG1SaUFjdVRhTEgyU2ZZampZZEU2Smc1RkIxMnVwQk4xRGJsMEhZck54VWtjOXR1VEdwZGp1MlpJbHlnTi1PUTh3NmVHZkFxeG0yaEhfaWtNX0xrdF9KZlpqS00xMXJYVUUyU0lyREpRcGo4ZGhCTi1COXhTZVVFWURTaUtTSEFKZmlfYUc4Q2Q4UDNadzV0bU84TWktc1h5NG1TZkoyRkpTT2xnd3VNQ0Q4anJR?oc=5",
+   "date": "2026-11-30 06:36",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "NVIDIA 황젠순 증언 앞두고 미국, 더 강화된 칩 규제 추진",
+    "korean_summary": "미국이 NVIDIA CEO 황젠순의 의회 증언을 앞두고 반도체 수출 규제를 강화하려는 움직임을 보이고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlhqaUJnZndNRG1SaUFjdVRhTEgyU2ZZampZZEU2Smc1RkIxMnVwQk4xRGJsMEhZck54VWtjOXR1VEdwZGp1MlpJbHlnTi1PUTh3NmVHZkFxeG0yaEhfaWtNX0xrdF9KZlpqS00xMXJYVUUyU0lyREpRcGo4ZGhCTi1COXhTZVVFWURTaUtTSEFKZmlfYUc4Q2Q4UDNadzV0bU84TWktc1h5NG1TZkoyRkpTT2xnd3VNQ0Q4anJR",
+   "body": ""
+  },
+  {
+   "source": "Google News · 24/7 Wall St.",
+   "category": "media",
+   "kind": "gnews",
+   "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5",
+   "date": "2026-11-30 09:34",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "미국 수출 규제, NVIDIA의 중국 경쟁사에 700억 달러 기회 제공",
+    "korean_summary": "미국의 반도체 수출 규제가 중국 경쟁사들에게 700억 달러 규모의 시장 기회를 열어주고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs",
+   "body": ""
+  },
+  {
+   "source": "Google News · Crypto Briefing",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia Blackwell Ultra servers surface in Shanghai, raising export control questions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczNFNFhmMXlwbmFIVmlodXZUNU5naE9Rek12NzNWUnVreFNyQkszNmVzYjk3N0ptZnR0U0hMVDZEeWpFZVgwT0dqNFZnZXNUMDdzbHpoLW5rcDdPQlZOTFgwNzAwYWt1Rm9JZWwwLUxJbW83WWRnNVFjU0kwV3N3M3RpREFFcXpmMWFB?oc=5",
+   "date": "2026-11-30 08:53",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "new-chip",
+     "export-control"
+    ],
+    "korean_title": "상하이에서 발견된 NVIDIA Blackwell Ultra 서버, 수출 규제 우려 제기",
+    "korean_summary": "NVIDIA Blackwell Ultra 서버가 상하이에서 발견되면서 수출 규제와 관련한 우려가 제기되었다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczNFNFhmMXlwbmFIVmlodXZUNU5naE9Rek12NzNWUnVreFNyQkszNmVzYjk3N0ptZnR0U0hMVDZEeWpFZVgwT0dqNFZnZXNUMDdzbHpoLW5rcDdPQlZOTFgwNzAwYWt1Rm9JZWwwLUxJbW83WWRnNVFjU0kwV3N3M3RpREFFcXpmMWFB",
+   "body": ""
+  },
+  {
+   "source": "Google News · Memeburn",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia Southeast Asia Shipments Paused in 2026: 4 Countries",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56TnJ5YS1yakxvZS16RS0wRWZIVUpWOEpBcUFTQWVKT1hhNk1sMXR3YWNLVjJZWkFpRXlVVTVfbVpwRGM3bVJoS2RvWnAwQ3AtWkRJdlhuWlVmdmIzekMyaVZjR1duaUVsZ2c?oc=5",
+   "date": "2026-11-30 10:21",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control"
+    ],
+    "korean_title": "NVIDIA 동남아시아 선적 4개국에서 일시 중단",
+    "korean_summary": "NVIDIA의 동남아시아 지역 선적이 4개 국가에서 일시 중단되는 수출 규제 사태가 발생했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56TnJ5YS1yakxvZS16RS0wRWZIVUpWOEpBcUFTQWVKT1hhNk1sMXR3YWNLVjJZWkFpRXlVVTVfbVpwRGM3bVJoS2RvWnAwQ3AtWkRJdlhuWlVmdmIzekMyaVZjR1duaUVsZ2c",
+   "body": ""
+  },
+  {
+   "source": "Google News · WMAL",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Republicans Plan Aggressive Probe of Nvidia CEO",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0dpbUItZ3N5aEJjakRSY2Rza2xHcFlDdmV2ZmNSN1FwTDdidGJVUVdIQ0hLc2J2Zmdlcl8yd1NPQjRmV2M2UFhERDRYLXlqLUdEZ0pXcHEzN1k3OFVFcVFaVEpLcldURDd3MUVGQXBJZld0dy1tLWR4N2RSTXVkekRqSGt6SEU?oc=5",
+   "date": "2026-11-30 11:09",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "공화당, NVIDIA CEO 강경 조사 추진",
+    "korean_summary": "공화당이 NVIDIA CEO에 대한 적극적 조사를 계획 중"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0dpbUItZ3N5aEJjakRSY2Rza2xHcFlDdmV2ZmNSN1FwTDdidGJVUVdIQ0hLc2J2Zmdlcl8yd1NPQjRmV2M2UFhERDRYLXlqLUdEZ0pXcHEzN1k3OFVFcVFaVEpLcldURDd3MUVGQXBJZld0dy1tLWR4N2RSTXVkekRqSGt6SEU",
+   "body": ""
+  },
+  {
+   "source": "Hacker News",
+   "category": "community",
+   "kind": "feed",
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "date": "2026-11-30 03:28",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "연방 수사 4건, NVIDIA 칩 9억 7천만 달러 중국 적발",
+    "korean_summary": "연방 수사 4건에서 NVIDIA 칩과 서버 974백만 달러가 중국으로 추적됨"
+   },
+   "summary_data": {
+    "korean_title": "NVIDIA 금지 칩 밀수 사건 4건, 9.74억 달러 규모로 중국 유입 확인",
+    "korean_summary": "미국 검찰이 NVIDIA의 수출 금지 GPU(A100·H100·H200·B200)를 동남아시아 경유 위장 거래로 중국에 밀반출한 4건의 연방 사건을 2025년 11월부터 2026년 10월까지 기소했으며, 총 **9.74억 달러 규모**의 칩·서버가 관련된 것으로 드러났다.",
+    "action": {
+     "actor": "미국 연방검찰 (Department of Justice)",
+     "action": "NVIDIA 수출 금지 GPU(A100, H100, H200, B200)를 위장 서류와 페이퍼컴퍼니를 통해 동남아시아 경유 중국으로 밀반출한 4개 조직을 기소",
+     "stage": "Filed",
+     "timeline": "2025년 11월 20일(Tampa) ~ 2026년 10월 1일(Earthmade)",
+     "scope": "미국 내 4개 조직(Tampa, Houston/Missouri City, Supermicro 관련, Los Angeles 기반 Earthmade), 중국行 유통"
+    },
+    "key_facts": [
+     "2025년 11월부터 2026년 10월까지 4개 사건에서 11명이 기소되었으며, 총 **$974M 규모**의 NVIDIA 칩·서버가 중국으로 전달된 것으로 명시됨",
+     "Supermicro 관련 사건이 최대 규모로, $2.5B 서버 거래 중 **$510M이 B200·H200 칩을 포함해 중국에 도달**",
+     "Tampa 사건(Janford Realtor LLC)은 A100 400개와 H200 50개를 Malaysia·Thailand 경유로 수출하려다 적발, $3.89M 송금 확인",
+     "Houston 사건(Hao Global LLC)은 H100·H200을 'adapter modules'·'computer servers'로 허위 표기해 $160M 규모 밀반출",
+     "Alan Hao Hsu(2025년 10월)와 Willy Sun(2026년 10월)이 이미 유죄를 인정했으며, Hsu 선고는 2027년 5월 26일로 연기됨"
+    ],
+    "why_matters": "미국의 수출통제(Export Control Reform Act)가 반복적으로 우회되고 있음을 보여주며, 동남아 경유 삼각 거래가 NVIDIA 첨단 GPU의 대중국 유입 통제 실효성에 구조적 한계가 있음을 드러낸다. 이는 미중 기술패권 경쟁 속에서 **규제 강화 및 공급망 검증 압박**이 NVIDIA와 협력사 전반에 확산될 가능성을 시사한다.",
+    "subject_angle": "NVIDIA는 자사 제품이 범죄 네트워크에 의해 불법 유통된 점에 대해 직접적 책임을 거리를 두었으나, 규제 당국의 **공급망 추적 요구가 강화**될 경우 판매·유통 체계 전반에 대한 컴플라이언스 부담이 커질 수 있다. 반복되는 밀수 사건은 중국向 고성능 GPU 수요가 여전히 크다는 것을 역설적으로 보여주며, 향후 수출통제 정책 변화의 압력 요인이 될 수 있다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "NVIDIA",
+      "context": "밀반출 대상 GPU(A100, H100, H200, B200)의 제조사, 사건 관련 자사 정책 위반이라며 거리 두기"
+     },
+     {
+      "name": "Supermicro",
+      "context": "서버 판매와 관련된 임직원(Wally Liaw, Steven Chang, Willy Sun)이 기소된 사건의 당사자, 자사 정책 위반이라 반박"
+     },
+     {
+      "name": "Janford Realtor LLC",
+      "context": "Tampa 소재 부동산업 위장 셸컴퍼니, 실제로는 A100·H200 칩 수출"
+     },
+     {
+      "name": "Hao Global LLC",
+      "context": "Texas 소재 셸컴퍼니, H100·H200을 허위 품목으로 표기해 수출"
+     },
+     {
+      "name": "Earthmade Computer",
+      "context": "Los Angeles 기반 업체, Kuala Lumpur 경유로 중국行 서버 수출"
+     }
+    ],
+    "products": [
+     {
+      "name": "NVIDIA A100",
+      "role": "Tampa 사건에서 밀반출된 GPU, 400개 수출 확인"
+     },
+     {
+      "name": "NVIDIA H100",
+      "role": "Houston·Supermicro 사건에서 밀반출된 GPU"
+     },
+     {
+      "name": "NVIDIA H200",
+      "role": "4개 사건 모두에서 등장한 밀반출 대상 GPU"
+     },
+     {
+      "name": "NVIDIA B200",
+      "role": "Supermicro 관련 사건에서 중국行으로 확인된 최신 GPU"
+     }
+    ],
+    "watch_next": [
+     "Hsu(2027년 5월 26일) 및 Supermicro 관련자들의 최종 선고 결과",
+     "추가 기소 사건 발생 여부 및 수출통제 집행 강화 조치",
+     "NVIDIA의 유통·재판매 검증 절차 강화 발표 여부"
+    ]
+   },
+   "related": [],
+   "uid": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "body": "Four federal cases filed in the past year describe the same route for Nvidia's banned chips. A shell company buys the hardware. Forged papers hide its true buyer. The boxes pass through a port in Southeast Asia before they land in China. The Export Control Reform Act already binds any firm that resells Nvidia's restricted chips. A violation carries up to 20 years in prison, plus separate smuggling and money laundering counts1357. Prosecutors have charged eleven people under those counts since November 2025, naming roughly $974 million in diverted chips and servers. A California reseller's name joined the list on Oct. 1, 2026, the newest case so far7. Prosecutors opened the oldest one against a Tampa company that posed as a real estate office1. Four Cases, One Playbook Each case follows three steps. A front company buys the chips under a legal-sounding name. Paperwork names a buyer who skips the hardware entirely. A broker in Southeast Asia reroutes the boxes to China. Janford Realtor LLC carried a real estate name, but it moved Nvidia chips instead of listings. Hon Ning Ho and Cham Li ran it from Tampa, Florida, and collected $3.89 million in wire transfers from China1. The ring exported 400 Nvidia A100 chips through Malaysia and Thailand. Agents then stopped a second shipment of 50 H200 chips. John A. Eisenberg leads the Justice Department's national security division. He called the Tampa case \"a deliberate and deceptive effort to transship controlled Nvidia GPUs to China by falsifying paperwork, creating fake contracts and misleading U.S. authorities\"2. Hao Global LLC worked the same way out of Missouri City, Texas. Alan Hao Hsu bought Nvidia H100 and H200 chips from a North Carolina supplier, then shipped them overseas labeled as \"adapter modules\" and \"computer servers\"4. The scheme moved $160 million in chips before agents caught it3. Nicholas J. Ganjei, the U.S. attorney for the Southern District of Texas, spoke about the company at a news conference. \"Hao Global was a shell company that had virtually no assets or resources,\" he said. Supermicro's case moved at a bigger scale. Wally Liaw, Steven Chang and Willy Sun sold $2.5 billion worth of servers to a pass-through firm in Southeast Asia. That firm then forwarded $510 million of that hardware, carrying restricted B200 and H200 chips, on to China56. Greg Lui's company, Earthmade Computer, shipped servers from Los Angeles to Kuala Lumpur, then on to China. Prosecutors put the scheme's full value at $300 million, with $176 million of that moving through wire payments7. Supermicro's case named $510 million in diverted chips, the largest of four Dollar value prosecutors cited for each case, filed November 2025 to October 2026 Each bar is one case. The value is the amount of chips, servers or wire payments the case's own charging documents named, sorted largest first. Each figure measures something slightly different: three are the dollar value of chips or servers named in the case, and the Tamp"
+  },
+  {
+   "source": "Google News · The Manila Times",
+   "category": "media",
+   "kind": "gnews",
+   "title": "j-mex AgileMaster Joins the NVIDIA Isaac Capture Ecosystem",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUnlXWk1oNEkyN0VITGJBenE4dk5NNVJmRmpfWnIzOXBIYzE2RVU3SGxzdUpPMXNKc3pQaEprcndjcVo4TVZvR3Bnb1FqM2U0NDJ2eHNjeldZbXFySEhpTm9mUWpRRU5DWnZvM3FrWmNmS2Z4NjBQb19ISEpnenQ0VzZDN2ZZa184WFp6ZkNvSHNwY2FPdDVGTktvVDBkWDk1VTRPaUJGVS1rcWFmQlY0MG05dXdXdGo1LWRPYTNiTldDZGZ1THIzZE1R0gHPAUFVX3lxTFBZU1FnTnBqSG5XM1NCckdmX3V2WWQ4RFlQNGFxMnFJQnJ5MnFOUWdTM292T3hfNlBGeGs0QWptdE1BMG9OVm0xZjlZMVkwbHpjWlhVRmVfcW51dTV0aUhtSFV2QmdjNVJmYXVsVGtSMWtsckUxUnZGNFU1T2RoX3BsaW1QSDhuUmdsTElDMmtNZkZoMUJKa0JBdWxlMVdLejdFb2dGN2FDc0ZENDlLMlZfVHRZZWxfdjkwRVZHc3U0aTZzVEpPNzZrWWZWT3FENA?oc=5",
+   "date": "2026-11-30 11:24",
+   "score": 6,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 5,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "partnership"
+    ],
+    "korean_title": "j-mex AgileMaster, NVIDIA Isaac 에코시스템 참여",
+    "korean_summary": "j-mex AgileMaster가 NVIDIA Isaac 캡처 에코시스템에 참여"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUnlXWk1oNEkyN0VITGJBenE4dk5NNVJmRmpfWnIzOXBIYzE2RVU3SGxzdUpPMXNKc3pQaEprcndjcVo4TVZvR3Bnb1FqM2U0NDJ2eHNjeldZbXFySEhpTm9mUWpRRU5DWnZvM3FrWmNmS2Z4NjBQb19ISEpnenQ0VzZDN2ZZa184WFp6ZkNvSHNwY2FPdDVGTktvVDBkWDk1VTRPaUJGVS1rcWFmQlY0MG05dXdXdGo1LWRPYTNiTldDZGZ1THIzZE1R0gHPAUFVX3lxTFBZU1FnTnBqSG5XM1NCckdmX3V2WWQ4RFlQNGFxMnFJQnJ5MnFOUWdTM292T3hfNlBGeGs0QWptdE1BMG9OVm0xZjlZMVkwbHpjWlhVRmVfcW51dTV0aUhtSFV2QmdjNVJmYXVsVGtSMWtsckUxUnZGNFU1T2RoX3BsaW1QSDhuUmdsTElDMmtNZkZoMUJKa0JBdWxlMVdLejdFb2dGN2FDc0ZENDlLMlZfVHRZZWxfdjkwRVZHc3U0aTZzVEpPNzZrWWZWT3FENA",
+   "body": ""
+  },
+  {
+   "source": "IT조선",
+   "category": "kr",
+   "kind": "feed",
+   "title": "“황 CEO 신뢰하지 않는다”…美 의회, 엔비디아 칩 中 유입 추궁",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002099",
+   "date": "2026-11-30 18:18",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "미 의회 엔비디아 황 CEO 신뢰도 의문, 중국 칩 유입 관련 청문회 예정",
+    "korean_summary": "미국 의원들이 황 CEO를 신뢰하지 않는다고 발언했으며, 12월 1~3일 중국으로의 엔비디아 칩 유입 경위에 대한 청문회를 개최할 예정이다."
+   },
+   "summary_data": {
+    "korean_title": "美 의회, 엔비디아 젠슨 황 CEO 대중국 칩 유출 추궁 예고",
+    "korean_summary": "미국 의회가 엔비디아 반도체의 중국 유입 의혹을 이유로 젠슨 황 CEO와 최고법률책임자를 12월 1~3일 잇따라 소환해 비공개 면담과 공개 청문회를 진행한다.",
+    "action": {
+     "actor": "미국 하원·상원 위원회",
+     "action": "엔비디아 CEO 및 최고법률책임자를 비공개 면담·공개 청문회에 소환해 대중 수출 통제 위반 의혹 추궁",
+     "stage": "Report",
+     "timeline": "2025년(또는 2026년) 12월 1일~3일",
+     "scope": "엔비디아 반도체 대중국 수출 관련, 미국 하원·상원 위원회"
+    },
+    "key_facts": [
+     "**상원 은행위원회 소속 피트 리케츠 의원**이 폭스뉴스 인터뷰에서 황 CEO를 '신뢰하지 않는다'고 발언",
+     "12월 1일 황 CEO가 **하원 외교위원회·정보위원회·미중전략경쟁특별위원회 공동 비공개 면담**에 출석",
+     "12월 2일 엔비디아 최고법률책임자 팀 테터가 동일 위원회 질의에 응답",
+     "12월 3일 황 CEO가 상원 은행위원회의 **수출 통제 관련 공개 청문회**에 증인으로 출석",
+     "백악관은 황 CEO의 복귀를 지지했으나 의회 반응은 냉랭함"
+    ],
+    "why_matters": "엔비디아 칩의 대중국 유입 의혹이 행정부와 의회 간 입장 차이를 드러내며, **수출 통제 정책의 향방**이 엔비디아의 중국 매출과 글로벌 공급망 전략에 직접적 영향을 줄 수 있다. 의회의 신뢰 결여 발언은 향후 추가 규제·입법 압박으로 이어질 가능성을 시사한다.",
+    "subject_angle": "엔비디아는 **미국 정부·의회의 수출 통제 감시 강화**라는 정치적 리스크에 직면했으며, 이는 중국 시장 접근성과 매출 전망에 불확실성을 더하는 요인이다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "NVIDIA",
+      "context": "칩 대중국 유입 의혹의 당사자, CEO·최고법률책임자가 의회 소환 대상"
+     }
+    ],
+    "products": [],
+    "watch_next": [
+     "12월 1~3일 비공개 면담 및 공개 청문회에서 실제 발언·결과 내용",
+     "청문회 이후 추가 수출 통제 법안 발의 여부",
+     "백악관과 의회 간 수출 통제 정책 조율 방향"
+    ]
+   },
+   "related": [],
+   "uid": "https://it.chosun.com/news/articleView.html?idxno=3000000002099",
+   "body": "젠슨 황 엔비디아 최고경영자(CEO)의 복귀를 지지한 백악관과 달리 미국 의회의 반응은 냉랭하다. 상원 은행위원회 소속 공화당 피트 리케츠 의원은 29일(현지시각) 폭스뉴스 인터뷰에서 황 CEO를 “신뢰하지 않는다”고 밝혔다. 블룸버그통신에 따르면 황 CEO는 12월 1일 하원 외교위원회·정보위원회·미중전략경쟁특별위원회가 공동으로 진행하는 비공개 면담에 출석한다. 이튿날에는 팀 테터 엔비디아 최고법률책임자가 같은 위원회 의원들의 질문을 받는다. 3일에는 황 CEO가 상원 은행위원회의 수출 통제 관련 공개 청문회에 증인으로 나선다.의"
+  },
+  {
+   "source": "Google News · Bloomberg.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "What 11 Days as Interim CEO Mean for Nvidia CFO Colette Kress (NVDA)",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1NwTTZoa3VjR0F4NEluUkdybkRpdHZfaHJ4Q0tJWjhGVG9TQ2dNRk9Zd0tpdUpleVRiRlNsN3BTUWhIWDZDZlA3eXAxc0xLaUhheHE2MURLZGtGR0lpcTFCaXFMVDFtSHRGUzdjZDhIT2VtcnNURjg4V1UybmZ1UVZPbzdoMEVEc3RRNWtFclhyNWNFRmtheWs5ZjU2Z0cyc254SmplMUxrQlg2THRWZl9paXlhSXIyUEN2RA?oc=5",
+   "date": "2026-11-30 06:00",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Business-Finance",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "NVIDIA CFO 콜레트 크레스 11일간 임시 CEO 역할",
+    "korean_summary": "NVIDIA CFO 콜레트 크레스가 11일 동안 임시 최고경영자로 근무했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1NwTTZoa3VjR0F4NEluUkdybkRpdHZfaHJ4Q0tJWjhGVG9TQ2dNRk9Zd0tpdUpleVRiRlNsN3BTUWhIWDZDZlA3eXAxc0xLaUhheHE2MURLZGtGR0lpcTFCaXFMVDFtSHRGUzdjZDhIT2VtcnNURjg4V1UybmZ1UVZPbzdoMEVEc3RRNWtFclhyNWNFRmtheWs5ZjU2Z0cyc254SmplMUxrQlg2THRWZl9paXlhSXIyUEN2RA",
+   "body": ""
+  },
+  {
+   "source": "Google News · Seeking Alpha",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist (NVDA:NASDAQ)",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPckh2Z1J1aURRUzFPcGJybVVfUUUzNXdqXzAwYnc0cUE3MGVueWI3YnFpMnNHQ0lCM1Iwc3JsSk5wbmZ1M18wa053czF0MmNoTnFLaThyaEptOWlCSEpRZHh6OVlXZEtPMXdfa3UzRFh3UU5ib3RRRFlYM3pZcVBUazdGNnJlTUtpUEN4dWh6S25CZTFjUHh3NEFReXJ6dXljemdQV1lVcU9FdmRQMUdMcE9XN3ZzSXZtbl8w?oc=5",
+   "date": "2026-11-30 04:01",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation",
+     "export-control"
+    ],
+    "korean_title": "NVIDIA 의회 조사 직면, 중국 칩 문제 지속",
+    "korean_summary": "NVIDIA CEO 황젠슈앙의 복귀가 의회 조사 대상이 되고 중국 칩 관련 수출 통제 질문이 계속되고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPckh2Z1J1aURRUzFPcGJybVVfUUUzNXdqXzAwYnc0cUE3MGVueWI3YnFpMnNHQ0lCM1Iwc3JsSk5wbmZ1M18wa053czF0MmNoTnFLaThyaEptOWlCSEpRZHh6OVlXZEtPMXdfa3UzRFh3UU5ib3RRRFlYM3pZcVBUazdGNnJlTUtpUEN4dWh6S25CZTFjUHh3NEFReXJ6dXljemdQV1lVcU9FdmRQMUdMcE9XN3ZzSXZtbl8w",
+   "body": ""
+  },
+  {
+   "source": "Google News · BigGo Finance",
+   "category": "media",
+   "kind": "gnews",
+   "title": "November Jobs Report and Jensen Huang's Congressional Testimony Put Nvidia and Tesla to Multiple Tests Next Week",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeUp5YnFIMmhSd09GdWE0M0MwelAxdmdza2Q2ZGNTWkRic0hOVHpDVExfZHp5clJhbWY4QXg4MWVsa0UtcFFmaGx4UVVycXZHdVYyVWdTV3VBOUF3WkF4bzRSZEdzbFFXbV9QVnBiR0xWT2RoT1E?oc=5",
+   "date": "2026-11-30 08:55",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "11월 고용보고서와 황젠순 의회 증언, NVIDIA·테슬라 시험대",
+    "korean_summary": "11월 고용보고서와 황젠순의 의회 증언이 NVIDIA와 테슬라 주가에 영향."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MeUp5YnFIMmhSd09GdWE0M0MwelAxdmdza2Q2ZGNTWkRic0hOVHpDVExfZHp5clJhbWY4QXg4MWVsa0UtcFFmaGx4UVVycXZHdVYyVWdTV3VBOUF3WkF4bzRSZEdzbFFXbV9QVnBiR0xWT2RoT1E",
+   "body": ""
+  },
+  {
+   "source": "Google News · www.thenationalnews.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "White House official defends Jensen Huang's reinstatement as Nvidia CEO",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaWtiMDhHSVFobFB5T2gxTlJGRV9nWXBfb3NZWFZJcWt0X20xa0N6WUNMTGRPcm4wQlZwVzV3U1pLWWx5ZnZ0NlVyeVZRcWpoRHBJSzc2YzFMNEE1ZGNpelB0TEZudk1fekhjZXBHQ3UwYXk5Nk9DR2lINU1VS1lTY0txLVU2REg3Ry03bGVn?oc=5",
+   "date": "2026-11-30 03:50",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Business-Finance",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "백악관 관계자, 황젠순 NVIDIA CEO 복직 옹호",
+    "korean_summary": "백악관 관계자가 황젠순의 NVIDIA CEO 복직을 공식 지지."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaWtiMDhHSVFobFB5T2gxTlJGRV9nWXBfb3NZWFZJcWt0X20xa0N6WUNMTGRPcm4wQlZwVzV3U1pLWWx5ZnZ0NlVyeVZRcWpoRHBJSzc2YzFMNEE1ZGNpelB0TEZudk1fekhjZXBHQ3UwYXk5Nk9DR2lINU1VS1lTY0txLVU2REg3Ry03bGVn",
+   "body": ""
+  },
+  {
+   "source": "Google News · BigGo Finance",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Trump Says Nvidia to Unveil Two New AI Chips, Warns Blackwell Will Be 'Obsolete'",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yUjhoVkQzSDBCVlJTQzl5bm40ZkFKa0RDb2ZJcl8tN2Y3Z2JqbzVyNU5pdld0YXlLMFRlWXBFS1FrNlZqM2Y3bUE3ZWFsc0JiamFPdVJFWEJYZElUUWpET1gycWIyckdQeHdMbW9LUUFfZlhJSUE?oc=5",
+   "date": "2026-11-30 07:55",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "GPU-Product",
+    "is_focus": false,
+    "signal_tags": [
+     "new-chip"
+    ],
+    "korean_title": "Trump, NVIDIA 신규 AI 칩 공개·Blackwell 구식화 언급",
+    "korean_summary": "Trump이 NVIDIA의 신규 AI 칩 공개와 Blackwell 구식화를 언급"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yUjhoVkQzSDBCVlJTQzl5bm40ZkFKa0RDb2ZJcl8tN2Y3Z2JqbzVyNU5pdld0YXlLMFRlWXBFS1FrNlZqM2Y3bUE3ZWFsc0JiamFPdVJFWEJYZElUUWpET1gycWIyckdQeHdMbW9LUUFfZlhJSUE",
+   "body": ""
+  },
+  {
+   "source": "Google News · The Motley Fool",
+   "category": "media",
+   "kind": "gnews",
+   "title": "How to Size Up Nvidia as GTC Opens in Washington",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXZQY0tnUXItZE5tZHNEZFNuS1JacnU0d0FGQ3FMUDlzRWY0S0JqNHppQkVvOTlfX1NMVWgtczBiaGktbTRkb0hwX1pVM0FKclNULWRHbGF0NVB0U2w5eEYyQVdGUGV0ejgxT0RTZ3pBTnd6b0NkZVhQRmdqVVFnQ2U1bXR0djRHcjNCR1lidnBiVVBhU1E?oc=5",
+   "date": "2026-11-30 07:26",
+   "score": 5,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 5,
+    "article_type": "Business-Finance",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "Washington GTC 컨퍼런스 개최 중 NVIDIA 평가하기",
+    "korean_summary": "NVIDIA의 GTC 컨퍼런스가 Washington에서 개최되는 가운데 회사를 평가하는 방법을 제시하고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXZQY0tnUXItZE5tZHNEZFNuS1JacnU0d0FGQ3FMUDlzRWY0S0JqNHppQkVvOTlfX1NMVWgtczBiaGktbTRkb0hwX1pVM0FKclNULWRHbGF0NVB0U2w5eEYyQVdGUGV0ejgxT0RTZ3pBTnd6b0NkZVhQRmdqVVFnQ2U1bXR0djRHcjNCR1lidnBiVVBhU1E",
+   "body": ""
+  }
+ ],
+ "headlines": [
+  {
+   "source": "Google News · shattered.io",
+   "category": "media",
+   "kind": "gnews",
+   "title": "NVIDIA GTC Washington: What Huang Showed in 3 Days",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLXdfbjhhZzFiOFNiVUZ6TFczaDM5UGtzY0V6dnhlNVhGTHA3WWdqQ0tMbmVzbWVjbEhmTDVzbVZhVWJTUk9UTE16cDJaQnJVbWJYUEZKVndILV8zdGVfSF9VSDF2NzM1dXlnSkRWdkd5QThOaU0wNFVhQTZic2QydndSdG8wNWJVZEF0aXBwTGE3azJZZGQxb1EtRzNZUGxiNlpNaWI4WQ?oc=5",
+   "date": "2026-11-30 11:15",
+   "score": 5,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 5,
+    "article_type": "DataCenter-AI",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "NVIDIA GTC 워싱턴: 황 CEO 3일 발표 내용",
+    "korean_summary": "NVIDIA CEO 황젠슈앙이 GTC 워싱턴 행사에서 3일간 주요 기술과 제품을 선보였다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLXdfbjhhZzFiOFNiVUZ6TFczaDM5UGtzY0V6dnhlNVhGTHA3WWdqQ0tMbmVzbWVjbEhmTDVzbVZhVWJTUk9UTE16cDJaQnJVbWJYUEZKVndILV8zdGVfSF9VSDF2NzM1dXlnSkRWdkd5QThOaU0wNFVhQTZic2QydndSdG8wNWJVZEF0aXBwTGE3azJZZGQxb1EtRzNZUGxiNlpNaWI4WQ",
+   "body": ""
+  },
+  {
+   "source": "Google News · The Information",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Unpacking the Mystery of Getting Chip Allocation From Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjZ2M2twbzVkVmtvRUpOUU9TTjNib1ljMnRrMVpaRUpmRURMU0hYRGRIWEkzZE01MG9qd2JfbUpReFlNNXJ1b3IzZkVLRUZleWtfdnlNMmVpV3R3dC1lY2RkOG5IeTNaT0VIMm1LUmtsRllISk0tVURleGNiRmtrUmcybll1VTZCSkU3YUNkcnhOQnFCOHA4amxmVTVfRzhDanF1QzdXV1JtTHl2N0E?oc=5",
+   "date": "2026-11-30 00:09",
+   "score": 5,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 5,
+    "article_type": "Supply-Chain",
+    "is_focus": false,
+    "signal_tags": [
+     "supply-chain"
+    ],
+    "korean_title": "NVIDIA 칩 할당의 미스터리 풀기",
+    "korean_summary": "NVIDIA 칩 할당 메커니즘과 공급 문제를 분석한 기사."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjZ2M2twbzVkVmtvRUpOUU9TTjNib1ljMnRrMVpaRUpmRURMU0hYRGRIWEkzZE01MG9qd2JfbUpReFlNNXJ1b3IzZkVLRUZleWtfdnlNMmVpV3R3dC1lY2RkOG5IeTNaT0VIMm1LUmtsRllISk0tVURleGNiRmtrUmcybll1VTZCSkU3YUNkcnhOQnFCOHA4amxmVTVfRzhDanF1QzdXV1JtTHl2N0E",
+   "body": ""
+  },
+  {
+   "source": "Google News · Yahoo Finance",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFgxVXNGN1kydkYwbmVuQTlHV0g1elZKMWNYenhJdjZjUVJLSkM2b1hzZHBCcWEtcWtLR0xraDBmSVJSRDlwWUI1U1JPcDltblNwRnZPOXduYW1pbUk1U3ZkanFfU3BQYjdDY3ZPMHZYZWh1cE44QWVOS04zVFJRSmt3M1pCaVJmZkh2dkZaZ2g?oc=5",
+   "date": "2026-11-29 23:05",
+   "score": 5,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 5,
+    "article_type": "Partnership",
+    "is_focus": false,
+    "signal_tags": [
+     "partnership"
+    ],
+    "korean_title": "NVIDIA가 440억 달러 우주 AI 인프라 구축 사업과 연계된 이유",
+    "korean_summary": "NVIDIA가 440억 달러 규모 우주 AI 인프라 구축 프로젝트와 연계된 배경이 분석되었다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFgxVXNGN1kydkYwbmVuQTlHV0g1elZKMWNYenhJdjZjUVJLSkM2b1hzZHBCcWEtcWtLR0xraDBmSVJSRDlwWUI1U1JPcDltblNwRnZPOXduYW1pbUk1U3ZkanFfU3BQYjdDY3ZPMHZYZWh1cE44QWVOS04zVFJRSmt3M1pCaVJmZkh2dkZaZ2g",
+   "body": ""
+  },
+  {
+   "source": "Google News · TradingView",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Weekly Recap: AI hardware pick and NVIDIA RTX Spark laptop launch",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMFB4UTJ0S1d2N0hUY2puWlU4aTVPckd0MWtwaWxUczhzeXkyTk9NQ1pyN3NHTFNDS29TZVZfYWZFRng5UTFWSnlob0Nuc0t1b3VxZ0hlZmdWM1hXMGJocHkzd19oUHJMdDdzNXNhbE9LaWR6dlFWMW5LaXdyWGpWUDFxWVFnOFRkYXJKbFZCMmhDSkZVWEFEc1NCaU5zUWhIaDRfY0xDcFdJVGIyWWxkRDlneVFmNmpkbDRRQlNiUW13aDI3?oc=5",
+   "date": "2026-11-30 08:00",
+   "score": 5,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 5,
+    "article_type": "GPU-Product",
+    "is_focus": false,
+    "signal_tags": [
+     "new-chip"
+    ],
+    "korean_title": "AI 하드웨어 평가와 NVIDIA RTX Spark 노트북 출시",
+    "korean_summary": "NVIDIA의 새로운 RTX Spark 노트북 출시가 이번 주 AI 하드웨어 평가에서 주목받았다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMFB4UTJ0S1d2N0hUY2puWlU4aTVPckd0MWtwaWxUczhzeXkyTk9NQ1pyN3NHTFNDS29TZVZfYWZFRng5UTFWSnlob0Nuc0t1b3VxZ0hlZmdWM1hXMGJocHkzd19oUHJMdDdzNXNhbE9LaWR6dlFWMW5LaXdyWGpWUDFxWVFnOFRkYXJKbFZCMmhDSkZVWEFEc1NCaU5zUWhIaDRfY0xDcFdJVGIyWWxkRDlneVFmNmpkbDRRQlNiUW13aDI3",
+   "body": ""
+  },
+  {
+   "source": "Google News · NBC News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+   "date": "2026-11-30 07:25",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control"
+    ],
+    "korean_title": "미 하원 의원, 엔비디아 황 CEO에 중국 칩 획득 경로 질문 예정",
+    "korean_summary": "미국 하원 의원이 청문회에서 엔비디아 칩이 중국에 어떻게 획득되었는지 황 CEO에게 질문할 계획이다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw",
+   "body": ""
+  },
+  {
+   "source": "Google News · CBS News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Jensen Huang back at Nvidia and set to testify before Congress | 60 Minutes",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmFXMWFrbkNWZ0RaOWsyWjd3T0FYd2dxeVd3QW1vM3N1NmZ4WXA1VmNaOG8wTkNTVm5RejhlYkxLU3F0ek1xWEd0M1JsQll5SGZfYzdqU3NDWXJocFpuX2k3QzVCa3FnRVF5YUNlY1gwX2hmdENwUDZTcEpYNGVhTlExMjU?oc=5",
+   "date": "2026-11-30 09:00",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "NVIDIA 복직 후 의회 증언을 앞둔 Jensen Huang",
+    "korean_summary": "Jensen Huang이 CEO 복직 후 의회에서 증언할 예정이다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmFXMWFrbkNWZ0RaOWsyWjd3T0FYd2dxeVd3QW1vM3N1NmZ4WXA1VmNaOG8wTkNTVm5RejhlYkxLU3F0ek1xWEd0M1JsQll5SGZfYzdqU3NDWXJocFpuX2k3QzVCa3FnRVF5YUNlY1gwX2hmdENwUDZTcEpYNGVhTlExMjU",
+   "body": ""
+  },
+  {
+   "source": "Google News · Bloomberg.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXNBd195bWFZTmEzTDhaN3ZSazVEbVRKNW9UVUVzYVMyUW5zS2xuck10ejZhejlJM3ZJT3V0aF9iN1FLVlMtb0k3MFdsRGJUc0pUblJjUy1vQ1pzaFFsZGR2V2xCSTNEYkUwQjlwS1lmSWlfSzlhcHRPanROWnhUcWJ5anJXWU9HVkIyNWM4RFJyeWZhczJJVVctYnFCcnBCbGlvN0dqckFYbmRDRl9PcA?oc=5",
+   "date": "2026-11-30 07:16",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "황렌쉐의 엔비디아 복귀 투어, 적대적 의회 대면",
+    "korean_summary": "엔비디아 CEO가 의회 청문회에서 정치적 질의와 압박에 직면"
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Google News · Yahoo Finance",
+     "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeEhoak9pa09ucWVQUUQ1c2h2WDItM1VfVFNVaG1DeXEyVEJJcm9wQkVveVRUVzJlTXM1RE4tbHZJSEVkSDE3R0ZaMl90M2hVYmVReERRSnU4SUpEVF9NNUpzUDRNSGxrYTF0UzlOTEFxay03NjE2WXVsak1ZV1VkanlQX0F1NHRXaldNLURUYUZnWDUzSmU1c1BsR0g?oc=5"
+    },
+    {
+     "source": "Google News · Bloomberg Government News",
+     "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress (1)",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0l0cEVocENSMUNPNjVZS1A0M0lMcWxseUd0cGI3WnBpSDBXSnZLemFIZlRSRW52LVlQRW9Eb2FWazJURUlueGxSWVBkenlScFZRX0VuZ1hWZFBYS3FzTU5kX3BjTG5TQ1BzWlM1UGxHVHVSZWNUd2txM1VjWWV4SjBXSi1LSlI2TzRBN3BhRDNRbFR6U0NKdlBleTR4cjZtZFpYcWdVTTAtSXc?oc=5"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXNBd195bWFZTmEzTDhaN3ZSazVEbVRKNW9UVUVzYVMyUW5zS2xuck10ejZhejlJM3ZJT3V0aF9iN1FLVlMtb0k3MFdsRGJUc0pUblJjUy1vQ1pzaFFsZGR2V2xCSTNEYkUwQjlwS1lmSWlfSzlhcHRPanROWnhUcWJ5anJXWU9HVkIyNWM4RFJyeWZhczJJVVctYnFCcnBCbGlvN0dqckFYbmRDRl9PcA",
+   "body": ""
+  },
+  {
+   "source": "Google News · NBC News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Rep. Khanna vows to press Huang on Nvidia chips in China, and an earthquake rattles Los Angeles: Weekend Rundown",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmpIZWNaWW5kV1ljUjlsLWpOT1UzLW8tT2RidUtSMS1ZV2FXb3pweUxtcTFlRWJZemVRLTBUXzkzc2RGTFhYNHkxWDJJaVgzY1NlSlpIWUk1a0x0cnpveFBna05JdHJZVWUtY2lHT1poQ3pHY0dxY0hCM19WT1JkQw?oc=5",
+   "date": "2026-11-30 08:00",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "카나 의원, 황렌쉐에 중국 칩 문제 추궁 예정",
+    "korean_summary": "미국 의원이 엔비디아 CEO를 중국으로의 반도체 판매 이슈로 추궁할 계획 발표"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmpIZWNaWW5kV1ljUjlsLWpOT1UzLW8tT2RidUtSMS1ZV2FXb3pweUxtcTFlRWJZemVRLTBUXzkzc2RGTFhYNHkxWDJJaVgzY1NlSlpIWUk1a0x0cnpveFBna05JdHJZVWUtY2lHT1poQ3pHY0dxY0hCM19WT1JkQw",
+   "body": ""
+  },
+  {
+   "source": "Google News · CBS News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Senate Democrats to choose majority leader; Nvidia CEO set to meet with House members",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYldrTHV6cldjZG5FbXJDcy15ODNQSHFzN2lNOUVTRk82eUp4WTJiLWh6cWttblRFNUhJenoxUmRmNHp2RktpWW1UemdxY0VjSDVFQzNpMkZ1WnpBMll1VXB5X0lTSEV4YmlBWDZDakh3RFhiUXFTWVV2SVNuR0RJeUNCUGp5N2NReERSZ3Rja2NLUnVVVE1tTmJZNGpWSU04czA0Y3hkUWVPeHY5R2ZPREctWGM0VENrUmtXbWotQmw?oc=5",
+   "date": "2026-11-30 09:04",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "상원민주당 원내대표 선출, 엔비디아 CEO 하원 의원진 면담 예정",
+    "korean_summary": "엔비디아 CEO가 미국 의회 의원들과 회담할 예정"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYldrTHV6cldjZG5FbXJDcy15ODNQSHFzN2lNOUVTRk82eUp4WTJiLWh6cWttblRFNUhJenoxUmRmNHp2RktpWW1UemdxY0VjSDVFQzNpMkZ1WnpBMll1VXB5X0lTSEV4YmlBWDZDakh3RFhiUXFTWVV2SVNuR0RJeUNCUGp5N2NReERSZ3Rja2NLUnVVVE1tTmJZNGpWSU04czA0Y3hkUWVPeHY5R2ZPREctWGM0VENrUmtXbWotQmw",
+   "body": ""
+  },
+  {
+   "source": "Google News · shattered.io",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia Blackwell Rack Pledged for $14M Loan in Shanghai",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGhWVkdvcFRxSmh4X1ZHdzlLV1FCZVpWY3lVOUZXbFRuaWJ4WFY4VGZLSnlTcE91ZHFLTnFMUVdya1I3YXREdXpYU2hlUG9rT2JxcTNkX0RnOEExTXVZUl9xcjVZRmNZcHhpWGJiR1A4QlFITmdFcFVHSnBSdlRTYnotVS1MT1g5ZHB3M0E0QWo1STdT?oc=5",
+   "date": "2026-11-30 10:39",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Supply-Chain",
+    "is_focus": false,
+    "signal_tags": [
+     "supply-chain"
+    ],
+    "korean_title": "NVIDIA Blackwell 랙, 상하이에서 1400만 달러 대출 담보",
+    "korean_summary": "Blackwell 랙이 상하이에서 1400만 달러 규모 대출의 담보로 활용."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRGhWVkdvcFRxSmh4X1ZHdzlLV1FCZVpWY3lVOUZXbFRuaWJ4WFY4VGZLSnlTcE91ZHFLTnFMUVdya1I3YXREdXpYU2hlUG9rT2JxcTNkX0RnOEExTXVZUl9xcjVZRmNZcHhpWGJiR1A4QlFITmdFcFVHSnBSdlRTYnotVS1MT1g5ZHB3M0E0QWo1STdT",
+   "body": ""
+  },
+  {
+   "source": "Google News · Financial Times",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia’s governance back in spotlight as Jensen Huang heads to Washington",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJmQXRVTGJBVDg0ZTA2S3hOcFBtNG5kZ0VNWFFBQ3Z3Ti13Wi0yME1TNDlpVE45N09aT3liTmRwck03TlVYUld2UGtPWGQwRk90WTF3QlVid094R0IyLTRoSzRGVldaNldlemRQMlRhQ2laWDZJV1h1dlpFMEJKaFpmem8?oc=5",
+   "date": "2026-11-30 03:15",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Business-Finance",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "젠슨 황 CEO 워싱턴 의회 증언 앞두고 거버넌스 이슈 재부각",
+    "korean_summary": "Jensen Huang이 워싱턴 의회 증언을 위해 가면서 NVIDIA의 거버넌스 문제가 다시 주목받고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjJmQXRVTGJBVDg0ZTA2S3hOcFBtNG5kZ0VNWFFBQ3Z3Ti13Wi0yME1TNDlpVE45N09aT3liTmRwck03TlVYUld2UGtPWGQwRk90WTF3QlVid094R0IyLTRoSzRGVldaNldlemRQMlRhQ2laWDZJV1h1dlpFMEJKaFpmem8",
+   "body": ""
+  },
+  {
+   "source": "Google News · The Jerusalem Post",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Israel’s Hagit power station gets NIS 80m. overhaul near Nvidia’s data center",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FS0RIcUJUZXVtT1RkcGkxLU9mdDlCNzNuVFZFelFrZmdzcXZxYVJCVEVkQ0F0bTY1ZDA2d1RaQmluX2UteGJPUzlMamp6MFZaS3IyNHpfOE9fRGlzUFlNTS1FdlV0akY4bXJ4Ng?oc=5",
+   "date": "2026-11-30 08:08",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "DataCenter-AI",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "이스라엘 Hagit 발전소, NVIDIA 데이터센터 인근 현대화 추진",
+    "korean_summary": "NVIDIA 데이터센터 인근의 이스라엘 Hagit 발전소가 80억 세켈 규모 현대화 공사를 추진한다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FS0RIcUJUZXVtT1RkcGkxLU9mdDlCNzNuVFZFelFrZmdzcXZxYVJCVEVkQ0F0bTY1ZDA2d1RaQmluX2UteGJPUzlMamp6MFZaS3IyNHpfOE9fRGlzUFlNTS1FdlV0akY4bXJ4Ng",
+   "body": ""
+  },
+  {
+   "source": "Hacker News",
+   "category": "community",
+   "kind": "feed",
+   "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
+   "link": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
+   "date": "2026-11-30 02:58",
+   "score": 4,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 5,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control"
+    ],
+    "korean_title": "NVIDIA Blackwell 칩 중국 적발·Trump 정부 지분 추측",
+    "korean_summary": "NVIDIA Blackwell 칩이 중국에서 적발되고 Trump의 정부 지분 개입 추측"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
+   "body": "Article URL: https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake Comments URL: https://news.ycombinator.com/item?id=50690354 Points: 3 # Comments: 0"
+  },
+  {
+   "source": "Google News · 24/7 Wall St.",
+   "category": "media",
+   "kind": "gnews",
+   "title": "'I Have Not Felt This Gut Punched Since 2008,' Says 'Big Short' Investor Steve Eisman. He Wants Nvidia's Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPOXRodkZWYTNLX2lGaU5JNHpMV21UcVdOTXR1T2xCUTNtR3lZWUk1bEVpWG9hYmMtVGR0RDREdUtfSkMxMFBsMDlrMjZEb0xENkhwaUx5d1A2czZhUVFyTEJEWjdqcnVtOGExNVdVdjU3dWtsNThkVG01cVB2bXdzek0wLWNZZEJ0Tl9ObGYzYXdpLWViYjN3N2ZKRkNUbnVKTnFRTlQxeVNZcU15anNVQnVyOVdJMjQ2YUVpMFJVbkJ1YzA2c2hHMXI4cWhIVTNRWlN2dDYyd2RVZTF5TENIb29WWlY0b2VOck10RHVIZHBMY2YyQm5BeWhEN1NBRDNGSEI0cV94N1dmQ1NEMzFHRFZOR2ZPeTR1YmhiUWFtS2pFeXZKSHZQVXByMUtXeTdYS0wzVmV3NXB5d0NlYWZlVTJ1OWltWmo3S1BrRUtjaUI?oc=5",
+   "date": "2026-11-30 10:17",
+   "score": 3,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 3,
+    "article_type": "Business-Finance",
+    "is_focus": false,
+    "signal_tags": [
+     "stock"
+    ],
+    "korean_title": "빅쇼트 투자자 아이즈만, NVIDIA 이사회 사퇴 촉구",
+    "korean_summary": "투자자 스티브 아이즈만이 NVIDIA의 황젠슈앙 복귀 결정을 2008년 이후 최악이라 하며 이사회 사퇴를 촉구했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPOXRodkZWYTNLX2lGaU5JNHpMV21UcVdOTXR1T2xCUTNtR3lZWUk1bEVpWG9hYmMtVGR0RDREdUtfSkMxMFBsMDlrMjZEb0xENkhwaUx5d1A2czZhUVFyTEJEWjdqcnVtOGExNVdVdjU3dWtsNThkVG01cVB2bXdzek0wLWNZZEJ0Tl9ObGYzYXdpLWViYjN3N2ZKRkNUbnVKTnFRTlQxeVNZcU15anNVQnVyOVdJMjQ2YUVpMFJVbkJ1YzA2c2hHMXI4cWhIVTNRWlN2dDYyd2RVZTF5TENIb29WWlY0b2VOck10RHVIZHBMY2YyQm5BeWhEN1NBRDNGSEI0cV94N1dmQ1NEMzFHRFZOR2ZPeTR1YmhiUWFtS2pFeXZKSHZQVXByMUtXeTdYS0wzVmV3NXB5d0NlYWZlVTJ1OWltWmo3S1BrRUtjaUI",
+   "body": ""
+  },
+  {
+   "source": "Google News · The Motley Fool",
+   "category": "media",
+   "kind": "gnews",
+   "title": "A Once-in-a-Generation Opportunity: Here's Why I'm Buying Nvidia Stock Now",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUW9ZZXdvU0tDbmhjSFlMOVpxTEU0X1FnNE95Sl91RTdjWlVZSWp5al9WS2dnMWtzOTk2SUpwMmlsQTU3OGFsUXFSYm9QVDZNaTF3UE1zdmhHWWFMeWowdUFmOHQ3UkxsdFBpcTB2YUFuTkRuTnVtY0xwT1E1MnBqU2VUZEJONkFUZ1dTSjNxMlBxbU9DeExkNXBhNjJUQzJIOEYwejRTRlVZM2ZCQTlIRUpORHNyWlE?oc=5",
+   "date": "2026-11-30 02:02",
+   "score": 3,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 3,
+    "article_type": "Business-Finance",
+    "is_focus": false,
+    "signal_tags": [
+     "stock"
+    ],
+    "korean_title": "세대에 한 번의 기회: 현재 NVIDIA 주식 매수 이유",
+    "korean_summary": "The Motley Fool이 개인 투자 의견으로 NVIDIA 매수를 권장."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUW9ZZXdvU0tDbmhjSFlMOVpxTEU0X1FnNE95Sl91RTdjWlVZSWp5al9WS2dnMWtzOTk2SUpwMmlsQTU3OGFsUXFSYm9QVDZNaTF3UE1zdmhHWWFMeWowdUFmOHQ3UkxsdFBpcTB2YUFuTkRuTnVtY0xwT1E1MnBqU2VUZEJONkFUZ1dTSjNxMlBxbU9DeExkNXBhNjJUQzJIOEYwejRTRlVZM2ZCQTlIRUpORHNyWlE",
+   "body": ""
+  },
+  {
+   "source": "Google News · Korea JoongAng Daily",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Trump, Vance golf in Florida before Nvidia intervention probe",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWERzbEJGSE5ia0Q2dExSSkdNMDJwaFBBTVdudkpXSGRabl9LMlluc3c3U2liZGZFMWNJV3ZlMDM1QWctd3BCQ0FsT25nVG81b1JCRTZuRWlqMG9uMEhhaXFhSXFDaUtCS1NhS2p5UkVMYmw3aXZ0R3NQMTk3ampOQmpHUHktY3NrSHBocU85dGVmc04xX21xTkVfM09nc1VRVDY1T1RkV2dwTnRMU2tz?oc=5",
+   "date": "2026-11-30 08:49",
+   "score": 3,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 3,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "Trump·Vance, NVIDIA 개입 조사 전 플로리다 골프",
+    "korean_summary": "Trump과 Vance가 NVIDIA 개입 조사를 앞두고 플로리다에서 골프."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWERzbEJGSE5ia0Q2dExSSkdNMDJwaFBBTVdudkpXSGRabl9LMlluc3c3U2liZGZFMWNJV3ZlMDM1QWctd3BCQ0FsT25nVG81b1JCRTZuRWlqMG9uMEhhaXFhSXFDaUtCS1NhS2p5UkVMYmw3aXZ0R3NQMTk3ampOQmpHUHktY3NrSHBocU85dGVmc04xX21xTkVfM09nc1VRVDY1T1RkV2dwTnRMU2tz",
+   "body": ""
+  },
+  {
+   "source": "Google News · 36Kr",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Siege of NVIDIA: Industry Impact, Market Dynamics & Competitive Showdown",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6VmxsUHc3QkNoVW1PcWxhVVd2aHFod1phM0poUHhvVmR0UDYwUVoxSWQ0aTl0dUgyNWQ0WWZXMk9meWJsNVgyY3JBNU1OMjc4QlNz?oc=5",
+   "date": "2026-11-30 11:02",
+   "score": 3,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 3,
+    "article_type": "Community-Signal",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "NVIDIA를 겨냥한 업계 경쟁 양상과 시장 역학 분석",
+    "korean_summary": "NVIDIA에 대한 업계의 포위 전략이 가시화되면서 시장 경쟁 구도가 재편되고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6VmxsUHc3QkNoVW1PcWxhVVd2aHFod1phM0poUHhvVmR0UDYwUVoxSWQ0aTl0dUgyNWQ0WWZXMk9meWJsNVgyY3JBNU1OMjc4QlNz",
+   "body": ""
+  },
+  {
+   "source": "Google News · TradingView",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Weekly Recap: NVIDIA GPU order and Khavda battery storage",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEpmSTYxQkVxd2JiZDJpa1lyMS1ZLTJnVHh5OG5jTDZfV1pUN0RmM0VrdmhocVBYbk9JSVh2ZkVicHVtLXVoMUdmRTYxMHR2aHNVWE5mXzZIVG1hR0MyRDRYLTg4LTNGZUx3Mkp0RVptU2JKbVhEVFpNanUwQlJjZHRCWmg2V1BERzNhUnFObnltejFjOGJOdGxMTFV4azQ3UnRXZXN5SjFqQXZsOFV5b2xaVzhySHRSQWc?oc=5",
+   "date": "2026-11-30 10:00",
+   "score": 3,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 3,
+    "article_type": "DataCenter-AI",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "NVIDIA GPU 주문 및 Khavda 배터리 저장소",
+    "korean_summary": "Khavda 배터리 저장소 프로젝트에서 NVIDIA GPU 주문 현황"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEpmSTYxQkVxd2JiZDJpa1lyMS1ZLTJnVHh5OG5jTDZfV1pUN0RmM0VrdmhocVBYbk9JSVh2ZkVicHVtLXVoMUdmRTYxMHR2aHNVWE5mXzZIVG1hR0MyRDRYLTg4LTNGZUx3Mkp0RVptU2JKbVhEVFpNanUwQlJjZHRCWmg2V1BERzNhUnFObnltejFjOGJOdGxMTFV4azQ3UnRXZXN5SjFqQXZsOFV5b2xaVzhySHRSQWc",
+   "body": ""
+  },
+  {
+   "source": "Google News · NJ.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Ex-N.J. lawmaker: Nvidia’s reinstatement of Jensen Huang is a national-security mistake",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXpva0pJMEpzczdlLWhkX0FXd3NEbzcweFpxZUZIRGNFMEI3elpGUEpHLVdoVDVzMWM0MHhPNGtOMVZ2TEJOLW1GVjVVX1p6ejZwUU9OallUbkdqdkRRZElreEZnNlYtOVFISzJHOGpGcllmNF9ZQkl3VGthdUN2ZEo3cEthRnphQms3U2J0ZEdxUkJUSDVGTTgyOU4yU0ZidFZpVWp5aUY4NnQ5ZXpXUGpBS0ZwN0M2STRtd2VqYWE?oc=5",
+   "date": "2026-11-30 01:00",
+   "score": 3,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 3,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "전직 의원, Jensen Huang 복직을 국가안보 오류로 지적",
+    "korean_summary": "전직 뉴저지 의원이 NVIDIA CEO의 복직을 국가안보 위험으로 주장"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXpva0pJMEpzczdlLWhkX0FXd3NEbzcweFpxZUZIRGNFMEI3elpGUEpHLVdoVDVzMWM0MHhPNGtOMVZ2TEJOLW1GVjVVX1p6ejZwUU9OallUbkdqdkRRZElreEZnNlYtOVFISzJHOGpGcllmNF9ZQkl3VGthdUN2ZEo3cEthRnphQms3U2J0ZEdxUkJUSDVGTTgyOU4yU0ZidFZpVWp5aUY4NnQ5ZXpXUGpBS0ZwN0M2STRtd2VqYWE",
+   "body": ""
+  },
+  {
+   "source": "Hacker News",
+   "category": "community",
+   "kind": "feed",
+   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+   "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "date": "2026-11-30 09:53",
+   "score": 3,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Supply-Chain",
+    "is_focus": false,
+    "signal_tags": [
+     "supply-chain"
+    ],
+    "korean_title": "NVIDIA 게이밍 GPU 공급 Q4 20-30% 추가 감소",
+    "korean_summary": "NVIDIA가 Q4에 게이밍 GPU 공급을 20-30% 추가 감소할 것으로 전해짐"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "body": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 40 # Comments: 12"
+  }
+ ],
+ "releases": [],
+ "source_stats": [
+  {
+   "source": "NVIDIA Newsroom",
+   "raw": 20,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.3
+  },
+  {
+   "source": "NVIDIA Blog",
+   "raw": 18,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "NVIDIA Blog · Auto",
+   "raw": 18,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.1
+  },
+  {
+   "source": "NVIDIA Technical Blog",
+   "raw": 100,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 1.1
+  },
+  {
+   "source": "YouTube · NVIDIA",
+   "raw": 15,
+   "in_window": 2,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.1
+  },
+  {
+   "source": "SEC EDGAR 8-K",
+   "raw": 20,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.3
+  },
+  {
+   "source": "Hugging Face · nvidia",
+   "raw": 100,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.1
+  },
+  {
+   "source": "GitHub · NVIDIA/TensorRT",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.3
+  },
+  {
+   "source": "GitHub · NVIDIA/TensorRT-LLM",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 1.9
+  },
+  {
+   "source": "GitHub · NVIDIA/NeMo",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.8
+  },
+  {
+   "source": "GitHub · NVIDIA/Megatron-LM",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 1.5
+  },
+  {
+   "source": "GitHub · NVIDIA/cutlass",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "GitHub · NVIDIA/DALI",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.6
+  },
+  {
+   "source": "GitHub · NVIDIA/Isaac-GR00T",
+   "raw": 5,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "GitHub · isaac-sim/IsaacLab",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "GitHub · nvidia-cosmos/cosmos-predict2.5",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "GitHub · triton-inference-server/server",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "GitHub · NVlabs/VILA",
+   "raw": 1,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "Tom's Hardware",
+   "raw": 50,
+   "in_window": 36,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "The Next Platform",
+   "raw": 87,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "ServeTheHome",
+   "raw": 6,
+   "in_window": 2,
+   "enriched": 2,
+   "error": "",
+   "sec": 0.8
+  },
+  {
+   "source": "SemiAnalysis",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "TechCrunch · nvidia",
+   "raw": 20,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.1
+  },
+  {
+   "source": "The Verge · nvidia",
+   "raw": 10,
+   "in_window": 1,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.3
+  },
+  {
+   "source": "Ars Technica · nvidia",
+   "raw": 20,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.5
+  },
+  {
+   "source": "EE Times",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "DataCenterDynamics",
+   "raw": 20,
+   "in_window": 5,
+   "enriched": 5,
+   "error": "",
+   "sec": 2.7
+  },
+  {
+   "source": "CNBC Tech",
+   "raw": 30,
+   "in_window": 3,
+   "enriched": 3,
+   "error": "",
+   "sec": 0.5
+  },
+  {
+   "source": "Google News · NVIDIA",
+   "raw": 100,
+   "in_window": 100,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.5
+  },
+  {
+   "source": "Google News · NVIDIA 자동차/로봇",
+   "raw": 3,
+   "in_window": 3,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "디일렉",
+   "raw": 50,
+   "in_window": 4,
+   "enriched": 0,
+   "error": "",
+   "sec": 1.2
+  },
+  {
+   "source": "전자신문",
+   "raw": 30,
+   "in_window": 30,
+   "enriched": 28,
+   "error": "",
+   "sec": 24.0
+  },
+  {
+   "source": "IT조선",
+   "raw": 50,
+   "in_window": 50,
+   "enriched": 10,
+   "error": "",
+   "sec": 4.3
+  },
+  {
+   "source": "한국경제 IT",
+   "raw": 50,
+   "in_window": 23,
+   "enriched": 23,
+   "error": "",
+   "sec": 2.7
+  },
+  {
+   "source": "Hacker News",
+   "raw": 20,
+   "in_window": 6,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "Reddit r/nvidia",
+   "raw": 0,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/nvidia/new/.rss",
+   "sec": 0.1
+  }
+ ]
+}
