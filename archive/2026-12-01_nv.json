@@ -1,0 +1,2239 @@
+{
+ "subject": "nvidia",
+ "date": "2026-12-01",
+ "window": [
+  "2026-11-30",
+  "2026-12-01"
+ ],
+ "generated": "2026-12-01T19:03:23+09:00",
+ "models": {
+  "stage1": "haiku",
+  "stage2": "sonnet"
+ },
+ "top3": [
+  "Nvidia가 Jensen Huang 의회 청문회를 앞두고 **Fleet Intelligence** 추적 시스템과 컴플라이언스 임원직을 신설해 수출통제를 강화했다.",
+  "Xpeng이 자체 개발한 **Turing 칩**으로 Nvidia 반도체를 전 차종에서 대체하고 경쟁 자동차·로봇 업체에도 판매를 추진한다.",
+  "NVIDIA가 **340억 파라미터** 자율주행 모델 Alpamayo 2 Super를 공개해 AV 개발자의 궤적 예측과 시각질의응답 작업을 가속화한다."
+ ],
+ "cards": [
+  {
+   "source": "CNBC Tech",
+   "category": "media",
+   "kind": "feed",
+   "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+   "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+   "date": "2026-12-01 15:00",
+   "score": 9,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "automotive"
+    ],
+    "korean_title": "Xpeng, 자체 개발 Turing 칩으로 전량 양산...NVIDIA 칩 완전 제거",
+    "korean_summary": "Xpeng이 2020년부터 개발한 자체 반도체 Turing을 모든 양산 차량에 탑재하며 NVIDIA 칩 대체"
+   },
+   "summary_data": {
+    "korean_title": "Xpeng, 자체 개발 Turing 칩으로 전 차종 전환...경쟁사·로봇 업체에도 판매 추진",
+    "korean_summary": "Xpeng이 자사가 개발한 Turing 칩으로 Nvidia 반도체를 대체해 모든 판매 차량에 적용했으며, 이를 경쟁 자동차·로봇 제조사에도 공급하는 사업을 추진한다고 밝혔다.",
+    "action": {
+     "actor": "Xpeng",
+     "action": "자체 개발 Turing 칩을 전 차종에 탑재, Nvidia 칩에서 전환 완료 및 외부 판매(자동차·로봇 업체) 추진",
+     "stage": "Available",
+     "timeline": "현재(인터뷰 Nov 13 공개, Turing 칩 이미 전 차량 탑재); robotaxi는 내년, Iron 휴머노이드 로봇은 2027년 램프업",
+     "scope": "Xpeng 판매 전 차량, Volkswagen(중국 내 일부 모델), 향후 로보택시·휴머노이드 로봇(Iron) 및 외부 자동차·로봇 업체"
+    },
+    "key_facts": [
+     "**Xpeng이 판매하는 모든 차량이 현재 자체 개발 Turing 칩으로 작동하며 Nvidia 반도체에서 벗어났다**",
+     "Xpeng은 2020년부터 자체 칩 개발을 시작했으며, Turing 칩은 이전 대체 칩보다 '몇 배 더 많은 컴퓨팅'과 비용 우위를 제공한다고 밝힘",
+     "Volkswagen(Xpeng 투자사)은 이미 중국 내 일부 모델에 Xpeng 칩을 사용 중",
+     "**10월 Xpeng은 AI·칩·자율주행 시스템을 제3자(경쟁사 포함)에 개방하는 'XPENG AI Engineering' 이니셔티브를 출시**",
+     "Turing 칩은 내년 출시 예정 robotaxi와 2027년 램프업 예정인 휴머노이드 로봇 Iron에도 탑재될 계획"
+    ],
+    "why_matters": "**Nvidia의 주요 EV 칩 고객 중 하나였던 Xpeng이 자체 칩으로 완전히 전환**한 것은 Tesla와 유사한 수직통합 전략이 중국 EV 업체로 확산되는 신호다. Xpeng이 칩·AI 모델을 경쟁 자동차·로봇 업체에 판매하는 사업으로 확장하면 Nvidia·Mobileye·Qualcomm 등 기존 공급사와 직접 경쟁하는 새로운 플레이어가 등장하는 셈이다.",
+    "subject_angle": "**Nvidia에게는 핵심 고객이 자체 칩 개발·외부 판매로 전환한 사례로, 중국 EV·로봇 시장에서 자동차용 AI 반도체 점유율 잠식 위험을 보여준다.** 이는 Tesla에 이어 Nvidia의 차량용 컴퓨트 시장 의존도를 낮추는 추가적인 경쟁 압력으로 해석된다.",
+    "focus_angle": "**OEM이 자체 실리콘·소프트웨어 풀스택을 확보해 반도체 공급망 통제권과 비용 경쟁력을 강화하는 흐름이 로보택시·휴머노이드 로봇까지 확장되는 사례**로, 자율주행·휴머노이드 로봇 분야에서 Turing 칩이 Xpeng 생태계를 넘어 외부 자동차·로봇 제조사의 표준 컴퓨팅 플랫폼이 될 가능성을 시사한다.",
+    "companies": [
+     {
+      "name": "Xpeng",
+      "context": "자체 Turing 칩 개발사, Nvidia에서 전환, 외부 판매 추진 주체"
+     },
+     {
+      "name": "Nvidia",
+      "context": "Xpeng이 이전에 사용하던 칩 공급사, 현재 대체됨"
+     },
+     {
+      "name": "Volkswagen",
+      "context": "Xpeng 투자사이자 중국 내 일부 모델에 Xpeng 칩 사용 중인 고객"
+     },
+     {
+      "name": "Mobileye",
+      "context": "자동차용 자율주행 칩 경쟁 공급사"
+     },
+     {
+      "name": "Qualcomm",
+      "context": "자동차용 칩 경쟁 공급사"
+     },
+     {
+      "name": "Tesla",
+      "context": "유사하게 자체 자율주행 칩을 설계한 비교 대상 경쟁사"
+     }
+    ],
+    "products": [
+     {
+      "name": "Turing chip",
+      "role": "Xpeng이 자체 개발한 차량·로봇용 AI 컴퓨트 칩, Nvidia 칩 대체"
+     },
+     {
+      "name": "XPENG AI Engineering",
+      "role": "AI·칩·자율주행 시스템을 제3자(경쟁사 포함)에 개방하는 이니셔티브"
+     },
+     {
+      "name": "Iron (humanoid robot)",
+      "role": "Turing 칩 탑재 예정 휴머노이드 로봇, 2027년 램프업 및 외부 판매 계획"
+     },
+     {
+      "name": "Robotaxi",
+      "role": "Turing 칩 탑재 예정, 내년 출시 계획"
+     }
+    ],
+    "watch_next": [
+     "Xpeng이 Turing 칩을 외부 자동차·로봇 업체에 실제로 판매하는 계약 체결 여부",
+     "Iron 휴머노이드 로봇의 2027년 하반기 외부 고객 판매 진행 상황",
+     "Volkswagen 외 추가 OEM의 Turing 칩 채택 여부"
+    ]
+   },
+   "related": [],
+   "uid": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+   "body": "Every car Xpeng sells now runs on chips the company developed itself, its president told CNBC, as the Chinese EV maker looks to offer the technology to rivals in the automotive and robotics businesses. It comes as Xpeng seeks to turn the technology developed for its own vehicles into a broader business spanning chips, robotics and autonomous driving. Xpeng began developing its own chips in 2020 to gain greater control over its technology — from vehicles and semiconductors to software — in pursuit of a differentiated product from its competitors. Brian Gu told CNBC's \"The Tech Download\" podcast, in an interview conducted Nov. 13 and published Tuesday, that all the vehicles the company currently sells are powered by its self-developed Turing chip, as the firm has moved away from Nvidia semiconductors. Gu said the Turing chip offers a \"few times more compute than the other chip that it replaced\" and has better \"cost advantages.\" Compute refers to the processing power the chip has available to run artificial intelligence and other software. EV makers are adding more assisted-driving features, which increases demand for specialized chips that can process data in real time. Companies like Nvidia, Mobileye and Qualcomm are among the major suppliers of these chips. But Xpeng is charting its own course by developing its own in-house chip, Turing, which focuses on semi-autonomous and driverless features. It's similar to rival Tesla's strategy, which has designed its own chips for autonomous driving. Automakers are continuing to boost technology features in cars, as they try to entice buyers in a competitive market, but those systems require increasingly powerful chips and AI models. Xpeng is pushing to develop its own chip for tighter integration between the software, AI model and the hardware, said Gu. It also allows the company to control its own \"destiny on the supply chain\" and gain better cost control, Gu added. \"For a brand that has aspirations in global markets, multiple product areas, having control of that core part of your tech stack is very strategic, and that's why we invested early,\" Gu told CNBC. Selling tech to rivals Xpeng is beginning to see chips and autonomous systems as a potential business line. In October, the company launched XPENG AI Engineering, an initiative to open its AI, chip and autonomous systems to third parties, even rivals. Volkswagen, an investor in Xpeng, is already using the Chinese firm's chips in models in China. Gu said the company is \"open to working\" with other carmakers, but the chip is not just designed for electric vehicles. Turing can power other physical AI systems, such as robotaxis and humanoid robots. Xpeng is also open to selling its chips to other companies developing robotics, Gu said. Sales of chips and AI models that power physical AI could be \"a very interesting business\" for Xpeng to consider, Gu told CNBC. Xpeng will first use Turing in its own physical AI products, including a robotaxi it plans to "
+  },
+  {
+   "source": "Google News · Techzine Global",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Megaspeed secured $13.3 billion in Nvidia contracts",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGFiU3B5UHlSa0RIelVodnVPcE9uY2o2OWdoeXZGM2NXSXZDRXhlWjZSUWY5WWtJcmtLLTZUZ0R0a1l4REoyLVdQcTB2YVNpWjNQbjJRSlZoSDEtZVdjN0FuYjduSUNxOFJRb3VDVW91WVA1eHp6SnZnT1B0NTRBdVoySC1CQ3dza0g2VF93bzdOMFN1d0w1Q1BUYmdQNEszcTZUcA?oc=5",
+   "date": "2026-12-01 18:44",
+   "score": 9,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 9,
+    "article_type": "Partnership",
+    "is_focus": false,
+    "signal_tags": [
+     "partnership"
+    ],
+    "korean_title": "메가스피드, NVIDIA 계약으로 133억 달러 규모 확보",
+    "korean_summary": "메가스피드가 NVIDIA 관련 계약으로 133억 달러 규모의 대형 AI칩 계약을 체결했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGFiU3B5UHlSa0RIelVodnVPcE9uY2o2OWdoeXZGM2NXSXZDRXhlWjZSUWY5WWtJcmtLLTZUZ0R0a1l4REoyLVdQcTB2YVNpWjNQbjJRSlZoSDEtZVdjN0FuYjduSUNxOFJRb3VDVW91WVA1eHp6SnZnT1B0NTRBdVoySC1CQ3dza0g2VF93bzdOMFN1d0w1Q1BUYmdQNEszcTZUcA",
+   "body": ""
+  },
+  {
+   "source": "CNBC Tech",
+   "category": "media",
+   "kind": "feed",
+   "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+   "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+   "date": "2026-12-01 01:01",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "NVIDIA, Fleet Intelligence로 칩 추적 강화...수출통제 프로그램 확대",
+    "korean_summary": "NVIDIA이 클라우드 공급자 Fleet Intelligence 의무화 및 컴플라이언스·보안 임원 임명으로 수출통제 강화"
+   },
+   "summary_data": {
+    "korean_title": "Nvidia, Jensen Huang 의회 청문회 앞두고 AI 칩 수출 통제 강화",
+    "korean_summary": "Nvidia가 Jensen Huang CEO의 의회 청문회를 앞두고 **칩 밀수·우회 방지**를 위한 Fleet Intelligence 추적 시스템과 컴플라이언스 조직을 신설해 수출 통제 체계를 강화했다.",
+    "action": {
+     "actor": "Nvidia",
+     "action": "비미국 neocloud 제공업체에 Fleet Intelligence 사용을 의무화해 칩 신원 추적·검증을 강화하고, 최고컴플라이언스책임자·최고보안책임자·글로벌 인텔리전스 부사장직을 신설",
+     "stage": "Announced",
+     "timeline": "2026년 12월 1일(월) 발표, Huang은 이번 주 화요일 하원 비공개 브리핑, 목요일 상원 은행위원회 공개 출석",
+     "scope": "비미국 neocloud 제공업체, 데이터센터 GPU 전반"
+    },
+    "key_facts": [
+     "Fleet Intelligence 기술은 이미 **최소 100,000개의 데이터센터 GPU**에 적용 중",
+     "Nvidia는 chief compliance officer, chief security officer, VP of global intelligence and national security 신설",
+     "Huang은 화요일 하원 3개 위원회 비공개 녹취 브리핑, 목요일 상원 은행위원회 공개 청문회 예정",
+     "11월 16일 발표된 중국 기업의 원격 접근 제한 규정 이후 know-your-customer 프로토콜을 확대 중",
+     "neocloud는 Nvidia가 아닌 OEM으로부터 칩을 구매하는 구조이며, Nvidia는 제한 지역 설치·제한 기업의 원격 사용 금지에 대한 보증을 요구"
+    ],
+    "why_matters": "AI 칩의 중국 밀수·우회 사용 의혹이 커지는 가운데, **Nvidia가 자체적으로 추적·컴플라이언스 체계를 강화**함으로써 규제 당국의 추가 입법 압박을 선제적으로 완화하려는 움직임으로 해석된다. Huang의 의회 증언과 맞물려 neocloud 생태계 전반의 투명성 요구가 업계 표준으로 확산될 가능성이 있다.",
+    "subject_angle": "Nvidia는 **자발적 컴플라이언스 강화**를 통해 수출 통제 리스크를 관리하며 대중국 매출 접근성과 미국 내 정치적 신뢰를 동시에 지키려는 전략을 취하고 있다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "Nvidia",
+      "context": "수출 통제·컴플라이언스 프로그램 강화 주체, GTC 워싱턴 개최"
+     },
+     {
+      "name": "OEMs (unnamed)",
+      "context": "Nvidia 칩을 구매해 서버·랙으로 패키징 후 neocloud에 판매"
+     },
+     {
+      "name": "Neocloud providers (unnamed)",
+      "context": "Fleet Intelligence 사용 의무화 대상, AI 컴퓨팅 임대 사업자"
+     }
+    ],
+    "products": [
+     {
+      "name": "Fleet Intelligence",
+      "role": "칩 신원 추적·검증을 통한 밀수·우회 방지 도구"
+     }
+    ],
+    "watch_next": [
+     "Huang의 목요일 상원 은행위원회 공개 증언 내용",
+     "11월 16일 규정 이후 추가 수출 통제 법안 발의 여부",
+     "neocloud 업계의 Fleet Intelligence 도입 반응 및 규제 당국의 추가 조치"
+    ]
+   },
+   "related": [
+    {
+     "source": "Google News · CNBC",
+     "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5"
+    }
+   ],
+   "uid": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+   "body": "Nvidia on Monday broadened its national security and export control programs, including chip-tracking tools aimed at curbing possible \"smuggling and diversion\" as CEO Jensen Huang heads to Washington to face lawmakers. The new effort will require non-U.S. neocloud providers to use Fleet Intelligence to help track and verify a chip's identity, the company said in a release. Nvidia said the technology is already used in at least 100,000 data center GPUs. \"We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America's ability to compete and lead,\" Huang said in a release. In a bid to strengthen oversight of trade compliance and national security, Nvidia is also adding a chief compliance officer, chief security officer and vice president of global intelligence and national security. Newly reinstated CEO Huang is heading to Washington this week to testify for the first time since his alleged affair with a suspected Chinese spy shook the tech world and led to his brief departure from the chip giant. The company is also facing growing scrutiny over the possible illegal smuggling of its artificial intelligence chips into China. Huang will appear in a closed-door transcribed briefing with three House committees on Tuesday, followed by a public appearance on Thursday before the Senate Banking Committee. The company is also holding its GTC conference in the nation's capital this week. Nvidia has been scaling know-your-customer protocols since the U.S. announced new rules to curb Chinese companies' remote access to its advanced chips on Nov. 16. Two people familiar with the matter told CNBC that the company is specifically looking to increase its visibility into its neocloud clients. The people asked not to be named because they were discussing private information. Neoclouds, which rent out access to AI computing power, have faced increasing scrutiny in recent months over Chinese access to Nvidia chips housed in overseas data centers. Neoclouds typically purchase Nvidia chips from original equipment manufacturers, or OEMs, which buy the hardware from Nvidia and package it into servers and racks. Nvidia is asking for assurances that its chips will not be fitted at data centers in restricted areas or used remotely by restricted businesses, as part of its bolstered internal compliance processes, one of the people said. Nvidia did not immediately respond to CNBC's request for comment."
+  },
+  {
+   "source": "TechCrunch · nvidia",
+   "category": "media",
+   "kind": "feed",
+   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "date": "2026-12-01 00:45",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "기가바이트, 말레이시아 수출 NVIDIA GB300 서버의 중국 유출 확인",
+    "korean_summary": "대만 서버 제조사 기가바이트가 2025년 말 말레이시아 고객에게 수출한 NVIDIA GB300 서버가 중국 상하이로 흘러들어간 사실을 적법한 수출 허가를 받은 상황에서 확인했다."
+   },
+   "summary_data": {
+    "korean_title": "Gigabyte, 상하이서 발견된 Nvidia 서버는 말레이시아로 선적된 것이라 주장",
+    "korean_summary": "대만 Gigabyte가 상하이 데이터센터에서 발견된 Nvidia GB300·GB200 서버는 **2025년 말 말레이시아 고객에게 수출허가를 받아 선적된 것**이며 중국으로 어떻게 유입됐는지는 알지 못한다고 밝혔다.",
+    "action": {
+     "actor": "Gigabyte",
+     "action": "상하이에서 발견된 Nvidia 기반 서버의 출하 기록을 추적해 말레이시아 고객에게 적법하게 선적했다고 발표하고, 계약 위반 확인 시 추가 공급을 중단하겠다고 밝힘",
+     "stage": "Report",
+     "timeline": "2025년 말 선적, 2025-11-30 기자회견 발표",
+     "scope": "Nvidia GB300·GB200 서버, 말레이시아 미공개 고객, 상하이 데이터센터(Shanghai Shuoyao, Shanghai Kezhan)"
+    },
+    "key_facts": [
+     "Gigabyte는 **2025년 말 GB300 서버 샘플**을 말레이시아 고객에게 수출허가를 받아 선적했다고 밝힘",
+     "Bloomberg는 2025-11-27 보도에서 상하이 데이터센터에서 Nvidia Blackwell 기반 GB200·GB300 서버를 발견했다고 전함",
+     "Shanghai Shuoyao와 Shanghai Kezhan이 금융 문서에 해당 Nvidia 컴퓨팅 시스템을 기재한 것으로 확인됨",
+     "Nvidia는 미국 수출통제 강화에 따라 **말레이시아·싱가포르·태국·인도네시아向 서버 배송을 보류** 중",
+     "대만 현지 보도에 따르면 동남아시아는 Gigabyte 출하량의 약 25%를 차지"
+    ],
+    "why_matters": "이 사건은 미국의 첨단 AI 칩 수출통제가 동남아 경유 우회 수출(transshipment) 리스크를 얼마나 통제하기 어려운지를 보여주며, Nvidia 공급망 전체에 대한 미 정부 규제 압박을 가중시킨다. **동남아시아 서버 배송 보류**는 Nvidia 및 협력 OEM들의 단기 매출과 고객 신뢰에 직접적 영향을 줄 수 있다.",
+    "subject_angle": "Nvidia는 자사 통제 밖에서 발생한 재수출 이슈로 인해 **말레이시아·싱가포르·태국·인도네시아 지역 배송을 선제적으로 중단**하는 등 규제 리스크 관리에 나서야 하는 상황에 놓였으며, 이는 중국 우회 공급 차단 압력이 Nvidia의 동남아 성장 전략에 제약으로 작용함을 시사한다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "Gigabyte",
+      "context": "Nvidia 칩 기반 AI 서버 제조사, 문제의 GB300 서버 선적 당사자"
+     },
+     {
+      "name": "Nvidia",
+      "context": "GB300·GB200 서버에 탑재된 Blackwell 아키텍처 칩 공급사, 동남아 배송 보류 조치"
+     },
+     {
+      "name": "Megaspeed",
+      "context": "싱가포르 기업, Gigabyte 말레이시아 고객과의 연관성 의혹 대상이나 혐의 부인"
+     },
+     {
+      "name": "Speedmatrix",
+      "context": "Megaspeed의 말레이시아 계열사로 말레이시아 무역부가 확인"
+     },
+     {
+      "name": "Shanghai Shuoyao / Shanghai Kezhan",
+      "context": "상하이 소재 기업, 금융문서에 Nvidia 컴퓨팅 시스템 기재"
+     }
+    ],
+    "products": [
+     {
+      "name": "Nvidia GB300 server",
+      "role": "말레이시아로 선적되었으나 상하이에서 발견된 Blackwell 기반 서버"
+     },
+     {
+      "name": "Nvidia GB200 server",
+      "role": "동일 상하이 데이터센터에서 함께 발견된 Blackwell 기반 서버"
+     }
+    ],
+    "watch_next": [
+     "Gigabyte의 말레이시아 고객 신원 및 계약 위반 여부 확인 결과",
+     "말레이시아 무역부·세관의 AI 칩 재수출 적법성 조사 결론",
+     "Nvidia의 동남아(말레이시아·싱가포르·태국·인도네시아) 배송 재개 시점 및 조건"
+    ]
+   },
+   "related": [],
+   "uid": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+   "body": "Gigabyte, a Taiwanese AI server maker using Nvidia chips, said on Monday it traced shipping records showing AI servers with advanced Nvidia-powered equipment, reportedly found in Shanghai, were initially delivered to a buyer in Malaysia in late 2025. Gigabyte has not named its Malaysian customer and said it does not know how the equipment reached China. At the press conference on Monday, Gigabyte said it obtained the necessary export permits before shipping a sample Nvidia GB300 server to a Malaysian customer in late 2025. The company also said it considers itself a victim in the situation. Gigabyte, which contacted the customer for clarification, will halt further supplies if a contractual violation is confirmed. The Taiwanese company’s announcement came on November 30, three days after Bloomberg reported advanced Nvidia Blackwell chips were found at a data center in Shanghai. Two Chinese companies based in Shanghai, Shanghai Shuoyao and Shanghai Kezhan, listed advanced Nvidia-powered computing systems in financing documents reviewed by Bloomberg. The equipment included the GB 300 and the GB 200 server at the same data center, both built around Nvidia’s Blackwell architecture. Gigabyte has not disclosed the identity of its Malaysian customer or confirmed whether it has any connection to Singapore-based Megaspeed, which has denied wrongdoing. Meanwhile, Malaysia’s trade ministry said on November 13 that it was working with customs authorities to determine whether AI chips brought into Malaysia and potentially re-exported were in compliance with local laws. The ministry also said Speedmatrix is the Malaysian affiliate of Singapore’s Megaspeed, though there is no confirmed link between Speedmatrix and Gigabyte’s unnamed Malaysian customer. Nvidia has put server deliveries to Malaysia, Singapore, Thailand, and Indonesia on hold amid tighter U.S. export controls aimed at limiting Chinese companies’ remote access to advanced AI chips. Regarding the new restrictions announced at Monday’s press briefing, Gigabyte said it would help affected customers navigate the U.S. export licensing process. According to Taiwan’s local media reports, Southeast Asia accounts for approximately up to 25% of Gigabyte’s shipments. Gigabyte did not respond to TechCrunch’s request for comment."
+  },
+  {
+   "source": "TechCrunch · nvidia",
+   "category": "media",
+   "kind": "feed",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "date": "2026-12-01 01:15",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation",
+     "export-control"
+    ],
+    "korean_title": "NVIDIA, 최고준법책임자·최고보안책임자 신설 및 Fleet Intelligence 의무화",
+    "korean_summary": "NVIDIA가 C-suite 수준의 준법·보안 임원직을 신설하고 미국 외 모든 neocloud 고객에게 GPU 활동 추적 소프트웨어 사용을 의무화하는 칩 통제 강화 조치를 발표했다."
+   },
+   "summary_data": {
+    "korean_title": "Nvidia, 수출통제 스캔들 속 칩 추적 강화 및 컴플라이언스 임원직 신설",
+    "korean_summary": "Nvidia가 Jensen Huang CEO 복귀 직후 벌어진 수출통제 위반 스캔들 속에서 최고컴플라이언스책임자·최고보안책임자직을 신설하고 비미국 neocloud 고객에 Fleet Intelligence 추적 소프트웨어 사용을 의무화했다.",
+    "action": {
+     "actor": "Nvidia",
+     "action": "chief compliance officer·chief security officer 등 신규 C-suite 직책 신설 및 비미국 neocloud 고객 대상 Fleet Intelligence 추적 소프트웨어 사용 의무화",
+     "stage": "Announced",
+     "timeline": "Monday 발표, Huang 의회 증언(화요일 하원·목요일 상원) 직전",
+     "scope": "비미국 neocloud 고객 전체, Blackwell GPU 포함 수출통제 대상 칩"
+    },
+    "key_facts": [
+     "Nvidia는 월요일 chief compliance officer, chief security officer 등 **신규 C-suite 보안·거버넌스 직책**을 신설했다",
+     "비미국 neocloud 고객 전체에 5월 출시된 오픈소스 Fleet Intelligence 소프트웨어 사용을 의무화했다",
+     "Fleet Intelligence는 Nvidia에 직접 데이터를 제공하지 않고 밀수 재고를 단독 식별할 수는 없지만, **BIS 등 규제기관이 검증 가능한 실시간 무결성·위치 증빙 데이터를 제공**한다",
+     "Megaspeed 前임원 Alice Huang과 Jensen Huang의 불륜 스캔들이 공개됐으며 두 사람 모두 Nvidia GPU를 구매했고 중국 정보기관과 접촉 의혹이 있다",
+     "Huang 복귀 이후 수출금지 대상인 **Blackwell GPU가 중국 내 Megaspeed 관련 데이터센터에서 발견**됐다"
+    ],
+    "why_matters": "이번 조치는 Nvidia가 대중국 수출통제 위반 의혹과 경영진 스캔들로 정치적 압박이 최고조에 달한 시점에서 선제적 자율규제 체계를 구축하려는 시도다. Huang의 의회 증언을 앞두고 발표된 점에서 Nvidia의 중국 매출 리스크와 미 정부와의 관계 관리가 동시에 시험대에 오를 전망이다.",
+    "subject_angle": "Nvidia는 **중국 시장 접근성과 미국 수출통제 준수라는 상충된 요구 사이에서 균형을 맞추려는 전략**을 취하고 있으며, 자체 추적 기술과 컴플라이언스 조직 강화를 통해 규제기관과의 협력 명분을 선점하려 한다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "Nvidia",
+      "context": "새 컴플라이언스·보안 직책 신설 및 Fleet Intelligence 의무화를 발표한 주체"
+     },
+     {
+      "name": "Megaspeed",
+      "context": "스캔들 연관 기업, 중국 내 데이터센터에서 금지된 Blackwell GPU 발견 관련"
+     },
+     {
+      "name": "Bureau of Industry and Security (BIS)",
+      "context": "수출통제 집행기관, Fleet Intelligence 데이터 접근 대상"
+     }
+    ],
+    "products": [
+     {
+      "name": "Fleet Intelligence",
+      "role": "GPU 배치 후 활동 추적 및 위치·무결성 증빙을 제공하는 오픈소스 모니터링 소프트웨어"
+     },
+     {
+      "name": "Blackwell GPU",
+      "role": "대중국 수출 금지 대상 최신 GPU, 밀수 의혹의 핵심 제품"
+     }
+    ],
+    "watch_next": [
+     "Jensen Huang의 하원 China 관련 위원회(화요일) 및 상원 은행위원회(목요일) 증언 내용 및 결과",
+     "Fleet Intelligence 의무화가 실제 밀수·우회수출 적발로 이어지는지 여부",
+     "의회·행정부의 대중국 칩 수출 한도 관련 추가 입법 조치"
+    ]
+   },
+   "related": [],
+   "uid": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+   "body": "Nvidia is introducing a new set of controls on its chips in the wake of Jensen Huang’s surprise reinstatement as CEO. On Monday, Nvidia announced the creation of new C-suite-level positions focused on security and governance, including those of chief compliance officer and chief security officer. The will also require all non-U.S. neocloud customers to use its Fleet Intelligence software, an open source monitoring program designed to track GPU activity after deployment. The software, launched in May to help customers identify bottlenecks and maximize performance, can also provide real-time integrity and attestation data that could be used to verify the location of GPUs. Crucially, Fleet Intelligence does not provide data directly to Nvidia and cannot unilaterally identify smuggled inventory. Instead, the requirement is meant to make the data more easily verifiable and accessible to regulatory agencies such as the U.S. Bureau of Industry and Security, which enforces export controls. “We have confidence in Congress, working with the Administration, to establish appropriate limits — including which chips can be exported to countries of concern and in what quantities,” the announcement reads. “We look forward to working with Congress and the Administration to combat smuggling and diversion.” The new policies come at a critical time for Nvidia, which has been beset by scandal in recent weeks. Earlier this month, the company was rocked by news of an extramarital affair between Jensen Huang and with former Megaspeed executive Alice Huang, who both purchased GPUs from Nvidia and reportedly maintained contacts with Chinese intelligence services. Since Huang’s reinstatement, Nvidia’s cutting-edge Blackwell GPUs — which are banned from export to China — have been located at a Megaspeed-linked data center in China. The new measures come just days before Jensen Huang testifies before Congress, where he will likely face tough questions about potential export-control violations. Huang is scheduled to appear before various China-focused House committees on Tuesday, followed by public testimony before the Senate Banking Committee on Thursday."
+  },
+  {
+   "source": "The Verge · nvidia",
+   "category": "media",
+   "kind": "feed",
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "date": "2026-12-01 00:03",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation",
+     "export-control"
+    ],
+    "korean_title": "Jensen Huang, NVIDIA의 AI 칩 수출 통제 강화 계획 발표",
+    "korean_summary": "NVIDIA가 최고준법책임자, 최고보안책임자, 글로벌 정보·국가안보 부사장직을 신설하고 수출 통제 준법 프로세스를 강화한다고 발표했다."
+   },
+   "summary_data": {
+    "korean_title": "Jensen Huang, AI 수출통제 준수 강화 위해 컴플라이언스·보안 임원직 신설",
+    "korean_summary": "Nvidia CEO Jensen Huang이 금지국가의 첨단 AI 칩 접근을 막기 위해 Chief Compliance Officer, Chief Security Officer, VP of Global Intelligence/National Security 등 3개 신규 임원직을 신설한다고 발표했다.",
+    "action": {
+     "actor": "Nvidia / Jensen Huang",
+     "action": "AI 수출통제 준수·훈련·운영 프로세스 강화를 위해 Chief Compliance Officer, Chief Security Officer, VP of GINS 3개 신규 직책 신설",
+     "stage": "Announced",
+     "timeline": "미확인",
+     "scope": "Nvidia 내부 컴플라이언스·보안 조직, 전사 AI 칩 수출 프로세스"
+    },
+    "key_facts": [
+     "Nvidia는 **Chief Compliance Officer, Chief Security Officer, VP of Global Intelligence/National Security(GINS)** 3개 신규 역할을 신설한다",
+     "Compliance 책임자는 CEO와 이사회에 동시 보고하며, 나머지 두 직책은 CEO에게 보고한다",
+     "이번 조치의 목적은 금지국가가 Nvidia의 가장 발전된 AI 칩에 접근하지 못하도록 막는 컴플라이언스·훈련·운영 프로세스를 '강화'하는 것이다",
+     "기사는 Jensen Huang 본인의 과거 행동 및 Nvidia AI 하드웨어 유통과 관련해 **여전히 해명해야 할 의문들이 남아있다**고 언급한다"
+    ],
+    "why_matters": "미국 정부의 AI 칩 수출통제가 지속적으로 강화되는 가운데, Nvidia가 자체적으로 컴플라이언스 조직을 신설하는 것은 규제 리스크 관리와 정치적 신뢰 확보 차원에서 중요하다. 이는 중국 등 금지국가로의 칩 유출 논란이 Nvidia의 사업·평판 리스크로 부각되고 있음을 시사한다.",
+    "subject_angle": "Nvidia가 **규제 준수 체계를 내부 거버넌스 차원으로 격상**시킨 것은 정부 신뢰 확보와 지속적 AI 칩 수출 허가를 유지하기 위한 전략적 포석으로 해석된다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "Nvidia",
+      "context": "신규 컴플라이언스·보안 임원직을 신설하는 주체"
+     }
+    ],
+    "products": [],
+    "watch_next": [
+     "3개 신규 임원직의 실제 선임 인물 및 발표 시점",
+     "강화된 컴플라이언스 프로세스가 실제 AI 칩 수출 심사·허가 절차에 미치는 영향",
+     "Jensen Huang의 과거 행동 및 AI 하드웨어 유통 관련 추가 조사·해명 여부"
+    ]
+   },
+   "related": [],
+   "uid": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "body": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has questions to answer about everything that's happened so far with his own behavior and the distribution of Nvidia's AI hardware. In the press relea … Read the full story at The Verge."
+  },
+  {
+   "source": "한국경제 IT",
+   "category": "kr",
+   "kind": "feed",
+   "title": "엔비디아 \"해외수출 GPU 위치 추적\"",
+   "link": "https://www.hankyung.com/article/2026120126141",
+   "date": "2026-12-01 18:09",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation",
+     "export-control"
+    ],
+    "korean_title": "NVIDIA, Fleet Intelligence 위치 추적 의무화 및 최고준법책임자 신설",
+    "korean_summary": "NVIDIA가 모든 국외 AI 반도체 임대 고객에게 Fleet Intelligence 위치 추적 소프트웨어를 의무화하고 최고준법책임자, 최고보안책임자, 글로벌 정보·국가안보 부사장직을 신설했다."
+   },
+   "summary_data": {
+    "korean_title": "엔비디아, GPU 밀수출 논란 속 위치 추적 의무화 및 준법·보안 조직 신설",
+    "korean_summary": "엔비디아가 중국 등으로의 GPU 밀수출 정황이 드러나자 **해외 네오클라우드 고객에 반도체 위치 추적 소프트웨어 사용을 의무화**하고 준법·국가안보 담당 고위 임원직을 신설했다.",
+    "action": {
+     "actor": "NVIDIA",
+     "action": "미국 밖에서 AI 반도체를 임대하는 네오클라우드 기업에 '플릿 인텔리전스' 추적 소프트웨어 사용 의무화 및 CCO·글로벌 정보·국가안보 담당 부사장직 신설",
+     "stage": "Announced",
+     "timeline": "2026-11-30(현지시간)",
+     "scope": "미국 밖 네오클라우드(AI 반도체 임대) 기업 대상, GPU 전반"
+    },
+    "key_facts": [
+     "엔비디아가 11월 30일(현지시간) 해외 네오클라우드 기업에 '플릿 인텔리전스' 사용 의무화를 발표",
+     "플릿 인텔리전스는 **GPU 내장 고유 암호화 정보를 활용해 개별 반도체 신원을 검증하는 'GPU 신분증'** 기능",
+     "최고준법책임자(CCO), 글로벌 정보·국가안보 담당 부사장직 신설, 기존 CSO는 CEO 직속으로 개편",
+     "해당 조직들은 모두 Jensen Huang에게 직접 보고",
+     "이 발표는 Jensen Huang의 의회 비공개 청문회 출석 하루 전 나왔으며, 중국 기업들이 Jensen Huang과 불륜관계인 앨리스 황을 활용해 엔비디아 칩을 이용했다는 정황이 배경"
+    ],
+    "why_matters": "자사 첨단 AI 칩의 대중(對中) 밀수출 정황이 드러나면서 **엔비디아의 수출통제 완화 주장 명분이 약화**되고 미 의회의 압박이 커질 수 있는 상황이다. 반도체 공급망 추적·준법 체계 강화는 향후 수출통제 정책 방향과 네오클라우드 비즈니스 모델에 영향을 줄 수 있다.",
+    "subject_angle": "**엔비디아가 자발적 추적·준법 체계를 강화해 수출통제 완화 주장의 신뢰성을 방어**하려는 전략으로 해석되며, 이는 중국向 매출 리스크 관리 및 정부·의회와의 관계 안정화를 위한 조치로 보인다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "NVIDIA",
+      "context": "GPU 추적 의무화 및 준법·보안 조직 신설 발표 주체"
+     },
+     {
+      "name": "미국 상무부",
+      "context": "원격 접근 제한 규정 관련 기관, 엔비디아가 해당 규정 법제화 노력 지지 표명"
+     }
+    ],
+    "products": [
+     {
+      "name": "Fleet Intelligence (플릿 인텔리전스)",
+      "role": "GPU 내장 암호화 정보로 개별 반도체 신원·위치를 추적하는 소프트웨어, 네오클라우드 기업 대상 의무화"
+     }
+    ],
+    "watch_next": [
+     "Jensen Huang의 의회 비공개 청문회 발언 및 후속 조치",
+     "미국 상무부 원격 접근 제한 규정의 의회 법제화 진행 여부",
+     "밀수출 정황 관련 추가 조사·제재 결과"
+    ]
+   },
+   "related": [],
+   "uid": "https://www.hankyung.com/article/2026120126141",
+   "body": "AI 추천 뉴스 엔비디아 \"해외수출 GPU 위치 추적\" 젠슨 황 청문회 출석 전날 준법·국가안보 임원 신설 미국 밖으로 나가는 엔비디아의 그래픽처리장치(GPU)에 의무적으로 소재지 추적 기능이 들어간다. 자사 첨단 칩이 중국 등으로 밀수출됐다는 정황이 드러나면서 엔비디아가 30일(현지시간) 내놓은 조치다. 국가안보와 준법경영을 담당하는 고위 임원직도 신설한다. 엔비디아는 이날 성명을 통해 미국 밖에서 AI 반도체를 임대하는 사업을 하는 네오클라우드 기업을 대상으로 반도체 추적 소프트웨어 플릿 인텔리전스 사용을 의무화한다고 발표했다. 플릿 인텔리전스는 GPU에 내장된 고유 암호화 정보를 활용해 개별 반도체의 신원을 검증하는 ‘GPU 신분증’이다. 반도체 공급 이후 고객사 현장 실사도 지속하기로 했다. 준법·보안 관련 조직도 개편했다. 엔비디아는 최고준법책임자(CCO)와 글로벌 정보·국가안보 담당 부사장직을 신설하고, 기존 최고보안책임자(CSO)를 최고경영자(CEO) 직속으로 두기로 했다. 이들은 모두 젠슨 황(사진)에게 직접 보고한다. 젠슨 황의 의회 비공개 청문회 출석을 하루 앞두고 내놓은 조치다. 젠슨 황은 그동안 미국 정부의 대중 반도체 수출 통제를 완화해야 한다고 주장해왔다. 수출 통제가 오히려 중국이 독자 AI 기술을 개발하도록 유도한다는 논리를 들었다. 그러나 중국 기업들이 젠슨 황과 불륜관계인 앨리스 황을 활용해 엔비디아 칩을 이용했다는 사실이 드러나면서 상황이 바뀌었다. 엔비디아는 이날 미국 상무부의 원격 접근 제한 규정을 법제화하려는 의회의 노력을 지지한다고 밝혔다. 실리콘밸리=김인엽 특파원 inside@hankyung.com"
+  },
+  {
+   "source": "Google News · AP News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "The Nvidia scandal brings scrutiny of Chinese access to American chip technology",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlU0ZEZhbEdsdi1FSEVjV09lZEpidXhtS0plcTlwTGJpOG5nUzNjSHRxby1fREU0YmR3Tmt5eTFYUFdGQW1ZcXI3eGg5S1FhNS1FR1N1amxFbEhKTjlDYUZMNndqcEpiRE9xUTAySEpBMkF2cjBoS1VOVEZFZ0dMWjJtbEt3eHJrZlhReVNxWDdNTnpsLXdENWJ3?oc=5",
+   "date": "2026-12-01 05:55",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "NVIDIA 스캔들, 중국 접근 규제 강화",
+    "korean_summary": "NVIDIA 스캔들이 중국의 미국 칩 기술 접근을 둘러싼 규제 강화를 촉발했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlU0ZEZhbEdsdi1FSEVjV09lZEpidXhtS0plcTlwTGJpOG5nUzNjSHRxby1fREU0YmR3Tmt5eTFYUFdGQW1ZcXI3eGg5S1FhNS1FR1N1amxFbEhKTjlDYUZMNndqcEpiRE9xUTAySEpBMkF2cjBoS1VOVEZFZ0dMWjJtbEt3eHJrZlhReVNxWDdNTnpsLXdENWJ3",
+   "body": ""
+  },
+  {
+   "source": "Google News · Yahoo Finance",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Did Nvidia’s AI Chips Reach China? Jensen Huang Faces Lawmakers Under Oath",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQTBERmh0Y3c3N0NGUmtjd09VekstSjJydHg0XzNGekV3bjQxNXZuRmppdFRFVjZKS3hTRm1RMDFPZVJUTGtINzhzTVpOMm5PaUNFM3dPdE9KZnVKalE3ZVBFT0QyRGcyTnBVZFdrLTBaV1pKTS0zckJwV0QyNzlUdHFkUHo1TVRreExHcWVzZE5EZ3M?oc=5",
+   "date": "2026-12-01 13:26",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "의회 증언, 중국으로의 NVIDIA AI 칩 도달 여부 대면",
+    "korean_summary": "Jensen Huang이 의회에서 NVIDIA AI 칩이 중국에 도달했는지 여부에 대해 증언했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQTBERmh0Y3c3N0NGUmtjd09VekstSjJydHg0XzNGekV3bjQxNXZuRmppdFRFVjZKS3hTRm1RMDFPZVJUTGtINzhzTVpOMm5PaUNFM3dPdE9KZnVKalE3ZVBFT0QyRGcyTnBVZFdrLTBaV1pKTS0zckJwV0QyNzlUdHFkUHo1TVRreExHcWVzZE5EZ3M",
+   "body": ""
+  },
+  {
+   "source": "Google News · AP News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia’s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
+   "date": "2026-12-01 15:13",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "의회 조사 착수, Jensen Huang 국회 소환",
+    "korean_summary": "Jensen Huang이 의회 조사가 시작되면서 국회에 소환되어 질의를 받는다."
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Google News · Bozeman Daily Chronicle",
+     "title": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPODFHa3pqZFlQVHctc2YwRFRSTEQtZkdJS3dXZFVxbmRFWW56WVRTRlBoOG45XzVRZHExazBUdXpBek1xRFdQbmVKNXdoZTc4VlB4MlVhbUl0dzJCdE5haGVNalpxNk1zamNkSVcwN2w3d1YtWGlaemdfVzZ0R2paZzRrVWE5V1h6NFlydEMzblVuRGVHOVZhVXRTVTV6bXQxS2FzUGY0UGs2NjFwbmR6MHUtMWpLNU9ndlNRRW1tbjBKRjlEQXpqa3ctX3gwTVJ5VnlFNmZtR2JLM3R4LWJpemNtakVyalp1cnB6MFg5WXM0QzMzMm9KdnN0WUFPeHpCaHM0Vmh5bGZtN0o3?oc=5"
+    },
+    {
+     "source": "Google News · Euronews.com",
+     "title": "Nvidia's Jensen Huang faces Congress as security probes begin",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXE5WHZzS3h6ckZSM3dKQkZwZnJuTXAwZ0p0VXVnNzI0T09OX2ZuenRwQV95Q25xQ1J4YVNBOTFlRkRYQWZoaEdFb05sT00zclYwaWxEUTJBUFNvYmJEQ0x5OHRrejd1eGNmNUt6OFZqRHZoWlh1RV81VDhPcUFpRHRWM1U5RzBxLXA0WWhmcTIzamU3aGwxaUVQQnZzV3VHclYyd3J3THJ3bnUwZmgwLXpPVVA0R2FHZXZn?oc=5"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw",
+   "body": ""
+  },
+  {
+   "source": "Google News · Bloomberg.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Malaysia Asks US for Nvidia Chip Buyer List to Enforce Curbs",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTdPQkNJUDFuMTRBY0t1bGhJY2dmblFTaXlqdHRmUkFyYzk4VklXZ1ZkZ0Z6YzU0WWJsREduejYzMGI1SWhVOG9Lb25zb1JlUHJBZ1gyck5MNThYbk85MkU1Zm55d3NCLVMxSEpkVUtybVhyNTdaeE50WURqaC1KanNudDY0YV90UEM3ZHJyWHdtV29RRjk5R1ZFd1BnYUtraHNqOFVGZUhNVWxSWXRpVTZaMA?oc=5",
+   "date": "2026-12-01 14:57",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control"
+    ],
+    "korean_title": "말레이시아, 미국에 NVIDIA 칩 구매자 명단 요청",
+    "korean_summary": "말레이시아가 수출 규제 집행을 위해 미국에 NVIDIA 칩 구매자 리스트 제공을 요청했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTdPQkNJUDFuMTRBY0t1bGhJY2dmblFTaXlqdHRmUkFyYzk4VklXZ1ZkZ0Z6YzU0WWJsREduejYzMGI1SWhVOG9Lb25zb1JlUHJBZ1gyck5MNThYbk85MkU1Zm55d3NCLVMxSEpkVUtybVhyNTdaeE50WURqaC1KanNudDY0YV90UEM3ZHJyWHdtV29RRjk5R1ZFd1BnYUtraHNqOFVGZUhNVWxSWXRpVTZaMA",
+   "body": ""
+  },
+  {
+   "source": "Google News · Reuters",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5",
+   "date": "2026-12-01 02:01",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Partnership",
+    "is_focus": false,
+    "signal_tags": [
+     "partnership"
+    ],
+    "korean_title": "NVIDIA, 2030년까지 이스라엘에 20만 개 이상 GPU 배치",
+    "korean_summary": "NVIDIA와 파트너사들이 2030년까지 이스라엘의 AI 사이트에 20만 개 이상의 GPU를 배포하기로 협약했다."
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Hacker News",
+     "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+     "link": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+    },
+    {
+     "source": "Google News · Anadolu Ajansı",
+     "title": "Nvidia, partners to deploy more than 200,000 AI chips in Israel by 2030",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWURpb1lxVnpsd19jTXhWZWlXN3BoREpnZmtMTG4xTVd4ZlhyU3owQzl0RlZvVy14QjR6RTRLLWlrS2NfakliUTZCeXpmbUFzZTBGRlkzUUM3Zlh6bFBLQU5jRkx1V2d1aTc1UG1Gd3JOa3JEek1xUlU4bkJoUE1obzRjSEViVEhSUHJXV2VDcXVSaE9Yd21MYW1xUmhDM2g3aFE4SFNPb1FUNU9PNFZTYw?oc=5"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM",
+   "body": ""
+  },
+  {
+   "source": "Google News · NBC News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia imposes restrictions on foreign chip buyers as Anthropic CEO calls for export controls",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlJqemhJZmU5M3BDNW0zTGFONmdWaVNraHh3T0o4bzhETUl4Wng4NTJ0Z2ZqeFZReUVfQjRYWHdIelBnX2I4ZDZnQUt0ZFFUZ0drLU1rVWh3a19keFdNTE5SbDE5Q2JpV1hrQ3JKNWZocGQzVTNRbG9ZMGJ2ZWE5dVhKWjVQZnJ0eVM3dkhkblpfS3VvN2RBWGxOaWt6YXhCYU1IQmdBZDdZWkRJamcw?oc=5",
+   "date": "2026-12-01 01:14",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "NVIDIA, 외국 칩 구매자 제한 부과로 수출 규제 강화",
+    "korean_summary": "NVIDIA가 외국 칩 구매자에 대한 제한을 부과하며 수출 통제 조치를 실행했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlJqemhJZmU5M3BDNW0zTGFONmdWaVNraHh3T0o4bzhETUl4Wng4NTJ0Z2ZqeFZReUVfQjRYWHdIelBnX2I4ZDZnQUt0ZFFUZ0drLU1rVWh3a19keFdNTE5SbDE5Q2JpV1hrQ3JKNWZocGQzVTNRbG9ZMGJ2ZWE5dVhKWjVQZnJ0eVM3dkhkblpfS3VvN2RBWGxOaWt6YXhCYU1IQmdBZDdZWkRJamcw",
+   "body": ""
+  },
+  {
+   "source": "Google News · Yahoo Finance",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Israel to Install 200,000 Nvidia Chips in Data Centers by 2030",
+   "link": "https://finance.yahoo.com/technology/ai/articles/israel-install-200-000-nvidia-170000871.html",
+   "date": "2026-12-01 02:00",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Partnership",
+    "is_focus": false,
+    "signal_tags": [
+     "partnership"
+    ],
+    "korean_title": "이스라엘, 2030년까지 데이터센터에 NVIDIA 칩 20만 개 설치 계획",
+    "korean_summary": "이스라엘이 2030년까지 국내 데이터센터에 NVIDIA 칩 20만 개를 도입하기로 확정했다."
+   },
+   "summary_data": {
+    "korean_title": "Nvidia, 2030년까지 이스라엘에 GPU 20만 개 이상 공급하는 AI 데이터센터 확장 발표",
+    "korean_summary": "Nvidia가 Crusoe, Highrise AI, Nebius Group, SDS AI 등 네오클라우드 파트너와 협력해 2030년까지 이스라엘에 Rubin·Blackwell 기반 GPU 20만 개 이상을 배치하는 AI 인프라 확장을 발표했다.",
+    "action": {
+     "actor": "Nvidia",
+     "action": "이스라엘 AI 데이터센터에 Rubin 프로세서 및 Blackwell GPU 20만 개 이상을 네오클라우드 파트너(Crusoe, Highrise AI, Nebius Group, SDS AI)와 함께 배치",
+     "stage": "Announced",
+     "timeline": "2030년까지",
+     "scope": "이스라엘 전역 AI 데이터센터, 네오클라우드 파트너사"
+    },
+    "key_facts": [
+     "**2030년까지 Nvidia GPU 20만 개 이상**을 이스라엘 데이터센터에 설치 예정",
+     "배치 칩에는 **최신 Rubin 프로세서와 Blackwell GPU**가 포함됨",
+     "같은 날 Nvidia는 미국 외 네오클라우드 제공업체에 미국 정부 감사용 정보 보고를 의무화한다고 발표",
+     "Nvidia는 2020년 이스라엘 Mellanox를 인수했고 현지 직원 약 6,000명을 고용 중이며, 3분기 이스라엘 경제성장의 최대 절반을 Nvidia 현지 법인 매출이 차지",
+     "이스라엘 AI 책임자는 앞서 5년 내 민간자본 10만 GPU 클러스터 구축 목표를 제시했으며 정부가 확정 고객 역할과 세제 혜택을 제공할 계획"
+    ],
+    "why_matters": "이는 Nvidia가 주권형(sovereign) AI 인프라 수요를 국가 단위 대규모 공급 계약으로 확보하며 Rubin·Blackwell 세대 전환을 선도적으로 밀어붙이는 사례다. **동시에 발표된 해외 네오클라우드 감사 의무화**는 Jensen Huang 스캔들 이후 네오클라우드 생태계에 대한 재무·공급 의존도 리스크를 관리하려는 움직임으로 해석된다.",
+    "subject_angle": "Nvidia는 Mellanox 인수 기반의 이스라엘 현지 역량을 활용해 **국가 단위 AI 인프라 계약**을 지속 확보함으로써 데이터센터용 GPU 수요의 지리적 다변화와 신세대 칩(Rubin) 조기 채택을 동시에 추진하고 있다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "Nvidia",
+      "context": "GPU·AI 인프라 공급사, 이스라엘 확장 발표 주체"
+     },
+     {
+      "name": "Crusoe",
+      "context": "네오클라우드 배치 파트너"
+     },
+     {
+      "name": "Highrise AI",
+      "context": "네오클라우드 배치 파트너"
+     },
+     {
+      "name": "Nebius Group NV",
+      "context": "네오클라우드 배치 파트너"
+     },
+     {
+      "name": "SDS AI",
+      "context": "네오클라우드 배치 파트너"
+     },
+     {
+      "name": "Mellanox",
+      "context": "2020년 Nvidia에 인수된 이스라엘 기업, 현지 입지 기반"
+     }
+    ],
+    "products": [
+     {
+      "name": "Rubin",
+      "role": "이스라엘 데이터센터에 배치될 Nvidia 차세대 프로세서"
+     },
+     {
+      "name": "Blackwell",
+      "role": "이스라엘 데이터센터에 배치될 Nvidia 현세대 GPU"
+     }
+    ],
+    "watch_next": [
+     "200,000개 GPU 배치의 세부 일정 및 데이터센터 위치 공개 여부",
+     "해외 네오클라우드 감사 의무화의 구체적 시행 방식 및 영향",
+     "이스라엘 10만 GPU 클러스터 목표와 이번 발표의 연계·중복 여부"
+    ]
+   },
+   "related": [
+    {
+     "source": "Hacker News",
+     "title": "Israel to Install 200k Nvidia Chips in Data Centers by 2030",
+     "link": "https://finance.yahoo.com/technology/ai/articles/israel-install-200-000-nvidia-170000871.html"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEZQMzAxdDk1ZXBseVdtcEZ3UnJVd3lfV1NmU3JORnBGcVd6UTl6M0JkRXRMZVVieG1fMTI0SDFPVkxXam8yeHl4dFJfem9jVWY1Wm1JaExhUlNjekFNckk0Y2ZHTlM5MXkwSlVOczJOS1duamQwRzBZcW1oTnFjcTdKQjd2ejR5STctRzU3UkFIWkprRGR2ZQ",
+   "body": "(Bloomberg) -- Israel will install more than 200,000 advanced Nvidia Corp. graphics processing units by 2030 in a major expansion of the country's artificial intelligence data centers. Most Read from Bloomberg - Norway's Wealth Fund Again Votes No to Musk's Tesla Pay Package - Nvidia Blackwell Tech Used at China Site Tied to Alice Huang - Amazon Angles to Take On Nvidia With Its Own AI Chip Business - Stocks Get Tech Lift as AI Rally Picks Up Steam: Markets Wrap - Plunging Fuel Prices Bring Relief for Drivers and Central Banks Nvidia will work with neocloud partners Crusoe, Highrise AI, Nebius Group NV and SDS AI to deploy the semiconductors, which will include its newest generation Rubin processors and Blackwell GPUs, it said in a statement Monday. Nvidia announced the expansion on the same day it said it will require neocloud providers outside the US to report information for US government audits. Neoclouds rent out computing power to AI labs and often depend on Nvidia for chips and financing. Some of that support is in question following a scandal in which Nvidia Chief Executive Officer Jensen Huang admitted to an affair with a suspected Chinese spy. The new AI infrastructure will support large-scale training and inference, and expand Israel's relationship with Nvidia, which already has a major local footprint. Nvidia accounted for as much as half of the country's overall economic growth in the third quarter due to revenues that originated in the company's Israeli arm. The chip designer acquired Israel's Mellanox in 2020 and employs about 6,000 people in the country. Israel has been relatively slow to build data center clusters, and the new infrastructure will help it apply AI to fields it is traditionally strong in, including cybersecurity, life sciences and robotics. Israel's AI czar previously set a goal of building a privately funded data center cluster of 100,000 GPUs within five years. Erez Askal told Bloomberg News in July the government will guarantee capacity as a committed customer, while offering tax incentives and other benefits to investors. Most Read from Bloomberg Businessweek - Foreign Students Fueled Britain's Business Schools. Now They're Pulling Back - Donald Trump's Biggest Thanksgiving Pardon of All - Shoppers Are Bringing AI Into Stores — and Workers Aren't Impressed - German Drone Pioneer Grows Past Penchant for Chaos With IPO on Horizon - Investors Have Gotten Rich Off Tech Stocks, and Their Financial Advisers Are Worried ©2026 Bloomberg L.P."
+  }
+ ],
+ "headlines": [
+  {
+   "source": "Google News · Euronews.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia's Jensen Huang faces US Congress for questioning over spy scandal",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa25rSW1rSjEtZjM4a2l3NGNjYndtcmN2QmJDU2twVDdiLXpZYjJKSTFtajBucmZBWHk4RV81OWtHT25wYm5zand0MllYcHFBVWczcWozQnpKcEFkMnJaeFhZaVRJY2ZreHByanpVMmVhbU5IWHVfazQ5ZkJsUl9OWlFsS3JKVzVQYWJ1czN4WnR2RWtnb0JPb2NMeHVoUkpIUkgwTElIZzBFS2c?oc=5",
+   "date": "2026-12-01 13:44",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "NVIDIA CEO Jensen Huang, 스파이 스캔들 관련 미국 의회 소환",
+    "korean_summary": "NVIDIA CEO Jensen Huang이 스파이 스캔들 관련으로 미국 의회 질문에 직면하게 되었다."
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Google News · France 24",
+     "title": "Nvidia CEO Jensen Huang to face US Congress grilling over spy scandal",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcVg5dDNnOTF5dy1XTkk1REppYml2RTJmYmFGRDdBUTgzd2c1eUhDamlUajJPQjJKTFkySXVTUGNXaU1ubjBVTlN5ZU9hWDlES2tDWlZVQURGanpwQmw5RXBoYngzaFRhMTN5d0dET2RFcWJ4TmQyR1NlS1hmWEYtMElIelZTRUhkbGZweDgyeENIU0g3cUhmaU1UUFVZd3dvSEw5WE5BZjdLMFFPRTlXZUl5LUk4UQ?oc=5"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa25rSW1rSjEtZjM4a2l3NGNjYndtcmN2QmJDU2twVDdiLXpZYjJKSTFtajBucmZBWHk4RV81OWtHT25wYm5zand0MllYcHFBVWczcWozQnpKcEFkMnJaeFhZaVRJY2ZreHByanpVMmVhbU5IWHVfazQ5ZkJsUl9OWlFsS3JKVzVQYWJ1czN4WnR2RWtnb0JPb2NMeHVoUkpIUkgwTElIZzBFS2c",
+   "body": ""
+  },
+  {
+   "source": "Hugging Face",
+   "category": "release",
+   "kind": "hf",
+   "title": "nvidia/Alpamayo2-Super (업데이트)",
+   "link": "https://huggingface.co/nvidia/Alpamayo2-Super",
+   "date": "2026-12-01 04:02",
+   "score": 8,
+   "is_focus": true,
+   "is_release": true,
+   "release": {
+    "type": "HF·업데이트",
+    "name": "nvidia/Alpamayo2-Super",
+    "version": "robotics"
+   },
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "model-release",
+     "automotive"
+    ],
+    "korean_title": "NVIDIA, 자율주행 개발용 Alpamayo2-Super 모델 업데이트",
+    "korean_summary": "NVIDIA가 자율주행 차량(AV) 개발 작업용 34B 파라미터 기초 모델 Alpamayo2-Super를 Hugging Face에 업데이트했다."
+   },
+   "summary_data": {
+    "korean_title": "NVIDIA, 340억 파라미터 자율주행 파운데이션 모델 'Alpamayo 2 Super' 업데이트",
+    "korean_summary": "NVIDIA가 32B VLM과 2B 디퓨전 전문가를 결합한 340억 파라미터 자율주행 파운데이션 모델 Alpamayo 2 Super를 Hugging Face에 업데이트해 AV 개발자들의 궤적 예측·시각질의응답·2D 그라운딩·오토레이블링 작업을 가속화하고자 한다.",
+    "action": {
+     "actor": "NVIDIA",
+     "action": "Alpamayo 2 Super 모델 가중치 및 README 업데이트 공개",
+     "stage": "Available",
+     "timeline": "미확인",
+     "scope": "Hugging Face 전역 배포(Global), AV 개발자·연구자 대상"
+    },
+    "key_facts": [
+     "**34B 파라미터** 모델로 32B VLM 백본 + 2B 디퓨전 전문가(expert) 구조로 구성",
+     "Hugging Face 다운로드 20,358회, 좋아요 168개 기록",
+     "nvidia/Cosmos3-Super를 base_model로 파인튜닝(finetune)됨",
+     "nvidia/PhysicalAI-Autonomous-Vehicles, PhysicalAI-Autonomous-Vehicles-NuRec 데이터셋 활용",
+     "모델 가중치는 OpenMDW-1.1 라이선스, 소스코드는 Apache 2.0 라이선스로 공개"
+    ],
+    "why_matters": "자율주행 파운데이션 모델을 오픈 플랫폼 형태로 공개함으로써 NVIDIA는 **AV 소프트웨어 개발의 표준 레이어**를 선점하려 하며, 궤적 예측·VQA·오토레이블링 등 다중 태스크를 단일 모델로 통합해 OEM·Tier1의 개발 비용과 시간을 절감할 수 있다는 점이 경쟁 구도에서 중요하다. 경량형 Alpamayo 2 Edge와의 조합은 클라우드 학습과 차량 내 추론을 아우르는 풀스택 전략을 보여준다.",
+    "subject_angle": "Alpamayo Open Platform을 통해 NVIDIA는 **AV 파운데이션 모델·데이터셋·베이스모델(Cosmos3-Super)을 아우르는 생태계**를 구축함으로써 하드웨어(GPU) 중심 비즈니스를 넘어 AV 소프트웨어 스택 전반으로 플랫폼 영향력을 확장하고 있다.",
+    "focus_angle": "OEM·Tier1은 파인튜닝 가능한 완성형 AV 파운데이션 모델을 활용해 **자체 자율주행 스택 개발 주기를 단축**할 수 있으며, Edge 버전과의 결합은 클라우드 학습 모델을 실제 차량 내 추론으로 전환하는 경로를 제시해 양산형 자율주행 상용화 전략에 직접적 영향을 준다.",
+    "companies": [
+     {
+      "name": "NVIDIA",
+      "context": "모델 개발사, Alpamayo Open Platform 운영"
+     }
+    ],
+    "products": [
+     {
+      "name": "Alpamayo 2 Super",
+      "role": "34B 파라미터 AV 파운데이션 모델(VLM+디퓨전)"
+     },
+     {
+      "name": "Alpamayo 2 Edge",
+      "role": "차량 내 배포용 2B 경량 VLA 모델"
+     },
+     {
+      "name": "Cosmos3-Super",
+      "role": "Alpamayo 2 Super의 베이스 모델"
+     },
+     {
+      "name": "PhysicalAI-Autonomous-Vehicles / NuRec",
+      "role": "학습·평가에 사용된 NVIDIA 데이터셋"
+     }
+    ],
+    "watch_next": [
+     "OEM·Tier1의 Alpamayo 2 Super 실제 도입·파인튜닝 사례 발표 여부",
+     "Alpamayo 2 Edge의 차량 내 실배포 성능·레퍼런스 디자인 공개 여부",
+     "Cosmos3-Super 기반 추가 파생 모델 및 플랫폼 확장 계획"
+    ]
+   },
+   "related": [],
+   "uid": "hf:nvidia/Alpamayo2-Super:2026-12-01",
+   "body": "Hugging Face 모델 업데이트. pipeline: robotics · library: 미기재 · tags: safetensors, alpamayo2_super, alpamayo, robotics, en, dataset:nvidia/PhysicalAI-Autonomous-Vehicles, dataset:nvidia/PhysicalAI-Autonomous-Vehicles-NuRec, base_model:nvidia/Cosmos3-Super, base_model:finetune:nvidia/Cosmos3-Super · downloads 20358 · likes 168. README:  # Alpamayo 2 Super [**Code**](https://github.com/NVlabs/alpamayo2) | [**Alpamayo Overview**](https://www.nvidia.com/en-us/solutions/autonomous-vehicles/alpamayo/) ## Model Overview: ### Description: Alpamayo 2 Super is a 34B-parameter foundation model designed to tackle multiple autonomous vehicle (AV) development tasks. It combines a 32B VLM backbone with a 2B diffusion expert. Also explore [Alpamayo 2 Edge](https://huggingface.co/nvidia/Alpamayo2-Edge), a compact 2B-parameter reasoning vision-language-action model designed for efficient in-vehicle deployment. It supports direct fine-tuning without additional distillation and delivers strong performance in both open-loop and closed-loop evaluations. Alpamayo 2 Super was developed by NVIDIA as a part of the broader [Alpamayo Open Platform](https://www.nvidia.com/en-us/solutions/autonomous-vehicles/alpamayo/). ### License/Terms of Use: **Model weights:** The model weights are released under the [OpenMDW-1.1](https://openmdw.ai/license/1-1/) license. **Source code:** Apache License 2.0, as provided in the Alpamayo 2 Super source repository. ### Deployment Geography: Global ### Use Case: Developers and researchers working on autonomous vehicle systems who need a foundation model for perception, planning, and decision-making tasks. Alpamayo 2 Super supports multiple AV development tasks such as trajectory prediction, visual question answering, 2D grounding, and auto-labeling. It enables enterprises to accelerate AV software deve"
+  },
+  {
+   "source": "Google News · BigGo Finance",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Serve Robotics Stock Climbs as Nvidia DRIVE Deal Sets Stage for 2027 Rollout",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uRFE5dlJQVFY0a0NhMl93andPWFRiOFVvOTlDVTdNY1A4aWo4Vm1ZU25ucmt4b3VSYUVXTWpZTmh0SUtZcjgtQWxBNExqTmt1NS11VENMaE51UUludXE4SEtUS0JadTJlaGRZVi14UU9vQ24yQ3c?oc=5",
+   "date": "2026-12-01 05:25",
+   "score": 8,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "partnership",
+     "automotive"
+    ],
+    "korean_title": "Serve Robotics, NVIDIA DRIVE 협력으로 2027년 출시 예정",
+    "korean_summary": "Serve Robotics가 NVIDIA DRIVE를 활용해 2027년 자율주행 서비스 출시 계획"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uRFE5dlJQVFY0a0NhMl93andPWFRiOFVvOTlDVTdNY1A4aWo4Vm1ZU25ucmt4b3VSYUVXTWpZTmh0SUtZcjgtQWxBNExqTmt1NS11VENMaE51UUludXE4SEtUS0JadTJlaGRZVi14UU9vQ24yQ3c",
+   "body": ""
+  },
+  {
+   "source": "Google News · FourWeekMBA",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Serve Puts Its Robot Link on Nvidia DRIVE; Fleet Up 2.9x",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOblNKVXd6dnpNbHNvTEw4eEVPb25ISjRtMHNBWnZ2UndCVk9kcmdtQWd3ZjNMOWl0SW8ySXFfLS1FV01YR2xUMnRuSDF1Y1NKellDSHVxSWxrOXRUNHI2UUZDUXNndHBaSm5uUTBEODNwbVdmcTcwcHJucC10OTJTN0JCLWtwemY2NVNr?oc=5",
+   "date": "2026-12-01 01:42",
+   "score": 8,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "automotive",
+     "partnership"
+    ],
+    "korean_title": "Serve, Nvidia DRIVE로 로봇 함대 2.9배 확대",
+    "korean_summary": "자율주행 로보택시 Serve가 Nvidia DRIVE 플랫폼을 탑재해 로봇 함대를 2.9배 증가시켰다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOblNKVXd6dnpNbHNvTEw4eEVPb25ISjRtMHNBWnZ2UndCVk9kcmdtQWd3ZjNMOWl0SW8ySXFfLS1FV01YR2xUMnRuSDF1Y1NKellDSHVxSWxrOXRUNHI2UUZDUXNndHBaSm5uUTBEODNwbVdmcTcwcHJucC10OTJTN0JCLWtwemY2NVNr",
+   "body": ""
+  },
+  {
+   "source": "NVIDIA Newsroom",
+   "category": "official",
+   "kind": "feed",
+   "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+   "date": "2026-12-01 02:00",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Partnership",
+    "is_focus": false,
+    "signal_tags": [
+     "partnership"
+    ],
+    "korean_title": "NVIDIA, 이스라엘에 20만 개 GPU 배포 계획 발표",
+    "korean_summary": "NVIDIA가 Crusoe, Highrise AI, Nebius, SDS AI와 협력해 2030년까지 이스라엘에 20만 개 이상의 NVIDIA GPU를 배포할 계획을 발표했다."
+   },
+   "summary_data": {
+    "korean_title": "NVIDIA, 파트너들과 함께 이스라엘 AI 인프라 대규모 구축",
+    "korean_summary": "NVIDIA가 Crusoe, Highrise AI, Nebius, SDS AI와 협력해 2030년까지 단계적으로 **20만 개 이상의 GPU**를 투입하는 이스라엘 AI 팩토리 구축을 발표해 현지 스타트업·기업·연구기관의 AI 컴퓨팅 수요를 지원한다.",
+    "action": {
+     "actor": "NVIDIA",
+     "action": "Crusoe, Highrise AI, Nebius, SDS AI 등 파트너와 함께 이스라엘에 AI 팩토리(데이터센터) 인프라를 구축",
+     "stage": "Announced",
+     "timeline": "구축 이미 진행 중, 2030년까지 단계적 가동",
+     "scope": "이스라엘 전역, 현지 스타트업·기업·연구자 대상"
+    },
+    "key_facts": [
+     "4개 파트너(Crusoe, Highrise AI, Nebius, SDS AI)가 **20만 개 이상의 NVIDIA GPU**를 배치, 2030년까지 단계적 가동",
+     "NVIDIA Blackwell·Rubin GPU, Grace·Vera CPU, Spectrum-X Ethernet, Quantum-X800 InfiniBand, BlueField-4 DPU, ConnectX-9 SuperNIC 활용",
+     "**NVIDIA DSX 풀스택 AI 플랫폼**이 전력·냉각까지 포함한 극한 코디자인으로 적용",
+     "Nebius는 이스라엘에 200MW 이상 계약 용량을 확보, Blackwell·Rubin GPU 수만 개 배치",
+     "Crusoe는 Rubin GPU 수만 개를 이스라엘 현지 데이터센터 파트너와 배치, Highrise AI는 현지 업체 Kardan과 협력"
+    ],
+    "why_matters": "이는 미국 외 지역에서 진행되는 NVIDIA의 '국가 단위 AI 팩토리' 전략의 연장선으로, **주권 AI(sovereign AI) 수요**가 중동·유럽 지역에서 빠르게 확산되고 있음을 보여준다. 다수의 NVIDIA Cloud Partner(NCP)가 동시에 참여함으로써 GPU·네트워킹·소프트웨어 풀스택 판매가 지역 단위로 번들링되는 구조가 재확인된다.",
+    "subject_angle": "NVIDIA는 GPU 단품 판매를 넘어 **Grace/Vera CPU, Spectrum-X, Quantum-X800, DSX 플랫폼까지 포함한 풀스택 인프라 공급자** 역할을 공고히 하며, 국가별 AI 주권 수요를 자사 생태계(NCP 파트너망)로 흡수하는 전략을 지속하고 있다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "Crusoe",
+      "context": "이스라엘에서 Rubin GPU 수만 개를 배치하는 NVIDIA Cloud Partner"
+     },
+     {
+      "name": "Highrise AI",
+      "context": "현지 업체 Kardan과 협력해 Blackwell·Vera Rubin 용량 구축 예정"
+     },
+     {
+      "name": "Nebius",
+      "context": "이스라엘에 200MW 이상 계약 용량을 확보한 NVIDIA Cloud Partner"
+     },
+     {
+      "name": "SDS AI",
+      "context": "이스라엘 AI 팩토리 구축에 참여하는 현지 파트너"
+     },
+     {
+      "name": "Kardan",
+      "context": "Highrise AI의 현지 인프라 파트너"
+     }
+    ],
+    "products": [
+     {
+      "name": "NVIDIA Blackwell / Rubin GPU",
+      "role": "AI 팩토리의 핵심 가속 컴퓨팅 자원"
+     },
+     {
+      "name": "NVIDIA Grace / Vera CPU",
+      "role": "AI 팩토리용 CPU 플랫폼"
+     },
+     {
+      "name": "NVIDIA Quantum-X800 InfiniBand / Spectrum-X Ethernet",
+      "role": "AI 팩토리 네트워킹 인프라"
+     },
+     {
+      "name": "NVIDIA DSX",
+      "role": "컴퓨팅·네트워킹·전력·냉각을 통합한 풀스택 AI 플랫폼"
+     },
+     {
+      "name": "NVIDIA BlueField-4 DPU / ConnectX-9 SuperNIC",
+      "role": "데이터센터 가속 및 네트워크 처리"
+     }
+    ],
+    "watch_next": [
+     "각 파트너별 구체적 가동 일정 및 용량 세부 공개 여부",
+     "이스라엘 외 중동·유럽 지역으로의 유사 AI 팩토리 확장 발표",
+     "SDS AI 등 상세 정보가 부족한 파트너의 추가 세부사항 공개"
+    ]
+   },
+   "related": [
+    {
+     "source": "Google News · NVIDIA Newsroom",
+     "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlfNk5aYkYzV0JEMkF5WGRSdmpFWUhxVVRROGJhRmRoUmp2Nmtiano5TW9DeW95NVBVS21vSVJtZUN5aHB4ZENuREN1NGh3aUlKZGMzLVNFa1NHMzF2SHpCU3Fic195LVh3d0NvYU1jeG1wQmtEMzRPcVUyaGw0SGlEWExXTU1BRm5BQTRnUjJCTUZManNRMGJmcw?oc=5"
+    },
+    {
+     "source": "Hacker News",
+     "title": "Nvidia and Partners Power Israel's AI Infrastructure Buildout",
+     "link": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+    }
+   ],
+   "uid": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+   "body": "News Summary: - Crusoe, Highrise AI, Nebius and SDS AI are deploying AI factories in Israel with more than 200,000 NVIDIA GPUs, coming online in phases through 2030. - Powered by NVIDIA Blackwell and Rubin GPUs, NVIDIA Grace and Vera CPUs, NVIDIA Spectrum-X Ethernet and NVIDIA Quantum-X800 InfiniBand networking, and NVIDIA software, the AI factories will support large-scale training and inference. - The new infrastructure will expand local AI compute capacity for Israel-based startups, enterprises and researchers, accelerating advancements across cybersecurity, healthcare and life sciences, robotics and enterprise applications. NVIDIA AI Ecosystem Reception—NVIDIA today announced a massive AI infrastructure buildout in Israel, working with local and global partners Crusoe, Highrise AI, Nebius and SDS AI. Together, they will deploy more than 200,000 NVIDIA GPUs, along with NVIDIA Grace and Vera CPUs, NVIDIA Quantum-X800 InfiniBand and NVIDIA Spectrum-X™ Ethernet networking and software, across AI factories coming online in phases through 2030. AI factories are foundational infrastructure for the AI era, providing the computing capacity countries and industries need to develop and run AI at scale. The buildout, already underway, will significantly expand Israel’s AI compute capacity, giving researchers, developers, AI labs, startups and enterprises the local infrastructure to develop and run advanced AI at scale. “AI factories turn energy and data into intelligence that can power the next wave of economic growth for every country,” said Paolo Guglielmini, vice president of EMEA at NVIDIA. “With our partners building AI infrastructure in Israel, researchers can discover new medicines and design new materials, startups can build new AI technologies and deploy them worldwide, and enterprises across industries can reinvent their businesses for the AI era.” “Israel, the startup nation, has long been recognized for its exceptional talent, entrepreneurial spirit and world-class research,” said Ofir Zamir, senior director of AI solutions architecture at NVIDIA. “Powered by NVIDIA, these new AI factories will give Israel’s builders the compute necessary to create and deploy intelligence at home — accelerating scientific discovery, driving economic growth, creating high-value jobs and strengthening Israel’s position as one of the world’s leading builders of AI.” AI Factories Power Israel’s Next Wave of Innovation Bringing large-scale AI capacity to Israel will enable researchers, startups and enterprises to run critical workloads locally and advance AI across cybersecurity, healthcare and life sciences, robotics, enterprise applications and other fields. Built and operated by NVIDIA Cloud Partners and local AI infrastructure providers, Israel’s new AI factories will be powered by the NVIDIA DSX™ full-stack AI platform and feature the NVIDIA Grace Blackwell and NVIDIA Vera Rubin platforms, NVIDIA Spectrum™-6 Ethernet and NVIDIA Quantum-X800 InfiniBand switche"
+  },
+  {
+   "source": "NVIDIA Newsroom",
+   "category": "official",
+   "kind": "feed",
+   "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+   "date": "2026-11-30 23:00",
+   "score": 8,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control"
+    ],
+    "korean_title": "NVIDIA, 국가안보 관련 수출통제 준수 프로그램 강화",
+    "korean_summary": "NVIDIA가 미국 국가안보 보호와 기술 경쟁력 강화를 위해 수출통제 준수 프로그램을 확대하고 강화한다고 발표했다."
+   },
+   "summary_data": {
+    "korean_title": "NVIDIA, 국가안보 및 수출통제 컴플라이언스 프로그램 확대 발표",
+    "korean_summary": "NVIDIA가 자사 기술의 글로벌 판매·배치·접근 방식에 대한 감독을 강화하기 위해 Fleet Intelligence 의무화, 원격 클라우드 접근 통제 이행, Chief Compliance Officer·Chief Security Officer·GINS 부사장 신설 등 국가안보·수출통제 컴플라이언스 프로그램을 확대한다고 발표했다.",
+    "action": {
+     "actor": "NVIDIA",
+     "action": "국가안보 및 수출통제 컴플라이언스 프로그램 확대 — Fleet Intelligence 의무화, 원격 클라우드 접근 규정 이행, 신규 컴플라이언스·보안 리더십 직책 신설",
+     "stage": "Announced",
+     "timeline": "미확인 (발표 시점: 2025년 Fleet Intelligence 도입 언급, 구체적 시행 일정은 미확인)",
+     "scope": "non-US Neocloud 제공업체 대상 Fleet Intelligence 의무화, 전 세계 원격 클라우드 접근 규정 적용"
+    },
+    "key_facts": [
+     "**Fleet Intelligence는 2025년 도입되었으며 현재 10만 개 이상의 데이터센터 GPU를 추적**하고 있고 그 수가 증가 중",
+     "NVIDIA는 non-US Neocloud 제공업체에 대해 Fleet Intelligence 사용을 의무화할 예정",
+     "미국 상무부(Department of Commerce)의 신규 원격 접근 규정(remote access rules)을 전 세계적으로 이행",
+     "**신규 직책으로 Chief Compliance Officer, Chief Security Officer, VP of Global Intelligence/National Security(GINS)를 신설**하며 모두 CEO 또는 CEO/이사회에 직접 보고",
+     "Chief Compliance Officer는 외부 후보자 평가 중이며 이사회의 National Security and Export Control Oversight Committee 설립을 기반으로 함"
+    ],
+    "why_matters": "NVIDIA가 중국 등 우려국으로의 칩 밀수·전환(smuggling/diversion) 리스크에 선제 대응함으로써 **미국 정부 및 의회와의 수출통제 정책 협력 관계를 강화**하려는 의도를 보여준다. 이는 향후 수출 규제 완화 협상에서 신뢰를 확보하는 동시에, 비규제 시장에서의 GPU 유통 투명성을 높여 지정학적 리스크를 관리하려는 전략으로 해석된다.",
+    "subject_angle": "NVIDIA는 미국 기술 리더십 유지와 수출통제 준수를 핵심 우선순위로 명시하며, **자발적 컴플라이언스 강화를 통해 정부 규제보다 선제적으로 신뢰를 구축**해 제재 리스크로 인한 시장 접근 제한을 최소화하려는 전략을 취하고 있다.",
+    "focus_angle": "",
+    "companies": [
+     {
+      "name": "NVIDIA",
+      "context": "컴플라이언스·보안 프로그램 확대 발표 주체"
+     },
+     {
+      "name": "U.S. Department of Commerce (BIS)",
+      "context": "수출통제 및 원격 접근 규정 관할 기관, Fleet Intelligence 감사 활용"
+     },
+     {
+      "name": "Congress / Administration",
+      "context": "수출통제 한도 설정 및 입법 협력 대상"
+     }
+    ],
+    "products": [
+     {
+      "name": "Fleet Intelligence",
+      "role": "데이터센터 GPU의 신원·위치 검증 도구, non-US Neocloud 제공업체에 의무화 예정"
+     }
+    ],
+    "watch_next": [
+     "Chief Compliance Officer 외부 후보자 선임 결과 및 발표 시점",
+     "Fleet Intelligence 의무화 시행 세부 일정 및 적용 대상 Neocloud 제공업체 범위",
+     "미국 상무부 원격 클라우드 접근 규정의 구체적 조항 및 NVIDIA의 이행 방식"
+    ]
+   },
+   "related": [
+    {
+     "source": "Hacker News",
+     "title": "Nvidia expands its national security and export control compliance programs",
+     "link": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+    }
+   ],
+   "uid": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+   "body": "<p>NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide. These new programs will enhance NVIDIA&rsquo;s end-to-end compliance programs, training and operations, enabling deep integration with the customer, partner and sales, operations and finance teams&rsquo; functions globally.</p> <p>&ldquo;Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,&rdquo; said Jensen Huang, President and CEO of NVIDIA. &ldquo;We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America&rsquo;s ability to compete and lead.&rdquo;</p> <p><strong>Supporting America First-and-Best Supply </strong><br /> NVIDIA has always supported first and best access to leading U.S. chips for customers in the U.S. and allied countries. We have confidence in Congress, working with the Administration, to establish appropriate limits &ndash; including which chips can be exported to countries of concern and in what quantities &ndash; and to adapt those limits as technology advances to protect national security and sustain America&rsquo;s ability to compete and lead.</p> <p><strong>Deploying Fleet Intelligence: Technology to Combat Smuggling and Diversion </strong><br /> To help combat the complex issue of possible smuggling and diversion, NVIDIA will require Fleet Intelligence, a secure tool that enables customers to verify the identity and location of their products for BIS audits, for non-US Neocloud providers. Introduced in 2025, Fleet Intelligence today covers over 100,000 datacenter GPUs in the field and the number is growing. We look forward to working with Congress and the Administration to combat smuggling and diversion.</p> <p>NVIDIA will continue conducting post-shipment verifications at customer sites to ensure that products remain where they are permitted to be.</p> <p><strong>Implementing Remote Cloud Access Protections </strong><br /> NVIDIA is implementing the U.S. Department of Commerce&rsquo;s new remote access rules worldwide. NVIDIA will work across the industry to comply with the evolving rules regarding cloud services, while competing to build American infrastructure in every approved region. NVIDIA supports efforts by Congress to pass legislation to provide statutory authorization for the new remote access rules.</p> <p><strong>Elevating Compliance, Security and National Security Leadership </strong><br /> Building on the Board&rsquo;s creation of the National Security and Export Control Oversight Committee, NVIDIA is announcing new compliance and security senior leadership roles:</p> <ul type=\"disc\"> <li>Chief Compliance Officer: NVIDIA has created a new role, chief compliance officer, who will report to the CEO and Board of Directors and oversee company-wide complianc"
+  },
+  {
+   "source": "CNBC Tech",
+   "category": "media",
+   "kind": "feed",
+   "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+   "date": "2026-12-01 11:39",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation",
+     "export-control"
+    ],
+    "korean_title": "NVIDIA, 새로운 최고컴플라이언스책임자 임명...Jensen Huang에게 직속",
+    "korean_summary": "NVIDIA가 수출통제 감시를 위해 새 최고컴플라이언스책임자를 임명하며 의회 청문회 대비 강화"
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Google News · CNBC",
+     "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVE9UWXFJNzdXaml0UkZnUV9wX3VaZ0stVWU0ZGgzNmVxRU1MWHp2dDNlUFprZ29YOFpjc3RoLV9iWmhKQ3oxcE9sOXZsODZhV0FHSkhwRkI5WkpuWks0OTFNMTRXSVFVcnNKR3ZqU0ljZnU0VVVteFBPVndNNEdreW9hRdIBiAFBVV95cUxNU1VuZ2RXV0hpcEw5VHhEa3VGY1oyVnV4cHNFSW5Kb1dUY0NBQl9CbTdlUzRaY2hWN2dtTnhMVldPbm5PdjYzUUJRaXpZNmZ5WllPWWxGQTdtTHJncFd4cUpFeXJUZ3hsYkd3bjlwWmVZeElPWGUydzNrazVmeE9jMmVad2tsTlZE?oc=5"
+    }
+   ],
+   "uid": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+   "body": "Nvidia's new chief compliance officer, who will oversee export controls, is set to report to recently reinstated CEO Jensen Huang as he prepares to face questions from Congress about the company's China business. The officer will also report to the board in a structure that differs from Nvidia's earlier plan for the role. The company is evaluating external candidates for the newly created position, which will oversee company-wide compliance, \"including export controls and trade compliance,\" Nvidia said. \"Jensen Huang was always going to have a lot more eyes on him now that he's back in the hot seat at Nvidia. Now, one of the key people doing the watching will report to him,\" said Josh Gilbert, eToro's lead analyst for APAC and the Middle East. Still, Gilbert said the reporting structure was not unusual, but that \"some shareholders might be asking questions\" given the recent events. \"Nvidia said that the role would answer to a board committee, and changing that while the board's own investigation into Huang is still running puts a question mark over governance again,\" he said. The chip giant also said Monday that its chief security officer and its new vice president for global intelligence will report to Huang. The vice president will lead a new national security-focused team with \"deep experience from prior government positions\" that will \"conduct national security risk evaluation of products, services and customers.\" The hires are part of Nvidia's effort to strengthen oversight of export controls and national security as Huang and the company face questions over whether its chips reached China despite U.S. restrictions. However, the reporting structure also puts Huang in charge of executives leading that work, even as Nvidia's compliance and national security practices face scrutiny. Before Huang was fired, reports said he had more than 60 direct reports. It is a sign of how heavily Nvidia depends on its founder, Angela Mancini, head of advisory for global risk insights at Dow Jones, said on CNBC's \"Squawk Box Asia\" last week. Nvidia did not immediately respond to a request for comment on the structure of the new roles. Reassuring investors about Nvidia's governance matters because Huang is so central to the company and investors want him to remain in the top job for years, according to Gilbert, and they are keen to ensure that \"a debacle like this doesn't happen again.\" Congressional hearings to come Rep. Gabe Amo, D-R.I., vice ranking member of the House Foreign Affairs Committee, said Huang's reinstatement could broaden congressional scrutiny. Huang is scheduled to sit for a transcribed interview Tuesday with the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party. The House Intelligence Committee will not participate. Rep. Jim Himes, D-Conn., the panel's ranking member, said Monday that its chairman, Rep. Rick Crawford, R-Ark., made the decision to exclude the committee, drawing criticism from Democr"
+  },
+  {
+   "source": "Ars Technica · nvidia",
+   "category": "media",
+   "kind": "feed",
+   "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+   "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+   "date": "2026-12-01 03:28",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "NVIDIA, Jensen Huang 의회 청문회 전 Trump 통화 기록 공개 압박",
+    "korean_summary": "Jensen Huang이 의회 청문회 출석을 앞두고 Blackwell 칩 중국 불법 유출 사건과 불륜 관계에 대해 Trump 행정부와의 대화 내용 공개를 압박받고 있다."
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Google News · Ars Technica",
+     "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUE1zTHU1VHowQnZ4bWg4YU1qeEVzUnFoNEVPRE5GZnVvQ182bXJGVzFKeDFpQ0F2U3VtWjlYYnZjc2JFTzRGRHBlNG9mMTdIc1FZZmsyRkg5M01QYmNoTGx1aER1YUVQTmVSRzR1U1RLTW9rMVZZcmw1cHY2Sk1ucUxVSHRtOXlzcjlBTUpMLTZkWVhfLW03NWFXVVFXLWVwM2NISFpRdFV4bVM0dzJOSEZ1d25seWxLRnVsUUZn?oc=5"
+    }
+   ],
+   "uid": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties",
+   "body": "As Nvidia CEO Jensen Huang prepares to face Congress for the first time, his company remains in damage-control mode. Nvidia must defend its decision to reinstate Huang while confronting evidence that some of its most advanced chips were illegally diverted to China on his watch. This weekend, Bloomberg reported that evidence includes powerful Blackwell chips found in a Chinese data center linked to Alice Huang, the former Megaspeed founder, accused Chinese spy , and one of the women with whom Huang admitted to having an affair. Donald Trump and his administration pushed Nvidia to reinstate Huang. It seems the Trump administration offered reassurances that it would not investigate Nvidia for criminal misconduct, as Trump has repeatedly claimed there is no evidence that Huang’s leadership of Nvidia posed a national security threat. Read full article Comments"
+  },
+  {
+   "source": "Google News · Politico",
+   "category": "media",
+   "kind": "gnews",
+   "title": "‘No longer the juggernaut’: Huang’s scandal forces Nvidia to pivot on chip restrictions",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHpVUHpfTHZlLUVzUk5wdTh4Y0MzSjhFLWZDUi1nRzBqUlpuTGRBRllRU25HZm9RMGE2UXVzeE1SaTM5U0tzZmxFUWpVNi1xVjJWV3AzNFIzRFBVLVNGYV80VWlkdGZqdm9YLWJOamVrN09SOVdYRjFNOFVDa2tLVk91Rm8tMVgyT29HZ21sQXFoSFp6a2YxMQ?oc=5",
+   "date": "2026-12-01 18:45",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "Huang 스캔들로 NVIDIA 칩 제한 정책 변화",
+    "korean_summary": "Jensen Huang의 스캔들이 NVIDIA의 칩 제한 정책 변화를 촉발했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHpVUHpfTHZlLUVzUk5wdTh4Y0MzSjhFLWZDUi1nRzBqUlpuTGRBRllRU25HZm9RMGE2UXVzeE1SaTM5U0tzZmxFUWpVNi1xVjJWV3AzNFIzRFBVLVNGYV80VWlkdGZqdm9YLWJOamVrN09SOVdYRjFNOFVDa2tLVk91Rm8tMVgyT29HZ21sQXFoSFp6a2YxMQ",
+   "body": ""
+  },
+  {
+   "source": "Google News · The Washington Post",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia is hiring a top executive to be its in-house export cop",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkNRWWJQRWJFTERoSWJma0QzNTBBbDBRZE1tREJZeHlFeDBpYWtHMUZHM1BYSDJLelM3cGp1aGNxZWJUblRRLVBuWXg0dU5VM0xmUUZ0VWk0NTNuREZQSlotR3lRbXY5Rk5DeHVxYjk3NGpPQXFFZmdZVnNITTFVVU5lcmNNSUFhMUt4Q01QTXBCV09nQm9QX0xGOXkwRENydUI0R3l4NXRYSWk2VGpDRQ?oc=5",
+   "date": "2026-12-01 16:07",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "NVIDIA, 수출 규제 담당 고위임원 채용",
+    "korean_summary": "NVIDIA가 수출통제 담당 최고위 경영진을 채용하고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkNRWWJQRWJFTERoSWJma0QzNTBBbDBRZE1tREJZeHlFeDBpYWtHMUZHM1BYSDJLelM3cGp1aGNxZWJUblRRLVBuWXg0dU5VM0xmUUZ0VWk0NTNuREZQSlotR3lRbXY5Rk5DeHVxYjk3NGpPQXFFZmdZVnNITTFVVU5lcmNNSUFhMUt4Q01QTXBCV09nQm9QX0xGOXkwRENydUI0R3l4NXRYSWk2VGpDRQ",
+   "body": ""
+  },
+  {
+   "source": "Google News · Fortune",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia's $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of questioning in Congress",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekIzWXNjbjBKdjF4LXBpei1TVTVodXl4eFpvdHdaOTdCOUZKbFZYT1BDbHhYLUxqQzcxNDZ0MzRSeFdKQTg4N1c5YVJYdmlLeXJFbVpoWjlXZGFHZ0toNUgxUXVlbGViNGQ2MzNJR1A2U0Z6VkdGSmxEUUxnTEthOVpTeFJXSlpOdkE?oc=5",
+   "date": "2026-12-01 16:59",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "의회 질의 착수, Jensen Huang 중국 칩 관련 2일 증언",
+    "korean_summary": "Jensen Huang이 중국으로의 칩 판매 의혹과 기부금 관련으로 의회에서 2일간 질의를 받는다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekIzWXNjbjBKdjF4LXBpei1TVTVodXl4eFpvdHdaOTdCOUZKbFZYT1BDbHhYLUxqQzcxNDZ0MzRSeFdKQTg4N1c5YVJYdmlLeXJFbVpoWjlXZGFHZ0toNUgxUXVlbGViNGQ2MzNJR1A2U0Z6VkdGSmxEUUxnTEthOVpTeFJXSlpOdkE",
+   "body": ""
+  },
+  {
+   "source": "Google News · CBS News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia's Jensen Huang to appear Tuesday for closed-door testimony with House committees",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1NnRjZUUWRKNUZwZkNLWE81cGNXanBpNHcya2hndGVfMWxMdXhranpsNFVkbmxUTEF3YVpKWktrcjdvRG9rejJRaTAxdWE3XzJYVVByc2d0V0dQbFNhMTUwOTFSU2s2NEw5M0VOZER6S0hFQ2xEOHdpdHVDb2lnZ1kxR2ZEZjNqandBRVlKU0xTUQ?oc=5",
+   "date": "2026-12-01 05:18",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "젠슨 황, 하원 비공개 증언 예정",
+    "korean_summary": "NVIDIA CEO 젠슨 황이 하원 위원회 비공개 증언을 위해 화요일에 나타날 예정이다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1NnRjZUUWRKNUZwZkNLWE81cGNXanBpNHcya2hndGVfMWxMdXhranpsNFVkbmxUTEF3YVpKWktrcjdvRG9rejJRaTAxdWE3XzJYVVByc2d0V0dQbFNhMTUwOTFSU2s2NEw5M0VOZER6S0hFQ2xEOHdpdHVDb2lnZ1kxR2ZEZjNqandBRVlKU0xTUQ",
+   "body": ""
+  },
+  {
+   "source": "Google News · Bloomberg.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia CEO Kicks Off Week of High-Stakes Congressional Hearings",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRktvVkh5UDdVRzhjR1dqX3FJMW4zWG5Zc2ZDb0dadHVFYVdXcFlrVGVwN0NseFVJTU5TZEJueEpDZGxtVGR5XzlPcUFPLURIbjBBWDh0YWdPOFBfRTV5enlKTU9Tc1I5VjZlWnRrMzBQSmVtNEVhaGtRdVFwRlhJcW9uNGtkMkU5dkRhUFJqR2lDcDEzMWJkS1BlazZHWHNGTjI3em1nVEQ2YklFQVg1VDUtVVVLcHJ2?oc=5",
+   "date": "2026-12-01 15:37",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "NVIDIA CEO, 고위험 의회 증언 주간 개시",
+    "korean_summary": "젠슨 황이 고위험 의회 증언 주간을 시작한다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRktvVkh5UDdVRzhjR1dqX3FJMW4zWG5Zc2ZDb0dadHVFYVdXcFlrVGVwN0NseFVJTU5TZEJueEpDZGxtVGR5XzlPcUFPLURIbjBBWDh0YWdPOFBfRTV5enlKTU9Tc1I5VjZlWnRrMzBQSmVtNEVhaGtRdVFwRlhJcW9uNGtkMkU5dkRhUFJqR2lDcDEzMWJkS1BlazZHWHNGTjI3em1nVEQ2YklFQVg1VDUtVVVLcHJ2",
+   "body": ""
+  },
+  {
+   "source": "Google News · The New York Times",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmFyT1hxUTBQeGVmclh0eklrOEg5TmdNX3JZU0ttS3M4c1NRTml5SGYwM1NHcU9YbkxPWXZWclRfTzJkQ3RGV3FqLTFYVHRTWlpwRjVudkE1cDYzd0RpRk5mcldBUU5jMTdRaGNVbnhRTGJhRXVlQ0xzRHBGTk5VdUZ1bjFPQms?oc=5",
+   "date": "2026-12-01 00:42",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "NVIDIA, 최고 컴플라이언스 담당자와 추적 소프트웨어로 칩 판매 통제 강화",
+    "korean_summary": "NVIDIA가 최고 컴플라이언스 담당자 임명과 추적 소프트웨어 도입으로 칩 판매 감시 체계를 강화했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmFyT1hxUTBQeGVmclh0eklrOEg5TmdNX3JZU0ttS3M4c1NRTml5SGYwM1NHcU9YbkxPWXZWclRfTzJkQ3RGV3FqLTFYVHRTWlpwRjVudkE1cDYzd0RpRk5mcldBUU5jMTdRaGNVbnhRTGJhRXVlQ0xzRHBGTk5VdUZ1bjFPQms",
+   "body": ""
+  },
+  {
+   "source": "Google News · Yahoo",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTENZTHFNMUZxSlc0cXN2SnV0d01HcTZWSlcySXpjQzZHWV9YLXZYM1NwMUQ1TGgyR2hZajFwRXkwT2NNOTBjV1pDb0xVcG0zSThqSzFOLXRJVzdac3d1aWp3ZU85M2Q0NWNNS2xUY2p3Z0tIY1ZpbjV3RmhXaFBfZWVwdDc1Uk1qM2IxaU1PMGY2NmJ2aXgxbnZVdzBxQQ?oc=5",
+   "date": "2026-12-01 16:27",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control",
+     "regulation"
+    ],
+    "korean_title": "의회, Jensen Huang에 중국 관련 국가안보 질문",
+    "korean_summary": "미국 의회가 NVIDIA CEO Jensen Huang에게 중국 스파이 의혹과 국가안보 이슈에 대해 질의하고 있다."
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Google News · BBC",
+     "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1RlhsQkRYWVJVMlNtV2hXT0hUQjJZWEgzeGpKbWRGSWdJZGllUXdOZkJGdm5qV0ZNRDk2VnlfWktzTGlJWHdqcFFmRjJrYWxaNnF3djlKbTZUNVJRdGc?oc=5"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTENZTHFNMUZxSlc0cXN2SnV0d01HcTZWSlcySXpjQzZHWV9YLXZYM1NwMUQ1TGgyR2hZajFwRXkwT2NNOTBjV1pDb0xVcG0zSThqSzFOLXRJVzdac3d1aWp3ZU85M2Q0NWNNS2xUY2p3Z0tIY1ZpbjV3RmhXaFBfZWVwdDc1Uk1qM2IxaU1PMGY2NmJ2aXgxbnZVdzBxQQ",
+   "body": ""
+  },
+  {
+   "source": "Google News · South China Morning Post",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Malaysia asks US for list of Nvidia chip importers to enforce export controls",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjA4aGZxczVIZ3RPX0NxVmxBUVdYYUJZbW9tMEZUcDBnZTRpaG9hNTgtYk5TTFdybmpvdElxejNnMnpkNDdCMW1PdGgtaXhmaXBEdVNzaE1FV0R5TlNMc2R4NU5rclpac0tic1RWS0VsX0JkU0ZQUnFXQ1dLR2Q2dUhUTXRjQVpqN1ZUc2ZlRTZhN045ckJQT09xUndsUmNwUDg5cjJoeXZvd1ZpaE43R3VtUUNsLXF3SFozMDYwQW9iUms4SHFuUtIByAFBVV95cUxOTzhZVFRKTG13ZTNWa2RzNHBaeW84cnBFVXpDal9QNGxheERHS2IzREJSMGpLRW5FQjNBSmxrNkd2SHZDQXgzWnM0d3dlczZfMzZBd2E0WjFTbXNPNk9PbVB3V05WREstOGoyQzlRNWhrNzBHeFpFZWYtZmFJU2o1Vi1YMklxTlNpRml3X0lBb1FvWHU0c2YtSUxKN2FDOE5DSTZibFdjTGtzc0NRRkt6YVQ5b1pzaHR5WG9FZUsydkVwRVgxMXFoYQ?oc=5",
+   "date": "2026-12-01 18:13",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control"
+    ],
+    "korean_title": "말레이시아, 수출통제 시행 위해 미국에 NVIDIA 칩 수입자 목록 요청",
+    "korean_summary": "말레이시아가 NVIDIA 칩 수출통제를 강화하기 위해 미국에 칩 수입자 목록을 요청했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjA4aGZxczVIZ3RPX0NxVmxBUVdYYUJZbW9tMEZUcDBnZTRpaG9hNTgtYk5TTFdybmpvdElxejNnMnpkNDdCMW1PdGgtaXhmaXBEdVNzaE1FV0R5TlNMc2R4NU5rclpac0tic1RWS0VsX0JkU0ZQUnFXQ1dLR2Q2dUhUTXRjQVpqN1ZUc2ZlRTZhN045ckJQT09xUndsUmNwUDg5cjJoeXZvd1ZpaE43R3VtUUNsLXF3SFozMDYwQW9iUms4SHFuUtIByAFBVV95cUxOTzhZVFRKTG13ZTNWa2RzNHBaeW84cnBFVXpDal9QNGxheERHS2IzREJSMGpLRW5FQjNBSmxrNkd2SHZDQXgzWnM0d3dlczZfMzZBd2E0WjFTbXNPNk9PbVB3V05WREstOGoyQzlRNWhrNzBHeFpFZWYtZmFJU2o1Vi1YMklxTlNpRml3X0lBb1FvWHU0c2YtSUxKN2FDOE5DSTZibFdjTGtzc0NRRkt6YVQ5b1pzaHR5WG9FZUsydkVwRVgxMXFoYQ",
+   "body": ""
+  },
+  {
+   "source": "Google News · Baltic News Network",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia boss to face US Congress; will clarify whether national security was compromised",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1FsRngwQUJ5bmROZWNhWVJrY041eW8yNHUwVEZ5M2w0eFJrRUZ3LUFDY2xLd1owTVMzdzRwcmE1WkVqWGVzN21MT2t1cmlkd3IxRkZjWWNPeUlnTHd0YVA3SmtKeWxsV0dmdHctWFR5bHIyMDVZcXlxZG1EN2RRWVgySUxwdDB2V3hzRjRDZW1wc0ROaHluNGJiYi02MGtnSmJ5OXplRGdDcnlPLXVVbzJvSG5ISW1UWmZzTGJB?oc=5",
+   "date": "2026-12-01 17:57",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "NVIDIA CEO, 국가 안보 침해 여부 설명 위해 의회 청문회 출석 예정",
+    "korean_summary": "NVIDIA CEO가 국가 안보 침해 여부를 설명하기 위해 미국 의회 청문회에 출석할 예정이다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1FsRngwQUJ5bmROZWNhWVJrY041eW8yNHUwVEZ5M2w0eFJrRUZ3LUFDY2xLd1owTVMzdzRwcmE1WkVqWGVzN21MT2t1cmlkd3IxRkZjWWNPeUlnTHd0YVA3SmtKeWxsV0dmdHctWFR5bHIyMDVZcXlxZG1EN2RRWVgySUxwdDB2V3hzRjRDZW1wc0ROaHluNGJiYi02MGtnSmJ5OXplRGdDcnlPLXVVbzJvSG5ISW1UWmZzTGJB",
+   "body": ""
+  },
+  {
+   "source": "Google News · Finimize",
+   "category": "media",
+   "kind": "gnews",
+   "title": "A $13.3 Billion Trail Puts Nvidia AI Exports In Focus",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGFMakY4VzdITkstSzZjUXU2eEJPLURVS2k3RkttZ1NzRFd2UWxGalcwclpDUTBma252VTlHX3lTSEt3M1F2ZEVCSWVYTmNRYUExUU5YLV92THpsajZmY1VhTTVuZzJtRXpYdzE1aEJLV2N0c1ZuRWh1ZzVxUGZwSWFuMVZBbXc?oc=5",
+   "date": "2026-12-01 18:36",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 7,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control"
+    ],
+    "korean_title": "$13.3B 규모 거래로 NVIDIA AI 칩 수출 주목",
+    "korean_summary": "$13.3B 규모의 거래가 NVIDIA AI 칩 수출 현황에 주목을 모으고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGFMakY4VzdITkstSzZjUXU2eEJPLURVS2k3RkttZ1NzRFd2UWxGalcwclpDUTBma252VTlHX3lTSEt3M1F2ZEVCSWVYTmNRYUExUU5YLV92THpsajZmY1VhTTVuZzJtRXpYdzE1aEJLV2N0c1ZuRWh1ZzVxUGZwSWFuMVZBbXc",
+   "body": ""
+  },
+  {
+   "source": "Hacker News",
+   "category": "community",
+   "kind": "feed",
+   "title": "Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push",
+   "link": "https://www.calcalistech.com/ctechnews/article/dxjgchqry",
+   "date": "2026-12-01 11:52",
+   "score": 7,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 8,
+    "article_type": "DataCenter-AI",
+    "is_focus": false,
+    "signal_tags": [
+     "investment",
+     "partnership"
+    ],
+    "korean_title": "Nvidia, 이스라엘에 200만 GPU 규모 200억 달러 AI 인프라 투자",
+    "korean_summary": "Nvidia가 이스라엘에 200만 개 GPU를 갖춘 200억 달러 규모의 AI 인프라 프로젝트를 추진한다."
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Hacker News",
+     "title": "Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push",
+     "link": "https://www.calcalistech.com/ctechnews/article/dxjgchqry"
+    }
+   ],
+   "uid": "https://www.calcalistech.com/ctechnews/article/dxjgchqry",
+   "body": "Article URL: https://www.calcalistech.com/ctechnews/article/dxjgchqry Comments URL: https://news.ycombinator.com/item?id=50710180 Points: 4 # Comments: 1"
+  },
+  {
+   "source": "Google News · Vietnam Investment Review - VIR",
+   "category": "media",
+   "kind": "gnews",
+   "title": "j-mex AgileMaster joins NVIDIA Isaac Capture ecosystem",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGdHUGNHYV9tczN0SlM4UUwtQ1JhckpyMXJIcWExSzgwX2pCMmZkeHVkb1VaMHkxWldfTnBITG1Ca0hxZHhoMHlSNENnRnZzdlF1NV9xTjhhSzRua0l1dVVjb0h3eXJjOXJ3UG85U2dkQ05ObUM3d1ZkOFB1eGNDU3NVUVVRUlVvT3o1RVdB?oc=5",
+   "date": "2026-12-01 17:08",
+   "score": 7,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "partnership",
+     "robotics"
+    ],
+    "korean_title": "j-mex AgileMaster, NVIDIA Isaac Capture 생태계에 참여",
+    "korean_summary": "j-mex의 AgileMaster가 NVIDIA Isaac 로봇 플랫폼 생태계에 합류"
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Google News · mtairynews.com",
+     "title": "j-mex AgileMaster Joins the NVIDIA Isaac Capture Ecosystem",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNWhCcl82Q2doOGU4V0VjNU9wdkx0RGRHOF9VNTkxRnQ1ZVBxeFV6bXVKTV9DX0hhNmFSTmFjdnFORTJxT2ZQSHRyTGUtWVZNZ3d3anEwck9IdWcwU3M5UTNFbC10bzRmYjVScWJYbDdNNEE4enJzWGQzLTFsUE5wbkZSOVhva3dnd1dkQU55dDQ3MHBtUU1FS1lQWHk2RmVQUTd3cjVZRFV3Qm41eWRGU1JBTzRzTlFqQTl1Q2s4WW9hazg5eVhLYWJvZy1mYlRSb0dOcFoxNlgwNVBVc1JVMS1YT2VteHV3aHNSVERHV3pJbU5xVnpaRjFn?oc=5"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGdHUGNHYV9tczN0SlM4UUwtQ1JhckpyMXJIcWExSzgwX2pCMmZkeHVkb1VaMHkxWldfTnBITG1Ca0hxZHhoMHlSNENnRnZzdlF1NV9xTjhhSzRua0l1dVVjb0h3eXJjOXJ3UG85U2dkQ05ObUM3d1ZkOFB1eGNDU3NVUVVRUlVvT3o1RVdB",
+   "body": ""
+  },
+  {
+   "source": "Google News · Superpower Daily",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Serve Robotics brings its vehicle-connectivity software to NVIDIA DRIVE developers",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHNhOFJpb0hadDNXOTB2aS0xaTVHTzE3NWtvSEl6VlpTZXA5YTBsZ3J2bkdXYWpzcDlxcm9TTC1IY0JFNlFRVU9XUm9YRFphV3JGUUd2RElRdHEzWGtRMGtOZWFIU0lZRGFRa1RWcWhBY2QyLWF1Q1ZSbzFFVkc0bGpERW1mZ1JJcXNUeEFTZmlYb210RndtMkJVZV85RkJEWXVnaTMtVk1BV0dFaXctaF95SWdtTXc?oc=5",
+   "date": "2026-11-30 23:55",
+   "score": 7,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "partnership",
+     "automotive"
+    ],
+    "korean_title": "Serve Robotics, 차량 연결성 소프트웨어를 NVIDIA DRIVE 개발자에 제공",
+    "korean_summary": "Serve Robotics가 NVIDIA DRIVE 플랫폼용 차량 연결성 소프트웨어 발표"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHNhOFJpb0hadDNXOTB2aS0xaTVHTzE3NWtvSEl6VlpTZXA5YTBsZ3J2bkdXYWpzcDlxcm9TTC1IY0JFNlFRVU9XUm9YRFphV3JGUUd2RElRdHEzWGtRMGtOZWFIU0lZRGFRa1RWcWhBY2QyLWF1Q1ZSbzFFVkc0bGpERW1mZ1JJcXNUeEFTZmlYb210RndtMkJVZV85RkJEWXVnaTMtVk1BV0dFaXctaF95SWdtTXc",
+   "body": ""
+  },
+  {
+   "source": "Google News · The Manila Times",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Serve Robotics Advances Physical AI Services with NVIDIA",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbHEzTTJ3RzhaRVRtbktCLXlTWFFGS05VamlnamhaQzJOcFdiMWRCLXI2cnYzb3BScDRtS1ZJYm82TDFmaFNQUUtLYkZlMUNYNXJEMG5RZlZhck5CeWxaNGJGcnBYdVo5QVMwU3BQUVRPa1QtYk5zNWp1eTRBRVFqb21XODg0Z0l3YWpobmhyNWRIdU01VjUwaVk4VF9FSG1lZW5SUlNhbjZDbGRhSVFFWTF2VjZuUXlTY0xuVUtHeVRVNWU0R2hieTVR0gHPAUFVX3lxTE9Ucm9IMlNpUS0zc0Y0eXFrRlcxS2xxNm94S0xNMVVvNFNxeE9uNlNsZ0c5WHBRY0VvSkJTeFlIXzNUMHdVTnUtZVVMV0FOTjlmVWZwS3poSGZSY1BRR1NiQWNETmhIT21tOS1VV3hJdmVJRTVkRHNhTXpZOUZabGlUNUI4SnBqVjF2blhrVnRPOHFfNmhvX0s1MXF5WnRkNVlSVm5Ybk9WcHNlNkRnMjhzcHB5WFNMS1RPSE1nMDVJYU9zN2RoN0NqMFY0OEJKdw?oc=5",
+   "date": "2026-11-30 22:03",
+   "score": 7,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "partnership",
+     "robotics"
+    ],
+    "korean_title": "Serve Robotics, NVIDIA와 Physical AI 서비스 협력",
+    "korean_summary": "Serve Robotics가 NVIDIA와 협력하여 Physical AI 로봇 서비스 고도화"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbHEzTTJ3RzhaRVRtbktCLXlTWFFGS05VamlnamhaQzJOcFdiMWRCLXI2cnYzb3BScDRtS1ZJYm82TDFmaFNQUUtLYkZlMUNYNXJEMG5RZlZhck5CeWxaNGJGcnBYdVo5QVMwU3BQUVRPa1QtYk5zNWp1eTRBRVFqb21XODg0Z0l3YWpobmhyNWRIdU01VjUwaVk4VF9FSG1lZW5SUlNhbjZDbGRhSVFFWTF2VjZuUXlTY0xuVUtHeVRVNWU0R2hieTVR0gHPAUFVX3lxTE9Ucm9IMlNpUS0zc0Y0eXFrRlcxS2xxNm94S0xNMVVvNFNxeE9uNlNsZ0c5WHBRY0VvSkJTeFlIXzNUMHdVTnUtZVVMV0FOTjlmVWZwS3poSGZSY1BRR1NiQWNETmhIT21tOS1VV3hJdmVJRTVkRHNhTXpZOUZabGlUNUI4SnBqVjF2blhrVnRPOHFfNmhvX0s1MXF5WnRkNVlSVm5Ybk9WcHNlNkRnMjhzcHB5WFNMS1RPSE1nMDVJYU9zN2RoN0NqMFY0OEJKdw",
+   "body": ""
+  },
+  {
+   "source": "Google News · Semafor",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Exclusive / Nvidia mulls board changes to strengthen governance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFNDUWVtcWVRUXkyUmF6LXBvRlI2a3I2MlliTVQ2djN2cXhhQzJIOUdCeDdmc0lUcDUyczA4aXowVm8wUW1iOGgtS1YzTkdhRHMtVXJyTXhBbUdPZXltRlUwSHpxLU00U0pBYUdVMnEybngxM2JlamdYN3VTTTNOOHdTY1pycERtQ2wyS21rZ3I2d0ttUzVPZjhR?oc=5",
+   "date": "2026-12-01 03:20",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Business-Finance",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "NVIDIA, 거버넌스 강화 목적 이사회 개편 검토",
+    "korean_summary": "NVIDIA가 기업 거버넌스 개선을 위해 보드 멤버 변경을 검토하고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFNDUWVtcWVRUXkyUmF6LXBvRlI2a3I2MlliTVQ2djN2cXhhQzJIOUdCeDdmc0lUcDUyczA4aXowVm8wUW1iOGgtS1YzTkdhRHMtVXJyTXhBbUdPZXltRlUwSHpxLU00U0pBYUdVMnEybngxM2JlamdYN3VTTTNOOHdTY1pycERtQ2wyS21rZ3I2d0ttUzVPZjhR",
+   "body": ""
+  },
+  {
+   "source": "Google News · AP News",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa29kVHhWRVA2b2M5VFRhLUpSMUVMR1dtTTFaMGJXM2doeHlYRFZ6d1VEXzJqWG9ESDFJbVVSeDJMLTVCOWQzbzVFZ25kU3VnUlB0N0phZUFVLVpib1UyeVU3c0VlTkpkbzNDZFdvX1hkaEM1NWdTbG54OERjaDQ1Tm84MTRRNTgxdUxLYURlbw?oc=5",
+   "date": "2026-12-01 02:56",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Partnership",
+    "is_focus": false,
+    "signal_tags": [
+     "partnership",
+     "investment"
+    ],
+    "korean_title": "NVIDIA 등 기업들, 이스라엘 AI 팩토리 구축 계획 공개",
+    "korean_summary": "NVIDIA를 포함한 여러 기업들이 이스라엘에서 AI 팩토리 확충 계획을 발표했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa29kVHhWRVA2b2M5VFRhLUpSMUVMR1dtTTFaMGJXM2doeHlYRFZ6d1VEXzJqWG9ESDFJbVVSeDJMLTVCOWQzbzVFZ25kU3VnUlB0N0phZUFVLVpib1UyeVU3c0VlTkpkbzNDZFdvX1hkaEM1NWdTbG54OERjaDQ1Tm84MTRRNTgxdUxLYURlbw",
+   "body": ""
+  },
+  {
+   "source": "Google News · Bloomberg.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Watch Asia Extends AI Trade Rebound; Nvidia’s Huang to Face US Congress",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ0FWN0pjLU1CVVpwQXZXQ24yMXdVTzlPazl2UzVlZG9QS0F5U3hJelRlOUFYUnQyemxRa3VWekloN081TWg5Y3JyeG5TYkIta1A1X2hOY1N0SklLRTNYdkNfQTVQdjhoSWMtdjBoNVlQUzFoWHlyZ2g5eVc1Y0NWYWQwbzdvdw?oc=5",
+   "date": "2026-12-01 14:07",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation"
+    ],
+    "korean_title": "아시아 AI 거래 반등 지속, Huang CEO 의회 증언 예정",
+    "korean_summary": "아시아 AI 거래 반등이 계속되는 가운데 NVIDIA CEO Huang이 의회 증언을 준비하고 있다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ0FWN0pjLU1CVVpwQXZXQ24yMXdVTzlPazl2UzVlZG9QS0F5U3hJelRlOUFYUnQyemxRa3VWekloN081TWg5Y3JyeG5TYkIta1A1X2hOY1N0SklLRTNYdkNfQTVQdjhoSWMtdjBoNVlQUzFoWHlyZ2g5eVc1Y0NWYWQwbzdvdw",
+   "body": ""
+  },
+  {
+   "source": "Google News · Reuters",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
+   "date": "2026-11-30 23:06",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Business-Finance",
+    "is_focus": false,
+    "signal_tags": [],
+    "korean_title": "NVIDIA, CEO Huang 직속 신규 컴플라이언스 책임자 임명으로 거버넌스 우려",
+    "korean_summary": "NVIDIA가 새로운 컴플라이언스 책임자를 CEO Jensen Huang 직속으로 배치했다는 보도로 경영 거버넌스 우려가 제기되었다."
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Hacker News",
+     "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+     "link": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw",
+   "body": ""
+  },
+  {
+   "source": "Google News · marketscreener.com",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Malaysia asks US for names of firms importing advanced Nvidia chips",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0pJT2pRUzdMVHRYb2k3eV81Q1hEZUxjaTVUbFZ4U01FV1ViZTNCNVIzbGxaSXRSQ19rUkJxeVF3WGg0MmYxSjd5dk5BSjctRHdPRjlocjhIUXlTYnFLSlZ4Y0tpUkdZbmVrQ3k5cktVZW11YkpPMHVBdmxCZUVSYm9QV29rWlFfWFUxSDhsVm5iVXJyOFVWODhnOEdhdnJYcWMyaWhXM2MzNWpnVTRST0VIMEhnc3k1X0NtLQ?oc=5",
+   "date": "2026-12-01 17:49",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "regulation",
+     "export-control"
+    ],
+    "korean_title": "말레이시아, 고급 NVIDIA 칩 수입 기업 정보 요청",
+    "korean_summary": "말레이시아가 미국에 고급 NVIDIA 칩 수입 기업의 명단 공개를 요청했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0pJT2pRUzdMVHRYb2k3eV81Q1hEZUxjaTVUbFZ4U01FV1ViZTNCNVIzbGxaSXRSQ19rUkJxeVF3WGg0MmYxSjd5dk5BSjctRHdPRjlocjhIUXlTYnFLSlZ4Y0tpUkdZbmVrQ3k5cktVZW11YkpPMHVBdmxCZUVSYm9QV29rWlFfWFUxSDhsVm5iVXJyOFVWODhnOEdhdnJYcWMyaWhXM2MzNWpnVTRST0VIMEhnc3k1X0NtLQ",
+   "body": ""
+  },
+  {
+   "source": "Google News · CNBC",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Sen. Kevin Cramer: Nvidia CEO Jensen Huang faces questions on China chip sales",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVENORzUtazNkYjFoUE1SUlp5T3BiU0tHNE5qU1FFSnpEb3JTa29zQ1FZY2pwX2ppcE0xVVFaX2NzaFBfdFVvckVWTlUtQjVLbE9WUm84V0FYY0FqNnFUemZzZmpoX0YwdjRvUlFWbWJhb2Fzd3ZlQWxDNGVqbnJrQXNZM1dzZFcyOUt1ZWViX0cxMkVLMExWcmxYZWo3ZDJJeDYyTkJVeWNfNWMyeFEtTFkyc1BtOFBURXFF?oc=5",
+   "date": "2026-12-01 06:47",
+   "score": 6,
+   "is_focus": false,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Regulation-Policy",
+    "is_focus": false,
+    "signal_tags": [
+     "export-control"
+    ],
+    "korean_title": "미국 상원의원, NVIDIA CEO 황젠순에게 중국 칩 판매 질문",
+    "korean_summary": "상원의원 Kevin Cramer가 NVIDIA CEO에게 중국 칩 판매와 관련한 의회 질문 제기"
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVENORzUtazNkYjFoUE1SUlp5T3BiU0tHNE5qU1FFSnpEb3JTa29zQ1FZY2pwX2ppcE0xVVFaX2NzaFBfdFVvckVWTlUtQjVLbE9WUm84V0FYY0FqNnFUemZzZmpoX0YwdjRvUlFWbWJhb2Fzd3ZlQWxDNGVqbnJrQXNZM1dzZFcyOUt1ZWViX0cxMkVLMExWcmxYZWo3ZDJJeDYyTkJVeWNfNWMyeFEtTFkyc1BtOFBURXFF",
+   "body": ""
+  },
+  {
+   "source": "Google News · Moomoo",
+   "category": "media",
+   "kind": "gnews",
+   "title": "Serve Robotics Shares Rise After Company Furthers Autonomous Vehicle Connectivity for Nvidia Drive",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjRsRzl6cmdCU1dNQVJoT3J1Vkg2U09SYi02OTZGQTROdlJpWkNuU0l4dnI0OU50aVBCNU9QeVhBV1A2b2VUamIyTzEzeV9OTHBSWEhRMkVDb2VZUE5wcS1EbTF2TEZhQXBFaWZJXzNTdFVOUWJCakNSbTd6MGZvUXlsYXZBQzZOa09JMUdneUN5Q2NLXzFFT0hxa0tqZkxFVmRXZS12V09sRjI1WWJJZGF4bUV5ZzJsUDNpbmdBNFRVc3M?oc=5",
+   "date": "2026-11-30 22:40",
+   "score": 3,
+   "is_focus": true,
+   "is_release": false,
+   "release": null,
+   "stage1": {
+    "parsed": true,
+    "score": 2,
+    "article_type": "Automotive-Robotics",
+    "is_focus": true,
+    "signal_tags": [
+     "stock",
+     "automotive"
+    ],
+    "korean_title": "Serve Robotics 주가 상승, NVIDIA DRIVE 자율주행 협력 강화",
+    "korean_summary": "Serve Robotics가 NVIDIA DRIVE 자율주행 연결성 기능 확대로 주가 상승"
+   },
+   "summary_data": null,
+   "related": [
+    {
+     "source": "Google News · marketscreener.com",
+     "title": "Serve Robotics Shares Rise After Company Furthers Autonomous Vehicle Connectivity for Nvidia Drive",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTUprc3YxdlBfSTcwX2JQVExMajF0a1VZVFpwdUNtcmNaQXRNak90eDByWWxCbDkwTjBWeFdfQk1MeGNCeG8tUldtS2xsX1RtTFE2VWpWU09HbDNlbUhxNFI3b1VwYlYtdWFsdENxakhraDh3dEQ0c1VaNVFBMl95MUt2RDdzZ2RwZnBqdTlGb2o0ellZYzhvRmZIZkM0bHdqQWZaYkx1cVRYcVJSc28ySEtzcXJocW44NmpJN1k3M2FWX1JsMXRBb2tPV3l3bUNVaVU0QV9VZVJsTEMwejJ3b044aDhGdw?oc=5"
+    }
+   ],
+   "uid": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjRsRzl6cmdCU1dNQVJoT3J1Vkg2U09SYi02OTZGQTROdlJpWkNuU0l4dnI0OU50aVBCNU9QeVhBV1A2b2VUamIyTzEzeV9OTHBSWEhRMkVDb2VZUE5wcS1EbTF2TEZhQXBFaWZJXzNTdFVOUWJCakNSbTd6MGZvUXlsYXZBQzZOa09JMUdneUN5Q2NLXzFFT0hxa0tqZkxFVmRXZS12V09sRjI1WWJJZGF4bUV5ZzJsUDNpbmdBNFRVc3M",
+   "body": ""
+  }
+ ],
+ "releases": [
+  {
+   "source": "Hugging Face",
+   "category": "release",
+   "kind": "hf",
+   "title": "nvidia/Nemotron-Labs-Image-30B-A3B (업데이트)",
+   "link": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+   "date": "2026-12-01 13:08",
+   "score": 6,
+   "is_focus": false,
+   "is_release": true,
+   "release": {
+    "type": "HF·업데이트",
+    "name": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "version": "text-to-image"
+   },
+   "stage1": {
+    "parsed": true,
+    "score": 6,
+    "article_type": "Research-Models",
+    "is_focus": false,
+    "signal_tags": [
+     "model-release"
+    ],
+    "korean_title": "NVIDIA, Pixel as Code 기반 텍스트-이미지 생성 프레임워크 Nemotron-Labs-Image 공개",
+    "korean_summary": "NVIDIA가 에이전틱 시각 창작 작업용 Nemotron-Labs-VisualCreation 프레임워크를 포함한 Nemotron-Labs-Image 모델을 공개했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "hf:nvidia/Nemotron-Labs-Image-30B-A3B:2026-12-01",
+   "body": "Hugging Face 모델 업데이트. pipeline: text-to-image · library: transformers · tags: transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron, image-generation, nvidia-license, text-to-image, custom_code, arxiv:2610.38095, arxiv:2606.15007 · downloads 2688 · likes 521. README:  Nemotron-Labs-VisualCreation Pixel as Code for Agentic Visual Creation Overview · Showcase · Architecture · Results · Release Plan · Image Model · Harness · Authors ## Model Overview **Nemotron-Labs-VisualCreation** is an agentic framework for creating expressive raster images and editable visual artifacts, including webpages, presentations, documents, charts, and scientific figures. Its **Pixel as Code** interface connects learned visual tokens and explicit programs through generation, rendering, and visual inspection. The framework combines a Nemotron-native harness with specialized components for visual tokenization, autoregressive image generation, and structured visual coding. **Nemotron-Labs-Image-30B-A3B is its raster image-generation component.** The initial model release covers the image generator and its bundled visual tokenizer. Figure 1 from the paper. Raster appearance and editable structure share a generation-and-rendering interface. ### Key Design - **Represent appearance and structure.** Discrete visual tokens capture raster content. SVG, HTML/CSS, plotting programs, and document markup expose editable text, geometry, and layout. Hybrid artifacts combine generated images with explicit structure. - **Plan for the deliverable.** Routing selects the artifact family, representation, rendering backend, and asset policy. Structured and hybrid requests additionally establish a layout contract. - **Use rendered evidence.** Visual selection chooses among raster candid"
+  },
+  {
+   "source": "Hugging Face",
+   "category": "release",
+   "kind": "hf",
+   "title": "nvidia/llama-embed-nemotron-8b (업데이트)",
+   "link": "https://huggingface.co/nvidia/llama-embed-nemotron-8b",
+   "date": "2026-12-01 01:15",
+   "score": 4,
+   "is_focus": false,
+   "is_release": true,
+   "release": {
+    "type": "HF·업데이트",
+    "name": "nvidia/llama-embed-nemotron-8b",
+    "version": "feature-extraction"
+   },
+   "stage1": {
+    "parsed": true,
+    "score": 4,
+    "article_type": "Software-SDK",
+    "is_focus": false,
+    "signal_tags": [
+     "sdk-release"
+    ],
+    "korean_title": "NVIDIA, llama-embed-nemotron-8b 텍스트 임베딩 모델 업데이트",
+    "korean_summary": "NVIDIA가 멀티언어 텍스트 검색과 RAG 시스템 구축용 임베딩 모델 llama-embed-nemotron-8b를 업데이트했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "hf:nvidia/llama-embed-nemotron-8b:2026-12-01",
+   "body": "Hugging Face 모델 업데이트. pipeline: feature-extraction · library: sentence-transformers · tags: sentence-transformers, safetensors, llama_bidirec, feature-extraction, transformers, text, sentence-similarity, mteb, mmteb, custom_code, multilingual, dataset:nvidia/embed-nemotron-dataset-v1 · downloads 11258 · likes 173. README:  # llama-embed-nemotron-8b ## Model Overview ### Description: `llama-embed-nemotron-8b` is a versatile text embedding model trained by NVIDIA and optimized for retrieval, reranking, semantic similarity, and classification use cases. This model has robust capabilities for multilingual and cross-lingual text retrieval. It is designed to serve as a foundational component in text-based Retrieval-Augmented Generation (RAG) systems. This model achieves state-of-the-art performance on the [multilingual MTEB leaderboard](https://huggingface.co/spaces/mteb/leaderboard) as of October 21, 2025. Together with the model weights, we're releasing the full recipe behind the `llama-embed-nemotron-8b`: - A detailed [technical report](https://arxiv.org/abs/2511.07025) focusing on our Synthetic Data Generation (SDG) pipeline and core design choices. - The [training dataset](https://huggingface.co/datasets/nvidia/embed-nemotron-dataset-v1), featuring a curated mix of public and synthetic data. - The full [training code via the NeMo AutoModel framework](https://github.com/NVIDIA-NeMo/Automodel/tree/main/examples/retrieval/bi_encoder/llama_embed_nemotron_8b). This model is for non-commercial/research use only. ### License/Terms of Use Governing Terms for `llama-embed-nemotron-8b` model: [NVIDIA License](https://huggingface.co/nvidia/llama-embed-nemotron-8b/blob/main/LICENSE) Additional Information: [Llama-3.1 Community License Agreement](https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct/blob"
+  },
+  {
+   "source": "Hugging Face",
+   "category": "release",
+   "kind": "hf",
+   "title": "nvidia/Nemotron-3.5-Embed-8B-NVFP4 (업데이트)",
+   "link": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-NVFP4",
+   "date": "2026-11-30 09:19",
+   "score": 3,
+   "is_focus": false,
+   "is_release": true,
+   "release": {
+    "type": "HF·업데이트",
+    "name": "nvidia/Nemotron-3.5-Embed-8B-NVFP4",
+    "version": "visual-document-retrieval"
+   },
+   "stage1": {
+    "parsed": true,
+    "score": 3,
+    "article_type": "Software-SDK",
+    "is_focus": false,
+    "signal_tags": [
+     "sdk-release"
+    ],
+    "korean_title": "NVIDIA, Nemotron-3.5-Embed-8B 양자화 버전 공개",
+    "korean_summary": "NVIDIA가 멀티모달 임베딩용 Nemotron-3.5-Embed-8B 모델의 양자화된 NVFP4 버전을 Hugging Face에 공개했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "hf:nvidia/Nemotron-3.5-Embed-8B-NVFP4:2026-11-30",
+   "body": "Hugging Face 모델 업데이트. pipeline: visual-document-retrieval · library: transformers · tags: transformers, safetensors, mistral3, feature-extraction, multimodal-embedding, image-embeddings, text-embeddings, retrieval, rag, semantic-search, vllm, visual-document-retrieval · downloads 1726 · likes 1. README:  **NVIDIA Nemotron 3.5 Embed** &nbsp; &nbsp; &nbsp; # Model Overview ## Description: **Nemotron-3.5-Embed-8B-NVFP4** is the quantized version of the [Nemotron-3.5-Embed-8B-BF16](https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-BF16) model, developed by NVIDIA for multimodal and multilingual question-answering retrieval. The model can embed a document page in the form of an image, text, or combined image–text input. Documents can be retrieved given a user query in text form. The model supports page images containing text, tables, charts, and infographics. For text retrieval, the model was evaluated across 34 languages: English, Arabic, Assamese, Bengali, Bulgarian, Chinese, Danish, Dutch, Finnish, French, German, Hindi, Hinglish, Indonesian, Italian, Japanese, Korean, Malay, Marathi, Nepali, Norwegian, Persian, Portuguese, Romanian, Russian, Spanish, Swahili, Swedish, Tamil, Telugu, Thai, Ukrainian, Urdu, and Vietnamese. For image retrieval, it was evaluated across 18 languages: Arabic, Bengali, Chinese, English, Persian, Finnish, French, German, Hindi, Indonesian, Japanese, Korean, Russian, Spanish, Swahili, Telugu, Thai, and Yoruba. The model may support additional languages beyond these evaluation sets. This model is ready for commercial or non-commercial use. ### License/Terms of Use: **Governing Download Terms:** Use of the model is governed by the [OpenMDW License Agreement, version 1.1 (OpenMDW-1.1)](https://openmdw.ai/license/1-1/). **Additional Information:** The ["
+  },
+  {
+   "source": "Hugging Face",
+   "category": "release",
+   "kind": "hf",
+   "title": "nvidia/Nemotron-3.5-Rerank-8B-NVFP4 (업데이트)",
+   "link": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-NVFP4",
+   "date": "2026-11-30 09:18",
+   "score": 2,
+   "is_focus": false,
+   "is_release": true,
+   "release": {
+    "type": "HF·업데이트",
+    "name": "nvidia/Nemotron-3.5-Rerank-8B-NVFP4",
+    "version": "text-ranking"
+   },
+   "stage1": {
+    "parsed": true,
+    "score": 2,
+    "article_type": "Software-SDK",
+    "is_focus": false,
+    "signal_tags": [
+     "sdk-release"
+    ],
+    "korean_title": "NVIDIA, Nemotron-3.5-Rerank-8B 양자화 버전 출시",
+    "korean_summary": "NVIDIA가 멀티모달 RAG 파이프라인용 문서 순위 재지정 모델 Nemotron-3.5-Rerank-8B의 양자화 버전을 공개했다."
+   },
+   "summary_data": null,
+   "related": [],
+   "uid": "hf:nvidia/Nemotron-3.5-Rerank-8B-NVFP4:2026-11-30",
+   "body": "Hugging Face 모델 업데이트. pipeline: text-ranking · library: vllm · tags: vllm, safetensors, mistral3, text-classification, reranker, cross-encoder, visual-document-retrieval, multimodal reranking, semantic-search, rag, transformers, text-ranking · downloads 109 · likes 1. README:  **NVIDIA Nemotron 3.5 Rerank** &nbsp; &nbsp; &nbsp; # Model Overview ## Description: **Nemotron-3.5-Rerank-8B-NVFP4** is the quantized version of the [Nemotron-3.5-Rerank-8B-BF16](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16) model, developed by NVIDIA for multilingual and multimodal question-answering retrieval. It is a world-class reranker optimized to produce a logit representing the relevance of a document to a text query. Documents may contain text, page images, or both, including charts, tables, and infographics. The model can be integrated into classical or agentic vision RAG pipelines. For text retrieval, the model was evaluated across 34 languages: English, Arabic, Assamese, Bengali, Bulgarian, Chinese, Danish, Dutch, Finnish, French, German, Hindi, Hinglish, Indonesian, Italian, Japanese, Korean, Malay, Marathi, Nepali, Norwegian, Persian, Portuguese, Romanian, Russian, Spanish, Swahili, Swedish, Tamil, Telugu, Thai, Ukrainian, Urdu, and Vietnamese. For image retrieval, it was evaluated across 18 languages: Arabic, Bengali, Chinese, English, Persian, Finnish, French, German, Hindi, Indonesian, Japanese, Korean, Russian, Spanish, Swahili, Telugu, Thai, and Yoruba. The model may support additional languages beyond these evaluation sets. This model is ready for commercial or non-commercial use. ### License/Terms of Use: **Governing Download Terms:** Use of the model is governed by the [OpenMDW License Agreement, version 1.1 (OpenMDW-1.1)](https://openmdw."
+  }
+ ],
+ "source_stats": [
+  {
+   "source": "NVIDIA Newsroom",
+   "raw": 20,
+   "in_window": 2,
+   "enriched": 1,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "NVIDIA Blog",
+   "raw": 18,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.1
+  },
+  {
+   "source": "NVIDIA Blog · Auto",
+   "raw": 18,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.1
+  },
+  {
+   "source": "NVIDIA Technical Blog",
+   "raw": 100,
+   "in_window": 1,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "YouTube · NVIDIA",
+   "raw": 15,
+   "in_window": 1,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.0
+  },
+  {
+   "source": "SEC EDGAR 8-K",
+   "raw": 20,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "Hugging Face · nvidia",
+   "raw": 100,
+   "in_window": 5,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.6
+  },
+  {
+   "source": "GitHub · NVIDIA/TensorRT",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "GitHub · NVIDIA/TensorRT-LLM",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "GitHub · NVIDIA/NeMo",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 1.3
+  },
+  {
+   "source": "GitHub · NVIDIA/Megatron-LM",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 1.5
+  },
+  {
+   "source": "GitHub · NVIDIA/cutlass",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "GitHub · NVIDIA/DALI",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.8
+  },
+  {
+   "source": "GitHub · NVIDIA/Isaac-GR00T",
+   "raw": 5,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "GitHub · isaac-sim/IsaacLab",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "GitHub · nvidia-cosmos/cosmos-predict2.5",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.3
+  },
+  {
+   "source": "GitHub · triton-inference-server/server",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "GitHub · NVlabs/VILA",
+   "raw": 1,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "Tom's Hardware",
+   "raw": 50,
+   "in_window": 50,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.5
+  },
+  {
+   "source": "The Next Platform",
+   "raw": 87,
+   "in_window": 2,
+   "enriched": 1,
+   "error": "",
+   "sec": 1.3
+  },
+  {
+   "source": "ServeTheHome",
+   "raw": 6,
+   "in_window": 2,
+   "enriched": 2,
+   "error": "",
+   "sec": 0.6
+  },
+  {
+   "source": "SemiAnalysis",
+   "raw": 10,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.1
+  },
+  {
+   "source": "TechCrunch · nvidia",
+   "raw": 20,
+   "in_window": 3,
+   "enriched": 3,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "The Verge · nvidia",
+   "raw": 10,
+   "in_window": 3,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.1
+  },
+  {
+   "source": "Ars Technica · nvidia",
+   "raw": 20,
+   "in_window": 1,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.5
+  },
+  {
+   "source": "EE Times",
+   "raw": 10,
+   "in_window": 7,
+   "enriched": 0,
+   "error": "",
+   "sec": 105.8
+  },
+  {
+   "source": "DataCenterDynamics",
+   "raw": 20,
+   "in_window": 20,
+   "enriched": 20,
+   "error": "",
+   "sec": 2.1
+  },
+  {
+   "source": "CNBC Tech",
+   "raw": 30,
+   "in_window": 16,
+   "enriched": 16,
+   "error": "",
+   "sec": 2.7
+  },
+  {
+   "source": "Google News · NVIDIA",
+   "raw": 100,
+   "in_window": 100,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.4
+  },
+  {
+   "source": "Google News · NVIDIA 자동차/로봇",
+   "raw": 8,
+   "in_window": 8,
+   "enriched": 0,
+   "error": "",
+   "sec": 0.2
+  },
+  {
+   "source": "디일렉",
+   "raw": 50,
+   "in_window": 38,
+   "enriched": 9,
+   "error": "",
+   "sec": 2.2
+  },
+  {
+   "source": "전자신문",
+   "raw": 30,
+   "in_window": 30,
+   "enriched": 30,
+   "error": "",
+   "sec": 17.9
+  },
+  {
+   "source": "IT조선",
+   "raw": 50,
+   "in_window": 23,
+   "enriched": 2,
+   "error": "",
+   "sec": 1.2
+  },
+  {
+   "source": "한국경제 IT",
+   "raw": 50,
+   "in_window": 50,
+   "enriched": 50,
+   "error": "",
+   "sec": 7.3
+  },
+  {
+   "source": "Hacker News",
+   "raw": 20,
+   "in_window": 20,
+   "enriched": 0,
+   "error": "",
+   "sec": 16.3
+  },
+  {
+   "source": "Reddit r/nvidia",
+   "raw": 0,
+   "in_window": 0,
+   "enriched": 0,
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/nvidia/new/.rss",
+   "sec": 0.1
+  }
+ ]
+}
